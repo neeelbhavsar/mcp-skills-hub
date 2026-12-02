@@ -1,9 +1,9 @@
 {
   "updatedAt": "2026-11-12T15:59:13Z",
   "counts": {
-    "skills": 340,
+    "skills": 339,
     "mcps": 709,
-    "repos": 134
+    "repos": 135
   },
   "categories": {
     "skills": {
@@ -11,15 +11,15 @@
       "Design & Creative": 42,
       "Other": 21,
       "Coding & Engineering": 102,
-      "Automation & Workflow": 90,
+      "Automation & Workflow": 89,
       "Writing & Content": 10,
       "Data & Analysis": 53
     },
     "mcps": {
       "Dev Tools & Git": 153,
-      "Web & Search": 95,
+      "Web & Search": 96,
       "AI & Memory": 146,
-      "Productivity": 66,
+      "Productivity": 65,
       "Docs & Knowledge": 25,
       "Marketing & Social": 7,
       "Finance & Data": 35,
@@ -32,7 +32,7 @@
     },
     "repos": {
       "MCP & Tooling": 23,
-      "AI Agents": 30,
+      "AI Agents": 31,
       "LLM Frameworks": 10,
       "Coding Assistants": 19,
       "RAG & Retrieval": 15,
