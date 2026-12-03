@@ -1,26 +1,19 @@
 {
-  "generatedAt": "2026-12-02T01:50:25.706Z",
+  "generatedAt": "2026-12-03T06:46:06.899Z",
   "kinds": {
     "skills": {
       "baseline": true,
       "added": [],
-      "removed": [
-        {
-          "slug": "convex",
-          "name": "convex",
-          "description": "Official Convex plugin for Claude Code with bundled Convex skills, the convex-expert subagent for code-writing, a runtime-error monitor, and MCP access for backend development, schema design, real-time features, auth, file storage, scheduled jobs, and AI agents.",
-          "category": "Automation & Workflow"
-        }
-      ],
+      "removed": [],
       "deprecated": [],
       "revived": [],
       "movers": [],
       "counts": {
         "added": 0,
-        "removed": 1,
+        "removed": 0,
         "deprecated": 0,
         "revived": 0,
-        "previousTotal": 340,
+        "previousTotal": 339,
         "currentTotal": 339
       }
     },
@@ -42,33 +35,17 @@
     },
     "repos": {
       "baseline": true,
-      "added": [
-        {
-          "slug": "garrytan-gstack",
-          "name": "gstack",
-          "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-          "category": "AI Agents"
-        }
-      ],
+      "added": [],
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [
-        {
-          "slug": "orkas-ai-orkas",
-          "name": "Orkas",
-          "description": "Local-first, MIT-licensed AI desktop workspace for macOS and Windows. A Commander coordinates specialist agents to take a project from research and source files to a report, presentation, code change or video. Files stay on the device by default; model usage can cost extra.",
-          "category": "AI Agents",
-          "delta": -443,
-          "stars": 7681
-        }
-      ],
+      "movers": [],
       "counts": {
-        "added": 1,
+        "added": 0,
         "removed": 0,
         "deprecated": 0,
         "revived": 0,
-        "previousTotal": 134,
+        "previousTotal": 135,
         "currentTotal": 135
       }
     }
