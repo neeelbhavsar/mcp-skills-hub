@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:46:06.899Z",
+  "generatedAt": "2026-12-04T14:38:18.586Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -7,7 +7,16 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "blackrock-advisor-center-plugin",
+          "name": "blackrock-advisor-center-plugin",
+          "description": "BlackRock Advisor Center 360° skills for financial advisors: portfolio review, opportunity and fund-health checks, guided benchmark selection, guided portfolio building, wealth projections, and routing to Advisor Center web workflows. Requires the BlackRock Advisor Center connector and an Advisor Center account.",
+          "category": "Automation & Workflow",
+          "delta": 6,
+          "stars": 10
+        }
+      ],
       "counts": {
         "added": 0,
         "removed": 0,
@@ -23,7 +32,16 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "ink-cairn-memory",
+          "name": "Cairn.ink Memory",
+          "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
+          "category": "AI & Memory",
+          "delta": 6,
+          "stars": 64
+        }
+      ],
       "counts": {
         "added": 0,
         "removed": 0,
