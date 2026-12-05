@@ -1,27 +1,34 @@
 {
-  "generatedAt": "2026-12-04T14:38:18.586Z",
+  "generatedAt": "2026-12-05T15:30:40.534Z",
   "kinds": {
     "skills": {
       "baseline": true,
       "added": [],
       "removed": [],
       "deprecated": [],
-      "revived": [],
+      "revived": [
+        {
+          "slug": "rootly",
+          "name": "rootly",
+          "description": "Full-lifecycle incident management: deploy safety, incident response, on-call management, and retrospectives.",
+          "category": "Automation & Workflow"
+        }
+      ],
       "movers": [
         {
-          "slug": "blackrock-advisor-center-plugin",
-          "name": "blackrock-advisor-center-plugin",
-          "description": "BlackRock Advisor Center 360° skills for financial advisors: portfolio review, opportunity and fund-health checks, guided benchmark selection, guided portfolio building, wealth projections, and routing to Advisor Center web workflows. Requires the BlackRock Advisor Center connector and an Advisor Center account.",
+          "slug": "agentforce-adlc",
+          "name": "agentforce-adlc",
+          "description": "Agentforce Agent Development Life Cycle — author, discover, scaffold, deploy, test, and optimize .agent files",
           "category": "Automation & Workflow",
-          "delta": 6,
-          "stars": 10
+          "delta": 1088,
+          "stars": 1213
         }
       ],
       "counts": {
         "added": 0,
         "removed": 0,
         "deprecated": 0,
-        "revived": 0,
+        "revived": 1,
         "previousTotal": 339,
         "currentTotal": 339
       }
@@ -30,22 +37,20 @@
       "baseline": true,
       "added": [],
       "removed": [],
-      "deprecated": [],
-      "revived": [],
-      "movers": [
+      "deprecated": [
         {
-          "slug": "ink-cairn-memory",
-          "name": "Cairn.ink Memory",
-          "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
-          "category": "AI & Memory",
-          "delta": 6,
-          "stars": 64
+          "slug": "com-lassare-ask",
+          "name": "Lassare",
+          "description": "Human-in-the-loop for AI coding agents — ask questions, get approvals via Slack.",
+          "category": "Productivity"
         }
       ],
+      "revived": [],
+      "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,
-        "deprecated": 0,
+        "deprecated": 1,
         "revived": 0,
         "previousTotal": 709,
         "currentTotal": 709
