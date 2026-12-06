@@ -1,34 +1,27 @@
 {
-  "generatedAt": "2026-12-05T15:30:40.534Z",
+  "generatedAt": "2026-12-06T15:33:12.796Z",
   "kinds": {
     "skills": {
       "baseline": true,
       "added": [],
       "removed": [],
       "deprecated": [],
-      "revived": [
-        {
-          "slug": "rootly",
-          "name": "rootly",
-          "description": "Full-lifecycle incident management: deploy safety, incident response, on-call management, and retrospectives.",
-          "category": "Automation & Workflow"
-        }
-      ],
+      "revived": [],
       "movers": [
         {
-          "slug": "agentforce-adlc",
-          "name": "agentforce-adlc",
-          "description": "Agentforce Agent Development Life Cycle — author, discover, scaffold, deploy, test, and optimize .agent files",
-          "category": "Automation & Workflow",
-          "delta": 1088,
-          "stars": 1213
+          "slug": "figma",
+          "name": "figma",
+          "description": "Figma design platform integration. Access design files, extract component information, read design tokens, and translate designs into code. Bridge the gap between design and development workflows.",
+          "category": "Design & Creative",
+          "delta": 152,
+          "stars": 2475
         }
       ],
       "counts": {
         "added": 0,
         "removed": 0,
         "deprecated": 0,
-        "revived": 1,
+        "revived": 0,
         "previousTotal": 339,
         "currentTotal": 339
       }
@@ -37,20 +30,22 @@
       "baseline": true,
       "added": [],
       "removed": [],
-      "deprecated": [
+      "deprecated": [],
+      "revived": [],
+      "movers": [
         {
-          "slug": "com-lassare-ask",
-          "name": "Lassare",
-          "description": "Human-in-the-loop for AI coding agents — ask questions, get approvals via Slack.",
-          "category": "Productivity"
+          "slug": "com-figma-mcp-mcp",
+          "name": "Figma MCP Server",
+          "description": "The Figma MCP server brings Figma design context directly into your AI workflow.",
+          "category": "Design & Media",
+          "delta": 152,
+          "stars": 2475
         }
       ],
-      "revived": [],
-      "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,
-        "deprecated": 1,
+        "deprecated": 0,
         "revived": 0,
         "previousTotal": 709,
         "currentTotal": 709
