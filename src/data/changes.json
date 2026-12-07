@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:33:12.796Z",
+  "generatedAt": "2026-12-07T18:56:56.567Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -9,12 +9,12 @@
       "revived": [],
       "movers": [
         {
-          "slug": "figma",
-          "name": "figma",
-          "description": "Figma design platform integration. Access design files, extract component information, read design tokens, and translate designs into code. Bridge the gap between design and development workflows.",
-          "category": "Design & Creative",
-          "delta": 152,
-          "stars": 2475
+          "slug": "codspeed",
+          "name": "codspeed",
+          "description": "CodSpeed is the all-in-one performance testing toolkit. Dive into benchmarking results, flamegraphs, and performance comparisons — give Claude granular profiling context to pinpoint bottlenecks and autonomously iterate on performance via the CodSpeed MCP server.",
+          "category": "Coding & Engineering",
+          "delta": 24,
+          "stars": 425
         }
       ],
       "counts": {
@@ -34,12 +34,12 @@
       "revived": [],
       "movers": [
         {
-          "slug": "com-figma-mcp-mcp",
-          "name": "Figma MCP Server",
-          "description": "The Figma MCP server brings Figma design context directly into your AI workflow.",
-          "category": "Design & Media",
-          "delta": 152,
-          "stars": 2475
+          "slug": "com-keylineicons-mcp",
+          "name": "Keyline Icons",
+          "description": "Search Keyline Icons by name and get any icon's SVG source or React import. No key, no network.",
+          "category": "Web & Search",
+          "delta": 24,
+          "stars": 314
         }
       ],
       "counts": {
