@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:56:56.567Z",
+  "generatedAt": "2026-12-08T18:02:35.510Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -7,16 +7,7 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [
-        {
-          "slug": "codspeed",
-          "name": "codspeed",
-          "description": "CodSpeed is the all-in-one performance testing toolkit. Dive into benchmarking results, flamegraphs, and performance comparisons — give Claude granular profiling context to pinpoint bottlenecks and autonomously iterate on performance via the CodSpeed MCP server.",
-          "category": "Coding & Engineering",
-          "delta": 24,
-          "stars": 425
-        }
-      ],
+      "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,
@@ -38,8 +29,8 @@
           "name": "Keyline Icons",
           "description": "Search Keyline Icons by name and get any icon's SVG source or React import. No key, no network.",
           "category": "Web & Search",
-          "delta": 24,
-          "stars": 314
+          "delta": 56,
+          "stars": 370
         }
       ],
       "counts": {
