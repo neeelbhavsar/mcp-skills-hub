@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:24:05.412Z",
+  "generatedAt": "2026-12-10T22:19:11.404Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -7,7 +7,32 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "agentforce-adlc",
+          "name": "agentforce-adlc",
+          "description": "Agentforce Agent Development Life Cycle — author, discover, scaffold, deploy, test, and optimize .agent files",
+          "category": "Automation & Workflow",
+          "delta": 102,
+          "stars": 1325
+        },
+        {
+          "slug": "salesforce-development",
+          "name": "salesforce-development",
+          "description": "Build Salesforce apps and agents using these core building blocks: metadata, Apex, deploy/retrieve, security, reporting, and generated installed-versus-available capability discovery.",
+          "category": "Automation & Workflow",
+          "delta": 102,
+          "stars": 1325
+        },
+        {
+          "slug": "codspeed",
+          "name": "codspeed",
+          "description": "CodSpeed is the all-in-one performance testing toolkit. Dive into benchmarking results, flamegraphs, and performance comparisons — give Claude granular profiling context to pinpoint bottlenecks and autonomously iterate on performance via the CodSpeed MCP server.",
+          "category": "Coding & Engineering",
+          "delta": 40,
+          "stars": 506
+        }
+      ],
       "counts": {
         "added": 0,
         "removed": 0,
@@ -23,7 +48,16 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "io-github-aureliolo-gdharness",
+          "name": "gdharness",
+          "description": "A harness for driving a Godot 4 project from an agent: addons, runtime bridge, MCP server, CLI.",
+          "category": "Dev Tools & Git",
+          "delta": 10,
+          "stars": 118
+        }
+      ],
       "counts": {
         "added": 0,
         "removed": 0,
@@ -35,18 +69,34 @@
     },
     "repos": {
       "baseline": true,
-      "added": [],
+      "added": [
+        {
+          "slug": "zoicware-removewindowsai",
+          "name": "RemoveWindowsAI",
+          "description": "Force Remove Copilot, Recall and More in Windows 11",
+          "category": "Coding Assistants"
+        }
+      ],
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "xiaomingx-ai-money-maker-handbook",
+          "name": "ai-money-maker-handbook",
+          "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "category": "Awesome Lists",
+          "delta": 1297,
+          "stars": 10899
+        }
+      ],
       "counts": {
-        "added": 0,
+        "added": 1,
         "removed": 0,
         "deprecated": 0,
         "revived": 0,
         "previousTotal": 135,
-        "currentTotal": 135
+        "currentTotal": 136
       }
     }
   }
