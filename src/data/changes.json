@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:57:20.738Z",
+  "generatedAt": "2026-12-13T21:13:06.977Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -7,24 +7,7 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [
-        {
-          "slug": "agentforce-adlc",
-          "name": "agentforce-adlc",
-          "description": "Agentforce Agent Development Life Cycle — author, discover, scaffold, deploy, test, and optimize .agent files",
-          "category": "Automation & Workflow",
-          "delta": 80,
-          "stars": 1582
-        },
-        {
-          "slug": "salesforce-development",
-          "name": "salesforce-development",
-          "description": "Build Salesforce apps and agents using these core building blocks: metadata, Apex, deploy/retrieve, security, reporting, and generated installed-versus-available capability discovery.",
-          "category": "Automation & Workflow",
-          "delta": 80,
-          "stars": 1582
-        }
-      ],
+      "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,
@@ -42,28 +25,12 @@
       "revived": [],
       "movers": [
         {
-          "slug": "io-github-artjack-verdict",
-          "name": "Verdict QA",
-          "description": "Read-only MCP server over Verdict QA state: verdicts, findings, flaky quarantine, history.",
-          "category": "Dev Tools & Git",
-          "delta": 25,
-          "stars": 115
-        },
-        {
           "slug": "ink-cairn-memory",
           "name": "Cairn.ink Memory",
           "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
           "category": "AI & Memory",
-          "delta": 7,
-          "stars": 76
-        },
-        {
-          "slug": "io-github-aureliolo-gdharness",
-          "name": "gdharness",
-          "description": "A harness for driving a Godot 4 project from an agent: addons, runtime bridge, MCP server, CLI.",
-          "category": "Dev Tools & Git",
-          "delta": -6,
-          "stars": 113
+          "delta": 16,
+          "stars": 92
         }
       ],
       "counts": {
@@ -77,24 +44,17 @@
     },
     "repos": {
       "baseline": true,
-      "added": [
-        {
-          "slug": "langbot-app-langbot",
-          "name": "LangBot",
-          "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / her…",
-          "category": "AI Agents"
-        }
-      ],
+      "added": [],
       "removed": [],
       "deprecated": [],
       "revived": [],
       "movers": [],
       "counts": {
-        "added": 1,
+        "added": 0,
         "removed": 0,
         "deprecated": 0,
         "revived": 0,
-        "previousTotal": 136,
+        "previousTotal": 137,
         "currentTotal": 137
       }
     }
