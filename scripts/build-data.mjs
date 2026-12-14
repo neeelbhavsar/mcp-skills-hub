@@ -10,6 +10,7 @@ import { fetchRepos } from "./fetch-repos.mjs";
 import { log, wellFormed } from "./lib/util.mjs";
 import { diffCatalogs } from "./lib/changes.mjs";
 import { evaluateChange, reportDecision } from "./lib/signature.mjs";
+import { updateRemoved } from "./lib/removed.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(__dirname, "..", "src", "data");
@@ -155,6 +156,9 @@ async function main() {
   const mcpsOut = await keepOrFail("mcps.json", mcps);
   const reposOut = await keepOrFail("repos.json", repos);
 
+  // Reads the on-disk catalogs, so it has to come before they are overwritten.
+  const removed = await updateRemoved(DATA_DIR, { skills: skillsOut, mcps: mcpsOut, repos: reposOut });
+
   await writeJSON("skills.json", skillsOut);
   await writeJSON("mcps.json", mcpsOut);
   await writeJSON("repos.json", reposOut);
@@ -173,6 +177,7 @@ async function main() {
     },
   });
 
+  await writeJSON("removed.json", removed);
   await writeJSON("changes.json", changes);
   await writeJSON("signature.json", decision.signature);
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NOINDEX_FOLLOW, isIndexableSkill } from "@/lib/indexable";
 import { notFound } from "next/navigation";
 import { skills, getSkill } from "@/lib/data";
 import { skillTitle, skillToCard } from "@/lib/view";
@@ -30,6 +31,7 @@ export async function generateMetadata({
     alternates: { canonical: path, types: { "text/markdown": `/md/skills/${slug}` } },
     // og:image comes from the sibling opengraph-image.tsx.
     openGraph: { type: "website", url: path, title: ogTitle(`${name} — Agent Skill`), description },
+    ...(isIndexableSkill(skill) ? {} : NOINDEX_FOLLOW),
   };
 }
 
