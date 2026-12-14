@@ -5929,6 +5929,2203 @@
     }
   },
   {
+    "id": "mcp:io-github-nymphar-ai-lead-scorer",
+    "name": "Lead Scorer",
+    "qualifiedName": "io.github.nymphar-ai/lead-scorer",
+    "slug": "io-github-nymphar-ai-lead-scorer",
+    "description": "Shared B2B marketing and sales workspace: monitor posts and comments, schedule approved LinkedIn content, score prospects, draft outreach and track opportunities through closing. Hosted server; sign in with OAuth. Proprietary licence.",
+    "category": "Marketing & Social",
+    "repository": "https://github.com/nymphar-ai/lead-scorer-plugin",
+    "homepage": "https://lead-scorer.com/docs/mcp",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.lead-scorer.com/mcp",
+        "headers": []
+      }
+    ],
+    "tools": [],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "auth",
+    "readme": {
+      "markdown": "# Lead Scorer Outreach plugin\n\nThe official public plugin for connecting Codex, ChatGPT and Claude Code to\n[Lead Scorer](https://lead-scorer.com).\n\nUse Lead Scorer to follow market conversations, turn what you learn into content, and track sales opportunities through closing.\n\n- **Market monitoring.** Follow posts by topic or creator on LinkedIn, X and Reddit. Read the comments already in a thread, draft a reply in your voice, and choose what to publish.\n- **Content.** Turn a signal into an editorial brief and draft a LinkedIn post. Once you approve the post and time, schedule it for automatic publication from your connected LinkedIn account.\n- **Prospecting.** Score prospects against the criteria for your product and prepare outreach for review.\n- **Sales opportunities.** Review interested replies, plan the next call or meeting, record the deal value and mark the opportunity won or lost when you decide.\n\nThese examples use the full hosted connector. The [Claude Directory edition](distributions/claude-directory) focuses on company shortlists and product scoring criteria.\n\nOne installation provides:\n\n- the hosted OAuth MCP at `https://mcp.lead-scorer.com/mcp`;\n- 32 skills for research, content planning, prospecting, enrichment and outreach;\n- source-backed company website summaries and product/ICP-specific AI analysis;\n- agent-native account onboarding, Pro subscription and credit top-ups;\n- secure hosted email and LinkedIn connection flows;\n- account-level sender signatures inherited by campaigns, with preflight protection;\n- human approval boundaries before payment, connection, credit use or sending.\n\nThe repository contains no API key, OAuth token, Stripe Price ID, card data or\nthird-party channel credential.\n\n## Install in Claude Code\n\n```bash\nclaude plugin marketplace add nymphar-ai/lead-scorer-plugin\nclaude plugin install lead-scorer-outreach@lead-scorer\n```\n\nRun `/reload-plugins` or start a new Claude Code session, then ask:\n\n> Show me which sales opportunities need a next step and when I last followed up.\n\nClaude opens the Lead Scorer OAuth flow in the browser. A new user can create\nan account there before granting MCP access.\n\n## Install in Codex\n\n```bash\ncodex plugin marketplace add nymphar-ai/lead-scorer-plugin --ref main\ncodex plugin add lead-scorer-outreach@lead-scorer\n```\n\nApprove the plugin and browser authentication, then start a new Codex task and\nask:\n\n> Turn one of this week’s market signals into a sourced LinkedIn draft for review.\n\n## Use Lead Scorer in Hermes Agent\n\nConnect the hosted MCP with Hermes's built-in OAuth support:\n\n```bash\nhermes mcp add lead-scorer --url https://mcp.lead-scorer.com/mcp --auth oauth\n```\n\nSign in to your Lead Scorer workspace when prompted. Open a new Hermes session and ask which approved LinkedIn posts are ready to schedule.\n\nThe repository also contains a portable Hermes plugin with all 32 skills. Hermes v1.0.2 validates this package and requires a maintainer review of an existing skill instruction before its default installer accepts it. The [plugin guide](plugins/lead-scorer-outreach/README.md#hermes-agent) describes its permissions and login.\n\n## Install the connector in Gemini CLI\n\n```bash\ngemini extensions install https://github.com/nymphar-ai/lead-scorer-plugin\n```\n\nRestart Gemini CLI and run `/mcp auth lead-scorer` to sign in to your Lead\nScorer workspace. This extension installs the hosted MCP connector.\n\n## Install the connector in Cline\n\nFrom Cline CLI, add the hosted server:\n\n```bash\ncline mcp install lead-scorer https://mcp.lead-scorer.com/mcp --transport streamable-http --yes\n```\n\nOpen the Lead Scorer sign-in when Cline asks to authorize the connection.\nThe server uses your own workspace.\n\n## Install the connector in Kiro\n\nOpen the link in Kiro and sign in to your Lead Scorer workspace when prompted.\nThe configuration leaves tool auto-approval empty.\n\n## Fallback: connect only the MCP\n\nClaude Code:\n\n```bash\nclaude mcp add --transport http --scope user lead-scorer https://mcp.lead-scorer.com/mcp\n```\n\nCodex can add the same Streamable HTTP URL as `lead_scorer`, then run:\n\n```bash\ncodex mcp login lead_scorer\n```\n\nThe fallback connects the tools but does not install the reviewed Skills.\n\n## Safety model\n\n- Login, signup and OAuth consent happen on Lead Scorer's hosted pages.\n- Card data is entered only in Stripe Checkout.\n- Email and LinkedIn credentials are entered only in the hosted connection flow.\n- A separate explicit approval is required before each checkout or channel connection.\n- Campaigns remain drafts until a human reviews and activates them.\n\n## Repository layout\n\n```text\n.agents/plugins/marketplace.json          Codex marketplace\n.claude-plugin/marketplace.json           Claude Code marketplace\nplugins/lead-scorer-outreach/\n  .codex-plugin/plugin.json               Codex manifest\n  .claude-plugin/plugin.json              Claude manifest\n  .mcp.json                               Hosted MCP configuration\n  assets/                                 Marketplace branding\n  skills/                                 32 reviewed Lead Scorer Skills\n```\n\n## Updating\n\nPlugin releases use semantic versions in both manifests and in the Claude\nmarketplace entry. The MCP remains hosted by Lead Scorer, so server-side tool\nfixes do not require republishing credentials or changing user configuration.\n\nEvery change under `plugins/lead-scorer-outreach/skills/` requires a version\nincrease in all three version fields, including changes to supporting files.\nCI compares pull requests with their base commit and main pushes with their\nprevious commit. It rejects skill changes without a strictly newer version.\nPublishing a Git tag alone does not update clients following `main`; merge the\nskills and version bump into `main` together.\n\n### Codex clients\n\nRegister the GitHub marketplace using the installation command above so Codex\ncan fetch new releases. The `source: local` entry inside our marketplace remains\ncorrect: it points to the plugin withi\n\n…",
+      "truncated": true,
+      "url": "https://github.com/nymphar-ai/lead-scorer-plugin#readme"
+    }
+  },
+  {
+    "id": "mcp:io-improvado-mcp",
+    "name": "Improvado",
+    "qualifiedName": "io.improvado/mcp",
+    "slug": "io-improvado-mcp",
+    "description": "Query the advertising, analytics and CRM data you have connected to Improvado. Hosted server; sign in to your Improvado account with OAuth.",
+    "category": "Marketing & Social",
+    "repository": "https://github.com/tekliner/improvado-mcp",
+    "homepage": "https://improvado.io/docs-section-topic/improvado-mcp",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/",
+        "headers": []
+      }
+    ],
+    "tools": [],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "auth",
+    "readme": {
+      "markdown": "# Improvado MCP: the official MCP server for marketing data in Claude, ChatGPT, Cursor, VS Code, Gemini CLI and Codex\n\n  \n  \n  \n\nImprovado MCP is a hosted, remote [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server from [Improvado](https://improvado.io). It lets AI agents such as Claude, ChatGPT, Cursor, VS Code with GitHub Copilot, Gemini CLI and Codex query the marketing data your Improvado workspace has connected: advertising, web analytics and CRM sources. You sign in with your Improvado login through OAuth; there are no API keys to manage. This repository is maintained by Improvado and holds the setup guide, install buttons and listing manifests. Improvado hosts the server; its implementation is proprietary and not in this repository.\n\n**Server URL:** `https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/`\n\nNew users create a free account at `ai.improvado.io` with a work email. Existing Improvado customers use `report.improvado.io` or their company's own Improvado domain instead, see [Install in your AI client](#install-in-your-ai-client).\n\n**Quick start (Claude Code):**\n\n```bash\nclaude mcp add --transport http improvado https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/\n```\n\nThen open Claude Code and complete the Improvado sign-in prompt. Every other client is covered in [Install in your AI client](#install-in-your-ai-client).\n\n## Contents\n\n- [What Improvado MCP does](#what-improvado-mcp-does)\n- [Who it is for](#who-it-is-for)\n- [Install in your AI client](#install-in-your-ai-client)\n- [What you can ask](#what-you-can-ask)\n- [How sign-in and data access work](#how-sign-in-and-data-access-work)\n- [FAQ](#faq)\n- [For AI agents, crawlers and registries](#for-ai-agents-crawlers-and-registries)\n- [Where Improvado MCP is listed](#where-improvado-mcp-is-listed)\n- [Related repositories](#related-repositories)\n- [What is in this repository](#what-is-in-this-repository)\n- [Privacy, terms and support](#privacy-terms-and-support)\n- [License](#license)\n\n## What Improvado MCP does\n\n  \n  \n  \n\nThree steps: add the server URL in your AI client, sign in with Improvado, ask questions in plain language.\n\n- **One connection for every channel.** Your AI client talks to one MCP server; the server reaches the sources your Improvado workspace has connected. Improvado supports 1,400+ data sources and 46,000+ unified metrics ([Improvado MCP documentation](https://improvado.io/docs-section-topic/improvado-mcp)).\n- **Plain-language questions, governed answers.** Ask about spend, performance and conversions across channels; the answer uses the data and permissions of your workspace.\n- **Works in the client you already use.** Claude Desktop and claude.ai, Claude Code, ChatGPT, Cursor, VS Code, Gemini CLI, Codex, Antigravity, Microsoft Copilot Studio, Microsoft 365 Copilot and any MCP client that supports remote HTTP servers with OAuth.\n- **Nothing to host.** Improvado runs the server. The install buttons and manifests in this repository only add the server URL to your client.\n\n## Who it is for\n\n- **Marketers and marketing analysts** who want cross-channel answers without exports and spreadsheets.\n- **Marketing operations and performance teams** who want to check pacing, compare channels and build a weekly summary from one place.\n- **Data and BI engineers** who want a standard MCP endpoint for internal agents instead of maintaining connectors per platform.\n- **Agencies** that manage several Improvado workspaces and want each user to see only what their permissions allow.\n\n## Install in your AI client\n\n  \n  \n  \n\nYou need an Improvado account with access to the workspace you want to use. New users can create a free account at `ai.improvado.io` with a work email. Authenticate through your client's OAuth flow. Never share credentials in chat or commit them to this repository. For Microsoft Copilot, enter the issued client credentials only in the configuration fields named by the official guide.\n\nThe URLs below use `ai.improvado.io`, where new users sign up. Existing Improvado customers replace `ai.improvado.io` with the domain they sign in on: `report.improvado.io` for standard accounts, or the company's own domain (`https://<your-domain>/experimental/agent/api/mcp-customer/v1/invoke/`). An account exists on one domain only, so another domain will not authenticate you. The install buttons use `ai.improvado.io`.\n\n### Claude Desktop and claude.ai\n\n1. Open **Customize > Connectors** (Claude Desktop) or **Settings > Connectors** (claude.ai) and choose **Add custom connector**.\n2. Paste `https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/` and select **Connect**.\n3. Complete the Improvado sign-in prompt. The connector appears in your active list once authorized.\n\n### Claude Code\n\nOption A, one command:\n\n```bash\nclaude mcp add --transport http improvado https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/\n```\n\nOption B, the Claude Code plugin from this repository (adds the same server):\n\n```bash\nclaude plugin marketplace add tekliner/improvado-mcp\nclaude plugin install improvado@improvado\n```\n\nOption C, add to your project's `.mcp.json`:\n\n```json\n{\n  \"mcpServers\": {\n    \"improvado\": {\n      \"type\": \"http\",\n      \"url\": \"https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/\"\n    }\n  }\n}\n```\n\nOn first use, authorize with your Improvado account.\n\n### ChatGPT\n\n1. In ChatGPT, open **Apps** in the left sidebar and search for **Improvado**.\n2. Select **Improvado AI Agent**, then **Connect**.\n3. Sign in with your Improvado account. The same authorization also makes Improvado available in OpenAI Codex and Codex CLI.\n\n### Cursor\n\nUse the **Install in Cursor** button at the top of this page, or add this to `~/.cursor/mcp.json`:\n\n```json\n{\n  \"mcpServers\": {\n    \"improvado\": {\n      \"url\": \"https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/\"\n    }\n  }\n}\n```\n\n### VS Code with GitHub Copilot\n\nUse the **Install\n\n…",
+      "truncated": true,
+      "url": "https://github.com/tekliner/improvado-mcp#readme"
+    }
+  },
+  {
+    "id": "mcp:io-github-cooldk-kunavo-mcp",
+    "name": "Kunavo",
+    "qualifiedName": "io.github.cooldk/kunavo-mcp",
+    "slug": "io-github-cooldk-kunavo-mcp",
+    "description": "Adapter for the Kunavo AI API gateway: list models with live prices, run chat and image, video and music generation, poll media tasks, and read the key's usage and balance. Open source; generation is paid and needs a Kunavo API key with prepaid balance. Node.js 20.3+.",
+    "category": "AI & Memory",
+    "repository": "https://github.com/cooldk/kunavo-mcp",
+    "homepage": "https://kunavo.com",
+    "packages": [
+      {
+        "registryType": "npm",
+        "identifier": "kunavo-mcp",
+        "version": "0.1.0",
+        "transport": "stdio",
+        "env": [
+          {
+            "name": "KUNAVO_API_KEY",
+            "description": "Your Kunavo API key (it starts with sk-kn-), from https://kunavo.com/app/keys",
+            "required": true,
+            "secret": true,
+            "format": null
+          },
+          {
+            "name": "KUNAVO_BASE_URL",
+            "description": "The API's base URL. Leave unset to use https://api.kunavo.com/v1",
+            "required": false,
+            "secret": false,
+            "format": null
+          }
+        ],
+        "weeklyDownloads": 95,
+        "lastPublished": "2026-11-28T14:20:26.192Z",
+        "firstPublished": "2026-11-28T14:19:09.823Z",
+        "deprecated": false,
+        "declaredRepo": "cooldk/kunavo-mcp",
+        "repoMatchesRegistry": null
+      }
+    ],
+    "remotes": [],
+    "tools": [
+      {
+        "name": "list_models",
+        "description": "The models the key can call right now, with their listed prices in US dollars (every tier's, on a model priced by resolution or render speed), the clip lengths a video model priced per second takes, and what each model takes. Filter by kind",
+        "inputs": null
+      },
+      {
+        "name": "chat",
+        "description": "Sends a prompt to a text model and returns the answer with its token counts.",
+        "inputs": null
+      },
+      {
+        "name": "generate_image",
+        "description": "An image from a prompt. Takes a shape (`size`), on models that have them a resolution or render-speed tier (one the model lists; the API refuses another), and an `idempotency_key`.",
+        "inputs": null
+      },
+      {
+        "name": "edit_image",
+        "description": "Changes an image, or makes one from reference images, with an optional mask. Sources are URLs or local image files. Takes an `idempotency_key`.",
+        "inputs": null
+      },
+      {
+        "name": "generate_video",
+        "description": "Starts a video from a prompt and optional images; takes length, shape, resolution and an `idempotency_key`.",
+        "inputs": null
+      },
+      {
+        "name": "generate_music",
+        "description": "Starts a song from a description, or from lyrics with a style; takes an `idempotency_key`. One request makes two tracks.",
+        "inputs": null
+      },
+      {
+        "name": "get_task",
+        "description": "The state of an image, video or music task, and its result URLs once it is done.",
+        "inputs": null
+      },
+      {
+        "name": "get_balance",
+        "description": "What the key can spend right now: the wallet, what running tasks hold, what is available, what is left under the key's monthly limit and the account's cap, and whether auto-recharge is on.",
+        "inputs": null
+      },
+      {
+        "name": "get_usage",
+        "description": "Requests, errors, tokens and cost of the API key, per day or hour, optionally per model.",
+        "inputs": null
+      }
+    ],
+    "license": "MIT",
+    "stars": null,
+    "source": "MCP Registry",
+    "updatedAt": null,
+    "repoMeta": null,
+    "inspection": {
+      "name": "kunavo-mcp",
+      "version": "0.1.0",
+      "status": "ok",
+      "filesScanned": 11,
+      "filesTotal": 11,
+      "bundledFiles": 0,
+      "capabilities": [
+        {
+          "id": "filesystem",
+          "evidence": [
+            {
+              "file": "dist/local-image.js",
+              "line": 20,
+              "detail": "imports fs",
+              "bundled": false
+            },
+            {
+              "file": "dist/local-image.js",
+              "line": 21,
+              "detail": "imports fs/promises",
+              "bundled": false
+            }
+          ]
+        },
+        {
+          "id": "network",
+          "evidence": [
+            {
+              "file": "dist/http.js",
+              "line": 27,
+              "detail": "imports http",
+              "bundled": false
+            }
+          ]
+        },
+        {
+          "id": "env",
+          "evidence": [
+            {
+              "file": "dist/index.js",
+              "line": 18,
+              "detail": "reads process.env",
+              "bundled": false
+            }
+          ]
+        },
+        {
+          "id": "system",
+          "evidence": [
+            {
+              "file": "dist/local-image.js",
+              "line": 22,
+              "detail": "imports os",
+              "bundled": false
+            }
+          ]
+        }
+      ],
+      "maintainers": 1,
+      "publishedBy": "cooldk",
+      "trustedPublisher": null,
+      "provenance": false,
+      "signed": true,
+      "installScripts": null,
+      "unpackedSize": 213181,
+      "fileCount": 26,
+      "analyzedAt": "2026-12-14T19:18:06.564Z"
+    },
+    "readme": {
+      "markdown": "# Kunavo MCP server\n\nAn [MCP](https://modelcontextprotocol.io) server for [Kunavo](https://kunavo.com),\nan AI API gateway: text, image, video and music models from several providers\nbehind one API key and one prepaid balance.\n\nWith it an agent can list the models and their live prices, ask another text\nmodel, generate and edit images, start video and music jobs and follow them to\nthe result, and read what its API key has spent.\n\n- npm: `kunavo-mcp`\n- Transports: stdio, and Streamable HTTP\n- Needs: Node.js 20.3 or newer, and a Kunavo API key from <https://kunavo.com/app/keys>\n\n## Set it up\n\nThe server is started by your MCP client. It reads the key from the\n`KUNAVO_API_KEY` environment variable.\n\n**Claude Code**\n\n```bash\nclaude mcp add kunavo -e KUNAVO_API_KEY=sk-kn-your-key -- npx -y kunavo-mcp\n```\n\n**Claude Desktop, Cursor, and other clients that take an `mcpServers` entry**\n\n```json\n{\n  \"mcpServers\": {\n    \"kunavo\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"kunavo-mcp\"],\n      \"env\": { \"KUNAVO_API_KEY\": \"sk-kn-your-key\" }\n    }\n  }\n}\n```\n\nWithout a key the server still starts and lists its tools; each call then\nanswers that `KUNAVO_API_KEY` is missing, instead of the server dying where\nnobody reads its log.\n\n## Tools\n\n| Tool | What it does | Charged |\n| --- | --- | --- |\n| `list_models` | The models the key can call right now, with their listed prices in US dollars (every tier's, on a model priced by resolution or render speed), the clip lengths a video model priced per second takes, and what each model takes. Filter by kind (`endpoint`) or by text (`search`). | No |\n| `chat` | Sends a prompt to a text model and returns the answer with its token counts. | Per token |\n| `generate_image` | An image from a prompt. Takes a shape (`size`), on models that have them a resolution or render-speed tier (one the model lists; the API refuses another), and an `idempotency_key`. | Per image |\n| `edit_image` | Changes an image, or makes one from reference images, with an optional mask. Sources are URLs or local image files. Takes an `idempotency_key`. | Per image |\n| `generate_video` | Starts a video from a prompt and optional images; takes length, shape, resolution and an `idempotency_key`. | Per video or per second |\n| `generate_music` | Starts a song from a description, or from lyrics with a style; takes an `idempotency_key`. One request makes two tracks. | Per request |\n| `get_task` | The state of an image, video or music task, and its result URLs once it is done. | No |\n| `get_balance` | What the key can spend right now: the wallet, what running tasks hold, what is available, what is left under the key's monthly limit and the account's cap, and whether auto-recharge is on. | No |\n| `get_usage` | Requests, errors, tokens and cost of the API key, per day or hour, optionally per model. | No |\n\nThe server also has one resource, `kunavo://models` (the same catalog as\n`list_models`, as JSON), and three prompts: `choose_model`, `create_video` and\n`spend_report`.\n\n### Models are read, not built in\n\nThe server knows no model by name. `list_models` asks the API, which lists what\nthe key can call at that moment; a model that is switched off or paused is not\nin the list. Before a tool spends anything it checks the model against that\nlist, and answers a wrong one with the models that tool does take.\n\nIt checks what the request asks of the model, too. The list gives each model\nits capabilities: whether it takes a source image, several images, a mask, a\nfirst and a last frame, reference images. The API refuses a request that\nbrings what its model does not take, with a 400 that names the field, and it\ngoes by the same list. So a mask, a second image or a frame for a model the\nlist says does not take it is not sent at all: the tool says so and names the\nmodels that do. What else the API refuses, such as more images than a model\ntakes (`list_models` gives each model's `max_input_images` and\n`max_reference_images`), is left to it, and its 400 is passed on with its\nmessage.\n\n### Generation is a task\n\nImages, video and music are submitted as tasks and polled. An MCP client gives\na tool call about a minute, and a clip takes longer than that. So:\n\n- `generate_image` and `edit_image` wait 40 seconds for the image\n  (`wait_seconds`, 0 to 45) and return it if it is ready by then.\n- `generate_video` and `generate_music` return the task at once\n  (`wait_seconds` is 0 unless you set it).\n- A task that is not finished comes back with its id (`img_…`, `vid_…`,\n  `msc_…`) and its status. `get_task` reads it again, and waits 20 seconds for\n  it unless told otherwise.\n- Every tool call is over within 55 seconds, whatever the API does, the tools\n  that only read included. A call the client has given up on could still have\n  submitted something, and then nobody would hold the task's id. So each\n  request a tool makes is given what is left of the call's time and no more,\n  a second try of a request among them; when the model list or a large source\n  image has used the time up, the tool submits nothing and says so.\n- Once a task exists its id is in the answer, even when the polls after the\n  submit could not be read. The answer then says so, beside the id.\n\nA finished result is a URL. A URL on `files.kunavo.com` is Kunavo's own copy\nand does not expire; when a result says `archived: false`, the URL is the model\nprovider's temporary one. A music track's `stream_url` is always the\nprovider's. A task can be read for at least 30 days.\n\n`chat` waits 50 seconds for the answer (`timeout_seconds`, up to 280 for a\nclient that allows a longer tool call) and is not streamed. The call is over\nat most 5 seconds after that.\n\n## What it will and will not do with your money\n\n- `list_models`, `get_balance`, `get_task` and `get_usage` cost nothing. Every\n  other tool says in its description that it spends the balance.\n- A price in `list_models` is the model's listed price. On a model priced by\n  resolution or render speed it is given tier by ti\n\n…",
+      "truncated": true,
+      "url": "https://github.com/cooldk/kunavo-mcp#readme"
+    },
+    "toolsSource": "readme"
+  },
+  {
+    "id": "mcp:gg-mint-mcp-mcp",
+    "name": "Mint",
+    "qualifiedName": "gg.mint.mcp/mcp",
+    "slug": "gg-mint-mcp-mcp",
+    "description": "Browse your Mint 3D assets, check generation status, and generate or revise static textured 3D models. Hosted server; account actions sign in with OAuth and generation spends Mint Credits.",
+    "category": "Design & Media",
+    "repository": null,
+    "homepage": "https://mcp.mint.gg",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.mint.gg/mcp",
+        "headers": []
+      }
+    ],
+    "tools": [
+      {
+        "name": "open_mint",
+        "description": "Open the Mint plugin's interactive Home when the user asks to open Mint or browse their library. Chat launches prefer inline display, with an Expand action for the full view. Browse owned Projects, packs, models, worlds, and media, or switch to Explore for featured public models, worlds, packs, materials, and starter Projects; add items to chat explicitly from their detail views.",
+        "inputs": [
+          {
+            "name": "project_filter",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "active",
+              "archived",
+              "all"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "open_model",
+        "description": "Open an owned final 3D model in the interactive Mint viewer inside Codex. After model generation reaches final, call this tool with the model ID so the user can inspect it. It does not start generation or spend credits.",
+        "inputs": [
+          {
+            "name": "model_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "asset_pack_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "open_world",
+        "description": "Open an owned ready world in Mint's interactive Gaussian splat viewer inside Codex. Streams the world's RAD asset without starting generation or spending credits.",
+        "inputs": [
+          {
+            "name": "world_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "open_model_file",
+        "description": "Display a host-provided GLB or Gaussian splat file (PLY, SPZ, SPLAT, KSPLAT, SOG, RAD) in Mint using the host resource bridge. The remote server does not read the local filesystem. Splat files must be self-contained.",
+        "inputs": [
+          {
+            "name": "file",
+            "type": "object",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "open_asset",
+        "description": "Open an owned video, audio asset, image, or material inside Mint Home. Material Pack members retain their pack access checks. Previewing does not start generation or spend credits; Add to chat is a separate action.",
+        "inputs": [
+          {
+            "name": "asset_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "video",
+              "audio",
+              "image",
+              "material"
+            ]
+          },
+          {
+            "name": "asset_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "material_pack_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "material_pack_item_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "browse_explore",
+        "description": "Browse the same curated public feeds as Mint Explore: 3D models, worlds, asset packs, materials, and starter Projects. Browsing does not attach context or change the account.",
+        "inputs": [
+          {
+            "name": "category",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "models",
+              "worlds",
+              "asset-packs",
+              "materials",
+              "projects"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "open_explore_asset",
+        "description": "Preview a publicly visible Mint model, world, material, or asset pack using the main app public content permissions. Pack member previews validate public pack membership.",
+        "inputs": [
+          {
+            "name": "asset_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "model",
+              "world",
+              "material",
+              "asset_pack"
+            ]
+          },
+          {
+            "name": "asset_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "asset_pack_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "copy_explore_project",
+        "description": "Copy a featured starter Project into the connected account after the user chooses Use project. Retain request_id when retrying a start; use operation_id to check status or retry a failed copy. No generation is started.",
+        "inputs": [
+          {
+            "name": "action",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "start",
+              "status",
+              "retry"
+            ]
+          },
+          {
+            "name": "entry_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "request_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "operation_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "who_am_i",
+        "description": "Return the authenticated Mint user identity, granted scopes, scope-backed asset-pipeline capabilities, preflight readiness, subscription summary, and compact credit summary with credits.usageCredits for non-expiring Usage Credits. Call once before the first billable multi-asset workflow; when preflight is not ready, follow recommendedAction on the connected Mint MCP server instead of trying anothe",
+        "inputs": null
+      },
+      {
+        "name": "get_credits_balance",
+        "description": "Return the authenticated Mint user's available and reserved credit balance, including credits.usageCredits for non-expiring Usage Credits, plus generation spend-gate details without payment-provider or internal database identifiers.",
+        "inputs": null
+      },
+      {
+        "name": "get_mint_context",
+        "description": "Return a bounded orientation snapshot of the authenticated account, credits, active Project, recent Projects, and recent assets.",
+        "inputs": null
+      },
+      {
+        "name": "list_projects",
+        "description": "List the authenticated user's Mint Projects with archive state, chat count, latest chat, active state, and timestamps.",
+        "inputs": [
+          {
+            "name": "include_archived",
+            "type": "boolean",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "create_project",
+        "description": "Create a personal Mint Project without changing the user's active Project in the Mint web app.",
+        "inputs": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "rename_project",
+        "description": "Rename one owned Mint Project.",
+        "inputs": [
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": "Mint Project ID.",
+            "required": true
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "archive_project",
+        "description": "Archive an owned Mint Project. The final active Project and Projects with active generation or chat transfers cannot be archived.",
+        "inputs": [
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": "Mint Project ID.",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "restore_project",
+        "description": "Restore an archived Mint Project without changing the user's active Project in the Mint web app.",
+        "inputs": [
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": "Mint Project ID.",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "list_my_assets",
+        "description": "List owned world, model, asset pack, material, material pack, Image, and video/audio assets with normalized summary fields. Pass project_id to filter to one active Project; omit it for account-wide All Assets, including projectless API assets labeled source=api. Pass asset_type to browse one category without querying the others. The optional limit is an integer from 1 through 50. Generated assets ",
+        "inputs": [
+          {
+            "name": "asset_type",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "world",
+              "model",
+              "asset_pack",
+              "material",
+              "material_pack",
+              "image",
+              "audio",
+              "video"
+            ]
+          },
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": "Maximum number of assets to return, from 1 through 50.",
+            "required": false
+          },
+          {
+            "name": "cursor",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "get_asset",
+        "description": "Fetch one owned world, model, asset pack, material, material pack, Image, or video/audio asset by type and ID. Returns chatUrl, previewImageUrl, item/map descriptors, Image and video/audio readiness, capability flags, and nextSteps when available. Failed assets include failureClass, failureCode, a safe failureReason, moderationCategories when content policy labels are available, retryable, and ret",
+        "inputs": [
+          {
+            "name": "asset_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "world",
+              "model",
+              "asset_pack",
+              "material",
+              "material_pack",
+              "image",
+              "audio",
+              "video"
+            ]
+          },
+          {
+            "name": "asset_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "wait_for_status",
+        "description": "Briefly poll an owned world, model, asset pack, material, material pack, Image, or video/audio asset until it reaches a terminal status or an optional asset stage, then return current status with chatUrl, typed failure diagnostics, safe moderationCategories when available, retry guidance, and nextSteps. timeout_ms is optional, defaults to 30000, and must not exceed 60000; omit it to use the defaul",
+        "inputs": [
+          {
+            "name": "asset_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "world",
+              "model",
+              "asset_pack",
+              "material",
+              "material_pack",
+              "image",
+              "audio",
+              "video"
+            ]
+          },
+          {
+            "name": "asset_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "timeout_ms",
+            "type": "integer",
+            "description": "Optional short-wait timeout in milliseconds. Defaults to 30000 and must not exceed 60000; omit it to use the default.",
+            "required": false
+          },
+          {
+            "name": "poll_interval_ms",
+            "type": "integer",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "until_stage",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "preview",
+              "final"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "wait_for_many",
+        "description": "Briefly poll 1-25 owned world, model, asset-pack, material, material-pack, Image, or audio assets in one bounded request. timeout_ms is optional, defaults to 30000, and must not exceed 60000; omit it to use the default. Uses one optional until_stage and shared timeout, preserves input order, and returns per-asset status, stage, chatUrl, typed failure diagnostics, safe moderationCategories when ava",
+        "inputs": [
+          {
+            "name": "assets",
+            "type": "array",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "timeout_ms",
+            "type": "integer",
+            "description": "Optional shared short-wait timeout in milliseconds. Defaults to 30000 and must not exceed 60000; omit it to use the default.",
+            "required": false
+          },
+          {
+            "name": "poll_interval_ms",
+            "type": "integer",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "until_stage",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "preview",
+              "final"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "upload_reference_image",
+        "description": "Upload a reusable reference image into an explicit Mint Project; project_id is required. Prefer source_url here for public direct image URLs. Simple public share pages with og:image, twitter:image, or image_src metadata may also work. You can also pass a public reference URL directly to start_world_generation / start_model_generation as image_url. Use base64_data only when you have local bytes tha",
+        "inputs": [
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Public direct image URL. Simple share pages with public image metadata may also work.",
+            "required": false
+          },
+          {
+            "name": "base64_data",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "file_name",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "content_type",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "image/jpeg",
+              "image/png",
+              "image/gif",
+              "image/webp"
+            ]
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "start_world_generation",
+        "description": "Start a Mint world generation lifecycle from prompt and optional image inputs, creating a new Mint chat unless chat_id is supplied. project_id is required when chat_id is absent; when both are supplied they must match. This is an explicit environment-level operation with a longer generation and post-processing lifecycle: prefer discrete model or asset-pack generation for ordinary 3D scene composit",
+        "inputs": [
+          {
+            "name": "prompt",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "mode",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "auto",
+              "review"
+            ]
+          },
+          {
+            "name": "display_name_hint",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "chat_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "image_url",
+            "type": "string",
+            "description": "Public direct image URL. Simple share pages with public image metadata may also work.",
+            "required": false
+          },
+          {
+            "name": "source_images",
+            "type": "array",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Source-page metadata only. Mint does not fetch this URL; use image_url or source_images for reference images.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "start_model_generation",
+        "description": "Start a Mint 3D model generation lifecycle from prompt and optional image input, creating a new Mint chat unless chat_id is supplied. project_id is required when chat_id is absent; when both are supplied they must match. Provide a prompt, an image, or both. Image-only prompts are supported. Reference images: pass a public direct image URL via image_url; simple public share pages with og:image, twi",
+        "inputs": [
+          {
+            "name": "prompt",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "mode",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "auto",
+              "review"
+            ]
+          },
+          {
+            "name": "display_name_hint",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "chat_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "image_url",
+            "type": "string",
+            "description": "Public direct image URL. Simple share pages with public image metadata may also work.",
+            "required": false
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Source-page metadata only. Mint does not fetch this URL; use image_url for reference images.",
+            "required": false
+          },
+          {
+            "name": "riggable_character",
+            "type": "object",
+            "description": "Set when the user wants a humanoid character suitable for rigging or animation, or explicitly asks for an A-pose or T-pose. Use pose=t_pose by default; use a_pose only when the user explicitly asks fo",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "get_benchmark_challenge",
+        "description": "Fetch the Mini Cooper benchmark prompt, public reference images, entry requirements, and scoring rubric. Read this before starting a generation for the challenge.",
+        "inputs": null
+      },
+      {
+        "name": "start_benchmark_generation",
+        "description": "Start a fresh Mint Modeler run for the Mini Cooper benchmark using Mint’s fixed brief and eight official images. Set the user-authorized max_credits, quality_tier, and a stable request_id. This starts paid work on the connected account. Poll get_modeler_operation, then submit the completed operation with submit_benchmark_entry.",
+        "inputs": [
+          {
+            "name": "quality_tier",
+            "type": "string",
+            "description": "Low (default) reserves 2,000 Credits, Medium 8,000, High 25,000, Max 100,000, Ultra 625,000. Choose the user's tier before spending.",
+            "required": false,
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "max",
+              "ultra"
+            ]
+          },
+          {
+            "name": "max_credits",
+            "type": "integer",
+            "description": "User-authorized Credit ceiling. Must cover the tier's price. Only the tier's price is reserved; actual usage up to that price is charged.",
+            "required": true
+          },
+          {
+            "name": "request_id",
+            "type": "string",
+            "description": "Stable unique ID for this request, such as a UUID. Reuse it with identical inputs after a timeout; use a new ID for new work.",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "submit_benchmark_entry",
+        "description": "Score an original delivery from start_benchmark_generation in the connected Mint account. Confirm the model was made for the challenge and the user has permission to submit it. Ask before publishing. publish=true publicly lists both the comparison model and score anonymously. Returns a submission ID. Retrying with the same settings is safe and does not spend Credits.",
+        "inputs": [
+          {
+            "name": "operation_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "attest",
+            "type": "boolean",
+            "description": "Confirm the model was made for this challenge and you have permission to submit it.",
+            "required": true
+          },
+          {
+            "name": "publish",
+            "type": "boolean",
+            "description": "Publish the comparison model and score anonymously on mint.gg/benchmark.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "get_benchmark_entry",
+        "description": "Read the connected account’s benchmark submission and pillar scores. Poll every 10 seconds while scoring. Does not spend Credits.",
+        "inputs": [
+          {
+            "name": "submission_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "start_modeler_generation",
+        "description": "Create a detailed static GLB with Mint Modeler from text, owned reference-image IDs, or both. This is the Modeler workflow, separate from start_model_generation and its Preview presets. Choose quality_tier (low, the default, 2,000; medium 8,000; high 25,000; max 100,000; ultra 625,000 Credits), provide the user's max_credits and a stable request_id. The limit must cover the tier price. Reserves th",
+        "inputs": [
+          {
+            "name": "prompt",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "reference_image_ids",
+            "type": "array",
+            "description": "referenceAssetId values returned by upload_reference_image (not its imageUrl): up to 8, or up to 50 on any subscription plan. The upload needs a project_id; any owned Project works.",
+            "required": false
+          },
+          {
+            "name": "quality_tier",
+            "type": "string",
+            "description": "Low (default) reserves 2,000 Credits, Medium 8,000, High 25,000, Max 100,000, Ultra 625,000. Choose the user's tier before spending.",
+            "required": false,
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "max",
+              "ultra"
+            ]
+          },
+          {
+            "name": "max_credits",
+            "type": "integer",
+            "description": "User-authorized Credit ceiling. Must cover the tier's price. Only the tier's price is reserved; actual usage up to that price is charged.",
+            "required": true
+          },
+          {
+            "name": "request_id",
+            "type": "string",
+            "description": "Stable unique ID for this request, such as a UUID. Reuse it with identical inputs after a timeout; use a new ID for new work.",
+            "required": true
+          },
+          {
+            "name": "conversation_id",
+            "type": "string",
+            "description": "Existing owned Modeler session. Omit to create a session.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "revise_modeler_model",
+        "description": "Revise a successful owned Modeler model into a new static GLB, preserving the original and joining its session when conversation_id is omitted. Supply model_id, the changes in prompt or owned reference_image_ids, quality_tier, the user's max_credits, and a stable request_id. Uses the same tier prices, moderation, reservation, and safe-retry rules as start_modeler_generation. This starts paid work ",
+        "inputs": [
+          {
+            "name": "prompt",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "reference_image_ids",
+            "type": "array",
+            "description": "referenceAssetId values returned by upload_reference_image (not its imageUrl): up to 8, or up to 50 on any subscription plan. The upload needs a project_id; any owned Project works.",
+            "required": false
+          },
+          {
+            "name": "quality_tier",
+            "type": "string",
+            "description": "Low (default) reserves 2,000 Credits, Medium 8,000, High 25,000, Max 100,000, Ultra 625,000. Choose the user's tier before spending.",
+            "required": false,
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "max",
+              "ultra"
+            ]
+          },
+          {
+            "name": "max_credits",
+            "type": "integer",
+            "description": "User-authorized Credit ceiling. Must cover the tier's price. Only the tier's price is reserved; actual usage up to that price is charged.",
+            "required": true
+          },
+          {
+            "name": "request_id",
+            "type": "string",
+            "description": "Stable unique ID for this request, such as a UUID. Reuse it with identical inputs after a timeout; use a new ID for new work.",
+            "required": true
+          },
+          {
+            "name": "conversation_id",
+            "type": "string",
+            "description": "Existing owned Modeler session. Omit to create a session.",
+            "required": false
+          },
+          {
+            "name": "model_id",
+            "type": "string",
+            "description": "Successful owned Modeler model to revise. The original is preserved.",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "get_modeler_operation",
+        "description": "Read an owned Modeler operation's stage, recent progress, model resource, session link, and Credit settlement. Poll about every 10 seconds. A succeeded operation's GLB can be retrieved through get_asset_artifact_manifest even while modeler.billingState is pending. Continue checking until billingState is settled to verify finalized Credits and released reservations. Does not start work or spend Cre",
+        "inputs": [
+          {
+            "name": "operation_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "cancel_modeler_operation",
+        "description": "Cancel an owned Modeler operation at the user's request. Already-incurred usage may be charged up to its reserved tier price; cancellation is not a promise of a full refund. Repeated cancellation is safe. Poll get_modeler_operation until Credit settlement. Cannot cancel other generation workflows.",
+        "inputs": [
+          {
+            "name": "operation_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "retry_generation",
+        "description": "Retry a failed standalone Mint model or world in its existing chat. Transient backend failures may reuse the original prompt. Moderation failures require a changed prompt. Quota and invalid-input failures must be resolved before starting again. mode: \"auto\" is the default and proceeds through final generation; use review only when the user explicitly wants to inspect or revise the new preview. The",
+        "inputs": [
+          {
+            "name": "asset_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "world",
+              "model"
+            ]
+          },
+          {
+            "name": "asset_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "prompt",
+            "type": "string",
+            "description": "Optional replacement prompt. Required when the previous prompt was blocked by moderation.",
+            "required": false
+          },
+          {
+            "name": "mode",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "auto",
+              "review"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "start_asset_pack_generation",
+        "description": "Start a Mint asset-pack lifecycle from an explicit item plan. project_id is required when chat_id is absent; when both are supplied they must match. Use when the user wants a coherent set, kit, roster, lineup, or variations of model-ready assets. Supply prompt, asset_pack_type, style_guide, and 2-25 item prompts; item_count must match items when supplied. mode: \"auto\" is the default and proceeds t",
+        "inputs": [
+          {
+            "name": "prompt",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "mode",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "auto",
+              "review"
+            ]
+          },
+          {
+            "name": "display_name_hint",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "chat_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "image_url",
+            "type": "string",
+            "description": "Public direct image URL. Simple share pages with public image metadata may also work.",
+            "required": false
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Source-page metadata only. Mint does not fetch this URL; use image_url for reference images.",
+            "required": false
+          },
+          {
+            "name": "asset_pack_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "game_asset_pack",
+              "city_asset_pack",
+              "character_asset_pack",
+              "car_asset_pack",
+              "furniture_asset_pack",
+              "vegetation_asset_pack",
+              "food_asset_pack",
+              "animal_asset_pack",
+              "aircraft_asset_pack",
+              "electronics_asset_pack",
+              "industrial_asset_pack",
+              "interior_asset_pack"
+            ]
+          },
+          {
+            "name": "item_count",
+            "type": "integer",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "style_guide",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "view_guide",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "array",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "riggable_character",
+            "type": "object",
+            "description": "Set when a humanoid character or character pack is intended for rigging/animation, or when the user asks for an A-pose or T-pose. Presence means empty hands and a strict front-facing camera are requir",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "revise_asset_pack_preview",
+        "description": "Revise preview-ready asset-pack items with explicit feedback. Use scope \"all_items\" for pack-wide style or consistency changes, or scope \"items\" with exact item_ids for specific items. mode: \"auto\" is the default and lets revised item previews continue to final generation; set mode: \"review\" only when the user explicitly asks to inspect or approve the revised item previews first. The tool appends ",
+        "inputs": [
+          {
+            "name": "asset_pack_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "mode",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "auto",
+              "review"
+            ]
+          },
+          {
+            "name": "feedback",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "all_items",
+              "items"
+            ]
+          },
+          {
+            "name": "item_ids",
+            "type": "array",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "display_name_hint",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "revision_edit_strength",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "surgical",
+              "style",
+              "structural"
+            ]
+          },
+          {
+            "name": "riggable_character",
+            "type": "object",
+            "description": "Set when a humanoid character or character pack is intended for rigging/animation, or when the user asks for an A-pose or T-pose. Presence means empty hands and a strict front-facing camera are requir",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "approve_asset_pack_generation",
+        "description": "Continue selected review-mode asset-pack preview items into final 3D model generation. Use item_ids to approve a subset, otherwise Mint approves eligible selected/all items according to the runtime. Use this when the user intentionally chose review mode or is continuing existing preview-ready pack items.",
+        "inputs": [
+          {
+            "name": "asset_pack_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "item_ids",
+            "type": "array",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "regenerate_asset_pack_failed_items",
+        "description": "Regenerate failed final 3D items inside an owned asset pack after partial completion. By default, retries all failed/skipped final items that still have previews; use scope \"items\" with item_ids from get_asset to retry a subset. Uses the same lifecycle path as the Mint chat Generate Again affordance.",
+        "inputs": [
+          {
+            "name": "asset_pack_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "all_failed_items",
+              "items"
+            ]
+          },
+          {
+            "name": "item_ids",
+            "type": "array",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "start_image_generation",
+        "description": "Start standalone Image generation from a lightweight text prompt, creating a new Mint chat unless chat_id is supplied. project_id is required when chat_id is absent; when both are supplied they must match. This is a final-only exploration capability with no preview approval gate, prompt-guidance workflow, provider/model picker, or required reference image. Show chatUrl as the Open in Mint link and",
+        "inputs": [
+          {
+            "name": "prompt",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "display_name_hint",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "chat_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "start_image_edit",
+        "description": "Edit one owned, successfully generated standalone Image using image_id and a plain-language edit_instruction. The original remains unchanged; Mint creates a new immutable Image derivative in the source Image's existing chat. Use the returned assetId for status and artifact follow-up, and sourceAssetId to retain lineage. This is final-only with no preview approval gate or provider/model picker. If ",
+        "inputs": [
+          {
+            "name": "image_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "edit_instruction",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "display_name_hint",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "start_audio_generation",
+        "description": "Start a Mint audio generation lifecycle for a playable sound asset, creating a new Mint chat unless chat_id is supplied. project_id is required when chat_id is absent; when both are supplied they must match. Use audio_kind=sound_effect for SFX, UI sounds, foley, impacts, alerts, transitions, and short ambience. Use audio_kind=general_audio for background music, intro music, lore music, theme music",
+        "inputs": [
+          {
+            "name": "prompt",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "audio_kind",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "sound_effect",
+              "general_audio"
+            ]
+          },
+          {
+            "name": "duration_seconds",
+            "type": "number",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "display_name_hint",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "chat_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "start_video_generation",
+        "description": "Start a playable Mint video using text_to_video, image_to_video, first_last_frame, or reference_to_video. generation_preset is fast, standard (default), or production. Audio defaults on, aspect_ratio defaults to 16:9, and duration defaults to a sole video reference duration or 8 seconds. References use owned reference_asset_id values with explicit start_frame, end_frame, or reference roles, and mu",
+        "inputs": [
+          {
+            "name": "prompt",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "video_mode",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "text_to_video",
+              "image_to_video",
+              "first_last_frame",
+              "reference_to_video"
+            ]
+          },
+          {
+            "name": "generation_preset",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "fast",
+              "standard",
+              "production"
+            ]
+          },
+          {
+            "name": "duration_seconds",
+            "type": "integer",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "aspect_ratio",
+            "type": "string",
+            "description": "Image and first/last-frame modes follow the start image in every preset. Its landscape/portrait orientation must match this setting; reframe the image before submitting to change orientation. Exact ou",
+            "required": false,
+            "enum": [
+              "16:9",
+              "9:16"
+            ]
+          },
+          {
+            "name": "generate_audio",
+            "type": "boolean",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "references",
+            "type": "array",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "display_name_hint",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "chat_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "start_material_generation",
+        "description": "Start standalone PBR material generation. project_id is required when chat_id is absent; when both are supplied they must match. Use generate for text-to-material, image_to_maps when the source image is already a flat texture, and extract when the source image is a photo or scene containing a surface. Materials are not 3D models or worlds and this tool does not apply a material to an existing mode",
+        "inputs": [
+          {
+            "name": "prompt",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "mode",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "generate",
+              "image_to_maps",
+              "extract"
+            ]
+          },
+          {
+            "name": "display_name_hint",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "chat_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "image_url",
+            "type": "string",
+            "description": "Public direct image URL. Use this for image_to_maps or extract mode source images.",
+            "required": false
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Source-page metadata only. Mint does not fetch this URL; use image_url for reference images.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "start_material_pack_generation",
+        "description": "Start a Mint material-pack lifecycle from an explicit material item plan. project_id is required when chat_id is absent; when both are supplied they must match. Use when the user wants multiple related seamless PBR materials, textures, or map sets in one coherent batch. Supply prompt and 2-25 material item prompts; item_count must match items when supplied. Material packs immediately generate fina",
+        "inputs": [
+          {
+            "name": "prompt",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "mode",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "generate",
+              "image_to_maps",
+              "extract"
+            ]
+          },
+          {
+            "name": "display_name_hint",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "chat_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "project_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "image_url",
+            "type": "string",
+            "description": "Public direct image URL. Use this for image_to_maps or extract mode source images.",
+            "required": false
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Source-page metadata only. Mint does not fetch this URL; use image_url for reference images.",
+            "required": false
+          },
+          {
+            "name": "item_count",
+            "type": "integer",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "style_guide",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "items",
+            "type": "array",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "optimize_generated_model",
+        "description": "Optimize an already succeeded generated model, or final models inside an asset pack, into a lighter GLB. This is derivative post-processing on existing assets, not a new creation request. Use when the user asks to optimize, compress, reduce file size, or prepare for web/runtime use. Retrieve optimized files through get_asset_artifact_manifest for code-project imports, or list_asset_artifacts/get_a",
+        "inputs": [
+          {
+            "name": "model_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "asset_pack_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "all_items",
+              "items"
+            ]
+          },
+          {
+            "name": "item_ids",
+            "type": "array",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "optimization_preset",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "fast",
+              "standard",
+              "production"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "retopologize_generated_model",
+        "description": "Apply smart topology to one or more already succeeded generated models, producing derivative model rows with cleaner quadrilateral topology. Use for retopology, smart topology, quad mesh, cleaner mesh, or game-ready topology requests. This is not a visual revision or file conversion.",
+        "inputs": [
+          {
+            "name": "model_ids",
+            "type": "array",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "face_level",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          },
+          {
+            "name": "display_name_hint",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "animate_generated_model",
+        "description": "Rig and animate an already succeeded humanoid-riggable generated model, or humanoid models inside an asset pack. For common game-ready bundles, call list_model_animation_sets and pass its stable animation_set_id directly; no motion_prompt is required for that path. For custom motion selection, use list_model_animation_options and pass a motion_prompt with optional exact action IDs. Do not combine ",
+        "inputs": [
+          {
+            "name": "model_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "asset_pack_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "all_items",
+              "items"
+            ]
+          },
+          {
+            "name": "item_ids",
+            "type": "array",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "animation_set_id",
+            "type": "string",
+            "description": "Stable curated set ID returned by list_model_animation_sets. Do not combine with animation_action_ids.",
+            "required": false,
+            "enum": [
+              "basic_locomotion",
+              "unarmed_combat",
+              "npc_social",
+              "emotes_and_reactions",
+              "dance_sampler",
+              "rifle_combat",
+              "pistol_combat",
+              "sword_combat",
+              "sword_and_shield",
+              "bow_combat",
+              "seated_npc",
+              "chair_interaction"
+            ]
+          },
+          {
+            "name": "motion_prompt",
+            "type": "string",
+            "description": "Required for a custom animation request; optional when animation_set_id is provided.",
+            "required": false
+          },
+          {
+            "name": "animation_action_ids",
+            "type": "array",
+            "description": "Optional exact catalog action IDs for a custom motion_prompt. Do not combine with animation_set_id.",
+            "required": false
+          },
+          {
+            "name": "height_meters",
+            "type": "number",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "list_model_animation_sets",
+        "description": "List Mint's versioned curated humanoid animation sets for common coding-agent and game-development needs. Each result has a stable set ID, semantic clip roles, exact action IDs, descriptions, tags, preview GIFs, and companion-asset assembly metadata. Call this before choosing a common bundle such as basic locomotion, combat, seated NPC, prop interaction, or social behavior, then pass the returned ",
+        "inputs": [
+          {
+            "name": "query",
+            "type": "string",
+            "description": "Optional behavior, role, or companion-asset query such as locomotion, rifle, seated, or door.",
+            "required": false
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "cursor",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "list_model_animation_options",
+        "description": "List checked-in Meshy animation catalog options for humanoid generated models. This is a read-only catalog/search tool and does not start animation. Results are ranked for coding-agent selection: generic walk queries prefer neutral walk cycles, while gendered/style-specific motions require explicit query terms. Use query/category to narrow options, then pass selected action IDs to animate_generate",
+        "inputs": [
+          {
+            "name": "query",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "include_disabled",
+            "type": "boolean",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "cursor",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "get_model_animation",
+        "description": "Read an owned model animation batch, asset-pack animation batch, or individual animation clip by target_type and target_id. Returns normalized status, counts, model/asset-pack references, clip IDs, action IDs, safe labels, chatUrl, and artifact availability flags. Raw animation GLB/FBX URLs, provider IDs, Trigger IDs, and storage internals are intentionally omitted.",
+        "inputs": [
+          {
+            "name": "target_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "asset_pack_animation_batch",
+              "model_animation_batch",
+              "model_animation_clip"
+            ]
+          },
+          {
+            "name": "target_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "wait_for_model_animation",
+        "description": "Briefly poll an owned model animation target until it reaches a terminal status or timeout. target_type must be asset_pack_animation_batch, model_animation_batch, or model_animation_clip. timeout_ms is capped at 60000; use repeated short waits rather than holding a long request.",
+        "inputs": [
+          {
+            "name": "target_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "asset_pack_animation_batch",
+              "model_animation_batch",
+              "model_animation_clip"
+            ]
+          },
+          {
+            "name": "target_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "timeout_ms",
+            "type": "integer",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "poll_interval_ms",
+            "type": "integer",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "list_model_animation_artifacts",
+        "description": "List logical downloadable animation outputs for an owned animation target without returning direct URLs. Includes stable artifact IDs and semantic rigged_character or animation_clip roles for GLB/FBX outputs, plus downloadable/reason state for pending or restricted files. Use get_model_animation_artifact_manifest for code-project imports.",
+        "inputs": [
+          {
+            "name": "target_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "asset_pack_animation_batch",
+              "model_animation_batch",
+              "model_animation_clip"
+            ]
+          },
+          {
+            "name": "target_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "get_model_animation_artifact_manifest",
+        "description": "Return a ready-to-copy manifest for all downloadable rigged-character and animation-clip artifacts on an owned animation batch or clip. Each entry includes stable artifactId and semantic role fields, plus a durable downloadUrl, suggestedPath, and loaderHint. Requires ownership, completed artifacts, and download permission. URLs are Mint CDN-backed and do not expose private provider details.",
+        "inputs": [
+          {
+            "name": "target_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "asset_pack_animation_batch",
+              "model_animation_batch",
+              "model_animation_clip"
+            ]
+          },
+          {
+            "name": "target_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "get_model_animation_artifact",
+        "description": "Return a Mint app link and durable download URL for a chosen animation artifact, plus filename/content type/format metadata. Requires ownership, a ready completed artifact, and download permission. Use mintUrl to open the source asset in Mint, and use downloadUrl directly for curl, R3F loaders, or game runtime code. The URL does not expose raw provider URLs, storage keys, provider job IDs, or Trig",
+        "inputs": [
+          {
+            "name": "target_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "asset_pack_animation_batch",
+              "model_animation_batch",
+              "model_animation_clip"
+            ]
+          },
+          {
+            "name": "target_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "artifact_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "list_asset_artifacts",
+        "description": "List logical downloadable outputs for an owned model, asset pack, material, Image, or video/audio asset without returning direct download URLs. Returns stable artifact IDs, semantic roles, labels, formats, filenames, content types, byte sizes when known, trustworthy Image dimensions or video/audio duration when known, and downloadability/reason. Use before get_asset_artifact for one chosen file, o",
+        "inputs": [
+          {
+            "name": "asset_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "model",
+              "asset_pack",
+              "material",
+              "image",
+              "audio",
+              "video"
+            ]
+          },
+          {
+            "name": "asset_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "get_asset_artifact_manifest",
+        "description": "Return a code-project manifest for an owned world, model, asset pack, material, Image, or video/audio asset. Entries include stable artifactId and semantic role fields plus durable URLs, suggested paths, loader hints, file metadata, and trustworthy Image dimensions or video/audio duration when Mint knows them. Persisted presentation previews use kind asset_preview and role preview_image so viewers",
+        "inputs": [
+          {
+            "name": "asset_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "world",
+              "model",
+              "asset_pack",
+              "material",
+              "image",
+              "audio",
+              "video"
+            ]
+          },
+          {
+            "name": "asset_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "get_asset_artifact_manifests",
+        "description": "Return code-project manifests for 1-25 existing owned world, model, asset-pack, material, Image, or video/audio assets in one request. Each input is resolved independently and kept in input order: ready entries include the same stable artifact IDs, semantic roles, trustworthy known media metadata, and durable URLs as get_asset_artifact_manifest, while unavailable entries include a typed retryable ",
+        "inputs": [
+          {
+            "name": "assets",
+            "type": "array",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "get_asset_artifact",
+        "description": "Return a Mint app link and durable download URL for a chosen model, asset-pack, material, Image, or video/audio artifact, plus filename/content type/format metadata. Requires ownership, a ready asset, and download permission. Use mintUrl to open the asset in Mint, and use downloadUrl directly for curl, image loaders, R3F loaders, browser audio, or game runtime code. The URL does not expose raw pro",
+        "inputs": [
+          {
+            "name": "asset_type",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "model",
+              "asset_pack",
+              "material",
+              "image",
+              "audio",
+              "video"
+            ]
+          },
+          {
+            "name": "asset_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "artifact_id",
+            "type": "string",
+            "description": null,
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "revise_preview",
+        "description": "Revise an owned world or model preview that is ready for review, either by asset_id or by the latest preview in chat_id. mode: \"auto\" is the default and lets the revised preview continue to final generation; set mode: \"review\" only when the user explicitly asks to inspect or approve the revised preview first. Errors: INVALID_TARGET (no asset found), INVALID_STAGE (asset exists but is not preview-r",
+        "inputs": [
+          {
+            "name": "asset_type",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "world",
+              "model"
+            ]
+          },
+          {
+            "name": "asset_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "chat_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "target",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "latest"
+            ]
+          },
+          {
+            "name": "mode",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "auto",
+              "review"
+            ]
+          },
+          {
+            "name": "feedback",
+            "type": "string",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "display_name",
+            "type": "string",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "approve_final_generation",
+        "description": "Continue an owned review-mode world or model preview into final generation, either by asset_id or by the latest preview in chat_id. Use this when the user intentionally chose review mode or is continuing an existing preview-ready asset. Errors: INVALID_TARGET (no asset found), INVALID_STAGE (asset exists but is not preview-ready; response includes currentStatus and nextActions).",
+        "inputs": [
+          {
+            "name": "asset_type",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "world",
+              "model"
+            ]
+          },
+          {
+            "name": "asset_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "chat_id",
+            "type": "string",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "target",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "latest"
+            ]
+          }
+        ]
+      }
+    ],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "ok",
+    "toolsSource": "live"
+  },
+  {
+    "id": "mcp:ai-revenuescout-mcp",
+    "name": "Revenue Scout",
+    "qualifiedName": "ai.revenuescout/mcp",
+    "slug": "ai-revenuescout-mcp",
+    "description": "Social prospecting: inspect vetted leads, their source posts and saved activity for the brands you choose. Hosted server; create a scoped API key in Revenue Scout settings. Available on every plan, including Free; actions that use credits cost the same as in the app.",
+    "category": "Marketing & Social",
+    "repository": null,
+    "homepage": "https://revenuescout.ai/product/agents",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://revenuescout.ai/api/mcp",
+        "headers": [
+          {
+            "name": "Authorization",
+            "description": "Bearer <your Revenue Scout API key>, created in Revenue Scout settings.",
+            "required": true,
+            "secret": true,
+            "format": null
+          }
+        ]
+      }
+    ],
+    "tools": [],
+    "license": null,
+    "stars": null,
+    "source": "Publisher submission",
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "auth"
+  },
+  {
+    "id": "mcp:gg-transformer-transformer",
+    "name": "Transformer.gg",
+    "qualifiedName": "gg.transformer/transformer",
+    "slug": "gg-transformer-transformer",
+    "description": "Marketplace for sponsored posts on X: find creators who fit your product with a suggested price for each, send offers, and pay only once an accepted post is live with X's Paid partnership label. Offers carry tracked links. Free to join, 20% fee on paid offers; sign in with OAuth or a workspace API key.",
+    "category": "Marketing & Social",
+    "repository": "https://github.com/NBV-AppFactory/transformer-mcp",
+    "homepage": "https://transformer.gg/docs",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://transformer.gg/mcp",
+        "headers": [
+          {
+            "name": "Authorization",
+            "description": "Optional: Bearer tf_live_… workspace key for headless agents (OAuth sign-in otherwise)",
+            "required": false,
+            "secret": true,
+            "format": null
+          }
+        ]
+      },
+      {
+        "type": "streamable-http",
+        "url": "https://transformer.gg/mcp/public",
+        "headers": []
+      }
+    ],
+    "tools": [],
+    "license": "MIT",
+    "stars": null,
+    "source": "MCP Registry",
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "auth",
+    "readme": {
+      "markdown": "# Transformer.gg MCP server, CLI and docs\n\n[Transformer.gg](https://transformer.gg/?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme) is an influencer marketplace for paid partnerships on X (Twitter), built so AI agents can run it. Brands paste their website, get X creators matched to what they sell, and send offers. Creators accept, post in their own words with X's Paid partnership label on, and are paid once the post is confirmed. People can use the web dashboard, or an agent can do the same through this MCP server, the CLI or the REST API.\n\n- **MCP server:** `https://transformer.gg/mcp` (streamable HTTP, OAuth 2.1 or a `tf_live_` workspace key)\n- **Free, no key:** `get_influencer_value {handle}` at `https://transformer.gg/mcp/public` gives any X account's [influencer value](https://transformer.gg/value?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme), our estimate of the value of one sponsored post on that account\n- **MCP Registry name:** `gg.transformer/transformer` ([server.json](server.json))\n- **Pricing:** no subscription. Brands set the price of each offer, creators keep 80% and Transformer keeps 20% ([pricing](https://transformer.gg/pricing?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme))\n\n## Connect an agent\n\n**Claude Code**\n\n```bash\nclaude mcp add --transport http transformer https://transformer.gg/mcp\n```\n\n**Claude, ChatGPT, VS Code:** add a remote (custom) MCP server with the URL `https://transformer.gg/mcp`, then sign in with X and pick the workspace the agent acts for.\n\n**Cursor:** [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=transformer&config=eyJ1cmwiOiJodHRwczovL3RyYW5zZm9ybWVyLmdnL21jcCJ9), or add it to `~/.cursor/mcp.json`:\n\n```json\n{\n  \"mcpServers\": {\n    \"transformer\": { \"url\": \"https://transformer.gg/mcp\" }\n  }\n}\n```\n\n**Headless agents:** create a workspace key in [Settings → Agents](https://transformer.gg/settings/agents?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme) and send it as `Authorization: Bearer tf_live_…`. Each key or connection acts for one brand or creator workspace.\n\n**Try it with no account:**\n\n```json\n{\n  \"mcpServers\": {\n    \"transformer-public\": { \"url\": \"https://transformer.gg/mcp/public\" }\n  }\n}\n```\n\n## CLI\n\n```bash\ncurl -fsSL https://transformer.gg/install | sh\ntransformer login\n```\n\nSource: [cli/transformer.mjs](cli/transformer.mjs). It needs Node.js 18 or newer.\n\n## Agent skills\n\nThe [skills](skills/) folder holds `transformer-brand`, `transformer-creator` and `transformer`, which works out whether you're a brand or a creator. Install them with `npx skills add transformer-gg/skills`. They never send an offer, accept one or move money unless you say yes in the chat.\n\n## Docs\n\n| Doc | What's in it |\n| --- | --- |\n| [Quickstart](docs/quickstart.md) | Account, workspace, API key, connecting an agent |\n| [Concepts](docs/concepts.md) | Workspaces, the offer lifecycle, deliverables, tracked links, conversions, payments |\n| [MCP server and CLI](docs/mcp.md) | Tools for finding creators, sending and accepting offers, submitting posts and reporting sales |\n| [REST reference](docs/rest.md) | Endpoints under `/api/v1` |\n| [Conversion tracking](docs/tracking.md) | `tf_click`, server-side conversions, landing pages, pixel |\n| [Pricing](docs/pricing.md) | The 80/20 split and pricing FAQ |\n| [llms.txt](llms.txt) | A summary of the whole product for LLMs |\n\nThe live docs are at [transformer.gg/docs](https://transformer.gg/docs?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme). If the two ever differ, the live docs are correct.\n\n## Learn more\n\n- [Influencer values by creator](https://transformer.gg/value/creators?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme)\n- [Sponsored posts on X: the 2026 data from 309,000 accounts](https://transformer.gg/blog/sponsored-posts-on-x-2026-data?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme)\n- [How does a creator marketplace work?](https://transformer.gg/blog/how-does-a-creator-marketplace-work?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme)\n- [Blog](https://transformer.gg/blog?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme)\n\n---\n\nTransformer.gg is run by North Bay Opco I, Inc., a North Bay Ventures company. Questions go to support@transformer.gg. This repository is a published copy, and the product code lives elsewhere. Please report problems in [Issues](../../issues).",
+      "truncated": false,
+      "url": "https://github.com/NBV-AppFactory/transformer-mcp#readme"
+    }
+  },
+  {
     "id": "mcp:agency-lona-trading",
     "name": "trading",
     "qualifiedName": "agency.lona/trading",

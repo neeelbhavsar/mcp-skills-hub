@@ -128,6 +128,150 @@ const CURATED = [
     ],
     source: "Publisher submission",
   },
+  {
+    // Registry: io.github.nymphar-ai/lead-scorer — past the registry page cap.
+    // The repo holds the client config and skills; the service is proprietary.
+    qualifiedName: "io.github.nymphar-ai/lead-scorer",
+    name: "Lead Scorer",
+    category: "Marketing & Social",
+    description:
+      "Shared B2B marketing and sales workspace: monitor posts and comments, schedule approved LinkedIn content, score prospects, draft outreach and track opportunities through closing. Hosted server; sign in with OAuth. Proprietary licence.",
+    repository: "https://github.com/nymphar-ai/lead-scorer-plugin",
+    homepage: "https://lead-scorer.com/docs/mcp",
+    license: null,
+    remotes: [{ type: "streamable-http", url: "https://mcp.lead-scorer.com/mcp", headers: [] }],
+    packages: [],
+  },
+  {
+    // Registry: io.improvado/mcp — past the registry page cap. The linked repo
+    // holds setup docs only, so its MIT licence does not describe the server.
+    qualifiedName: "io.improvado/mcp",
+    name: "Improvado",
+    category: "Marketing & Social",
+    description:
+      "Query the advertising, analytics and CRM data you have connected to Improvado. Hosted server; sign in to your Improvado account with OAuth.",
+    repository: "https://github.com/tekliner/improvado-mcp",
+    homepage: "https://improvado.io/docs-section-topic/improvado-mcp",
+    license: null,
+    remotes: [
+      {
+        type: "streamable-http",
+        url: "https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/",
+        headers: [],
+      },
+    ],
+    packages: [],
+  },
+  {
+    // Registry: io.github.cooldk/kunavo-mcp — past the registry page cap. The
+    // registry lists only the stdio package; the README also documents a
+    // self-hosted HTTP mode, which has no public endpoint to list here.
+    qualifiedName: "io.github.cooldk/kunavo-mcp",
+    name: "Kunavo",
+    category: "AI & Memory",
+    description:
+      "Adapter for the Kunavo AI API gateway: list models with live prices, run chat and image, video and music generation, poll media tasks, and read the key's usage and balance. Open source; generation is paid and needs a Kunavo API key with prepaid balance. Node.js 20.3+.",
+    repository: "https://github.com/cooldk/kunavo-mcp",
+    homepage: "https://kunavo.com",
+    license: "MIT",
+    remotes: [],
+    packages: [
+      {
+        registryType: "npm",
+        identifier: "kunavo-mcp",
+        version: "0.1.0",
+        transport: "stdio",
+        env: [
+          {
+            name: "KUNAVO_API_KEY",
+            description: "Your Kunavo API key (it starts with sk-kn-), from https://kunavo.com/app/keys",
+            required: true,
+            secret: true,
+            format: null,
+          },
+          {
+            name: "KUNAVO_BASE_URL",
+            description: "The API's base URL. Leave unset to use https://api.kunavo.com/v1",
+            required: false,
+            secret: false,
+            format: null,
+          },
+        ],
+      },
+    ],
+  },
+  {
+    // Registry: gg.mint.mcp/mcp — published 2026-11-17, after the last import.
+    qualifiedName: "gg.mint.mcp/mcp",
+    name: "Mint",
+    category: "Design & Media",
+    description:
+      "Browse your Mint 3D assets, check generation status, and generate or revise static textured 3D models. Hosted server; account actions sign in with OAuth and generation spends Mint Credits.",
+    repository: null,
+    homepage: "https://mcp.mint.gg",
+    license: null,
+    remotes: [{ type: "streamable-http", url: "https://mcp.mint.gg/mcp", headers: [] }],
+    packages: [],
+  },
+  {
+    // Not on the registry — submitted by Akii Technologies, Revenue Scout's
+    // publisher. Auth is a scoped API key sent as a bearer token.
+    qualifiedName: "ai.revenuescout/mcp",
+    name: "Revenue Scout",
+    category: "Marketing & Social",
+    description:
+      "Social prospecting: inspect vetted leads, their source posts and saved activity for the brands you choose. Hosted server; create a scoped API key in Revenue Scout settings. Available on every plan, including Free; actions that use credits cost the same as in the app.",
+    repository: null,
+    homepage: "https://revenuescout.ai/product/agents",
+    license: null,
+    remotes: [
+      {
+        type: "streamable-http",
+        url: "https://revenuescout.ai/api/mcp",
+        headers: [
+          {
+            name: "Authorization",
+            description: "Bearer <your Revenue Scout API key>, created in Revenue Scout settings.",
+            required: true,
+            secret: true,
+            format: null,
+          },
+        ],
+      },
+    ],
+    packages: [],
+    source: "Publisher submission",
+  },
+  {
+    // Registry: gg.transformer/transformer — past the registry page cap. The
+    // registry also lists a no-auth /mcp/public endpoint for read-only creator
+    // valuation; the full endpoint comes first so it is the one configs use.
+    qualifiedName: "gg.transformer/transformer",
+    name: "Transformer.gg",
+    category: "Marketing & Social",
+    description:
+      "Marketplace for sponsored posts on X: find creators who fit your product with a suggested price for each, send offers, and pay only once an accepted post is live with X's Paid partnership label. Offers carry tracked links. Free to join, 20% fee on paid offers; sign in with OAuth or a workspace API key.",
+    repository: "https://github.com/NBV-AppFactory/transformer-mcp",
+    homepage: "https://transformer.gg/docs",
+    license: "MIT",
+    remotes: [
+      {
+        type: "streamable-http",
+        url: "https://transformer.gg/mcp",
+        headers: [
+          {
+            name: "Authorization",
+            description: "Optional: Bearer tf_live_… workspace key for headless agents (OAuth sign-in otherwise)",
+            required: false,
+            secret: true,
+            format: null,
+          },
+        ],
+      },
+      { type: "streamable-http", url: "https://transformer.gg/mcp/public", headers: [] },
+    ],
+    packages: [],
+  },
 ];
 
 export async function fetchCuratedMCPs() {
