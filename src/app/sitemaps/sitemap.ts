@@ -4,6 +4,7 @@ import { USE_CASES } from "@/lib/use-cases";
 import { STACKS } from "@/lib/stacks";
 import { AI_TARGETS } from "@/lib/ai-targets";
 import { isIndexableTool } from "@/lib/tool-index";
+import { isIndexableMcp, isIndexableSkill } from "@/lib/indexable";
 import { categoriesFor, listingPath, pageParams } from "@/lib/listings";
 import { SITE_URL, resourcePath } from "@/lib/seo";
 import type { ResourceKind } from "@/lib/types";
@@ -75,9 +76,10 @@ function section(id: string): MetadataRoute.Sitemap {
         .filter((t) => isIndexableTool(t.name, t.providers.length))
         .map((t) => url(`/tools/${t.slug}`, newest(t.providers.map((p) => p.server.updatedAt))));
     case "mcps":
-      return mcps.map((m) => url(resourcePath("mcps", m.slug), date(m.updatedAt)));
+      // Thin entries are noindex (see lib/indexable.ts) and must not be submitted.
+      return mcps.filter(isIndexableMcp).map((m) => url(resourcePath("mcps", m.slug), date(m.updatedAt)));
     case "skills":
-      return skills.map((s) => url(resourcePath("skills", s.slug), date(s.repoMeta?.pushedAt)));
+      return skills.filter(isIndexableSkill).map((s) => url(resourcePath("skills", s.slug), date(s.repoMeta?.pushedAt)));
     case "repos":
       return repos.map((r) => url(resourcePath("repos", r.slug), date(r.updatedAt)));
     default:
