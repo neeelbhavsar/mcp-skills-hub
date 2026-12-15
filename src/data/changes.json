@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:13:06.977Z",
+  "generatedAt": "2026-12-15T01:09:09.720Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -23,23 +23,14 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [
-        {
-          "slug": "ink-cairn-memory",
-          "name": "Cairn.ink Memory",
-          "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
-          "category": "AI & Memory",
-          "delta": 16,
-          "stars": 92
-        }
-      ],
+      "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,
         "deprecated": 0,
         "revived": 0,
-        "previousTotal": 709,
-        "currentTotal": 709
+        "previousTotal": 715,
+        "currentTotal": 715
       }
     },
     "repos": {
