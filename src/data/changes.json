@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:09:09.720Z",
+  "generatedAt": "2026-12-16T02:11:12.696Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -23,7 +23,16 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "ink-cairn-memory",
+          "name": "Cairn.ink Memory",
+          "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
+          "category": "AI & Memory",
+          "delta": 6,
+          "stars": 101
+        }
+      ],
       "counts": {
         "added": 0,
         "removed": 0,
@@ -39,7 +48,16 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "orkas-ai-orkas",
+          "name": "Orkas",
+          "description": "Local-first, MIT-licensed AI desktop workspace for macOS and Windows. A Commander coordinates specialist agents to take a project from research and source files to a report, presentation, code change or video. Files stay on the device by default; model usage can cost extra.",
+          "category": "AI Agents",
+          "delta": -811,
+          "stars": 6627
+        }
+      ],
       "counts": {
         "added": 0,
         "removed": 0,
