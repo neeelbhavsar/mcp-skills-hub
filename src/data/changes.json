@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:23:15.063Z",
+  "generatedAt": "2026-12-19T11:48:44.866Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -21,13 +21,20 @@
       "baseline": true,
       "added": [],
       "removed": [],
-      "deprecated": [],
+      "deprecated": [
+        {
+          "slug": "com-stackhawk-stackhawk",
+          "name": "stackhawk",
+          "description": "An MCP server that provides interaction with StackHawk's security scanning platform.",
+          "category": "Other"
+        }
+      ],
       "revived": [],
       "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,
-        "deprecated": 0,
+        "deprecated": 1,
         "revived": 0,
         "previousTotal": 715,
         "currentTotal": 715
