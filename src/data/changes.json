@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:48:44.866Z",
+  "generatedAt": "2026-12-20T11:57:59.433Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -21,20 +21,22 @@
       "baseline": true,
       "added": [],
       "removed": [],
-      "deprecated": [
+      "deprecated": [],
+      "revived": [],
+      "movers": [
         {
-          "slug": "com-stackhawk-stackhawk",
-          "name": "stackhawk",
-          "description": "An MCP server that provides interaction with StackHawk's security scanning platform.",
-          "category": "Other"
+          "slug": "com-ferscloud-fers",
+          "name": "FERS Structural Analysis",
+          "description": "Structural analysis MCP server: beams, frames, trusses; deflection, bending moment, Eurocode 3.",
+          "category": "Cloud & DevOps",
+          "delta": -6,
+          "stars": 0
         }
       ],
-      "revived": [],
-      "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,
-        "deprecated": 1,
+        "deprecated": 0,
         "revived": 0,
         "previousTotal": 715,
         "currentTotal": 715
