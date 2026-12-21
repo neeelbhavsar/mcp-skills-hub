@@ -1,20 +1,39 @@
 {
-  "generatedAt": "2026-12-20T11:57:59.433Z",
+  "generatedAt": "2026-12-21T14:46:29.925Z",
   "kinds": {
     "skills": {
       "baseline": true,
       "added": [],
-      "removed": [],
+      "removed": [
+        {
+          "slug": "synk-skill-security-scanner",
+          "name": "Synk Skill Security Scanner",
+          "description": "[Agent Trust Hub](https://ai.gendigital.com/agent-trust-hub)",
+          "category": "Automation & Workflow"
+        },
+        {
+          "slug": "skillsignal-security-permission-linter",
+          "name": "SkillSignal Security & Permission Linter",
+          "description": "Scan skills and agent rules for risky permissions",
+          "category": "Automation & Workflow"
+        },
+        {
+          "slug": "skillsignal-cross-agent-converter",
+          "name": "SkillSignal Cross-Agent Converter",
+          "description": "Convert skills and rules between coding assistants",
+          "category": "Automation & Workflow"
+        }
+      ],
       "deprecated": [],
       "revived": [],
       "movers": [],
       "counts": {
         "added": 0,
-        "removed": 0,
+        "removed": 3,
         "deprecated": 0,
         "revived": 0,
         "previousTotal": 341,
-        "currentTotal": 341
+        "currentTotal": 338
       }
     },
     "mcps": {
@@ -23,16 +42,7 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [
-        {
-          "slug": "com-ferscloud-fers",
-          "name": "FERS Structural Analysis",
-          "description": "Structural analysis MCP server: beams, frames, trusses; deflection, bending moment, Eurocode 3.",
-          "category": "Cloud & DevOps",
-          "delta": -6,
-          "stars": 0
-        }
-      ],
+      "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,

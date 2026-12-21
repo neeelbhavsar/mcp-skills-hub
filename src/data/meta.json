@@ -1,7 +1,7 @@
 {
   "updatedAt": "2026-11-12T15:59:13Z",
   "counts": {
-    "skills": 341,
+    "skills": 338,
     "mcps": 715,
     "repos": 138
   },
@@ -11,7 +11,7 @@
       "Design & Creative": 42,
       "Other": 21,
       "Coding & Engineering": 102,
-      "Automation & Workflow": 91,
+      "Automation & Workflow": 88,
       "Writing & Content": 10,
       "Data & Analysis": 53
     },
@@ -44,7 +44,6 @@
     "skills": [
       "Anthropic Skills",
       "Claude Plugins (Official)",
-      "awesome-agent-skills",
       "awesome-claude-skills"
     ],
     "mcps": [

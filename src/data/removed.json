@@ -7939,7 +7939,10 @@
     "data-agent-kit-starter-pack",
     "qodo-skills",
     "sap-fiori-mcp-server",
-    "shopify"
+    "shopify",
+    "skillsignal-cross-agent-converter",
+    "skillsignal-security-permission-linter",
+    "synk-skill-security-scanner"
   ],
   "repos": [
     "ai4finance-foundation-fingpt",
