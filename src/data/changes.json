@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:50:11.404Z",
+  "generatedAt": "2026-12-23T13:31:18.979Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -23,7 +23,16 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "io-github-aureliolo-gdharness",
+          "name": "gdharness",
+          "description": "A harness for driving a Godot 4 project from an agent: addons, runtime bridge, MCP server, CLI.",
+          "category": "Dev Tools & Git",
+          "delta": 10,
+          "stars": 121
+        }
+      ],
       "counts": {
         "added": 0,
         "removed": 0,
