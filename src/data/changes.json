@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:31:18.979Z",
+  "generatedAt": "2026-12-24T13:38:49.338Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -25,12 +25,12 @@
       "revived": [],
       "movers": [
         {
-          "slug": "io-github-aureliolo-gdharness",
-          "name": "gdharness",
-          "description": "A harness for driving a Godot 4 project from an agent: addons, runtime bridge, MCP server, CLI.",
-          "category": "Dev Tools & Git",
-          "delta": 10,
-          "stars": 121
+          "slug": "ink-cairn-memory",
+          "name": "Cairn.ink Memory",
+          "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
+          "category": "AI & Memory",
+          "delta": 21,
+          "stars": 128
         }
       ],
       "counts": {
@@ -44,18 +44,34 @@
     },
     "repos": {
       "baseline": true,
-      "added": [],
+      "added": [
+        {
+          "slug": "librechat-ai-librechat",
+          "name": "LibreChat",
+          "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access…",
+          "category": "RAG & Retrieval"
+        }
+      ],
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "orkas-ai-orkas",
+          "name": "Orkas",
+          "description": "Local-first, MIT-licensed AI desktop workspace for macOS and Windows. A Commander coordinates specialist agents to take a project from research and source files to a report, presentation, code change or video. Files stay on the device by default; model usage can cost extra.",
+          "category": "AI Agents",
+          "delta": -1046,
+          "stars": 5433
+        }
+      ],
       "counts": {
-        "added": 0,
+        "added": 1,
         "removed": 0,
         "deprecated": 0,
         "revived": 0,
         "previousTotal": 138,
-        "currentTotal": 138
+        "currentTotal": 139
       }
     }
   }
