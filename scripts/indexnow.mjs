@@ -2,6 +2,11 @@
 // URLs changed in today's refresh, instead of waiting for them to recrawl.
 //
 //   node scripts/indexnow.mjs
+//   node scripts/indexnow.mjs /mcps/<slug> …   (also submit these paths)
+//
+// Entries added by hand (scripts/curated-mcps.mjs) are already in the committed
+// catalog when the next refresh runs, so its diff never lists them as added.
+// Pass their paths once their pages are live.
 //
 // Run by the daily workflow after a data commit. The key is public by design:
 // it is served at /<key>.txt so the engine can verify the submitter owns the
@@ -27,6 +32,10 @@ for (const [kind, diff] of Object.entries(changes.kinds ?? {})) {
   for (const bucket of ["added", "deprecated", "revived", "movers"]) {
     for (const entry of diff?.[bucket] ?? []) urls.add(`${SITE}${PATHS[kind]}/${entry.slug}`);
   }
+}
+for (const arg of process.argv.slice(2)) {
+  if (!arg.startsWith("/")) throw new Error(`expected a site path such as /mcps/<slug>, got ${arg}`);
+  urls.add(SITE + arg);
 }
 
 const res = await fetch("https://api.indexnow.org/indexnow", {

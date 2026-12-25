@@ -432,6 +432,9 @@ export async function fetchCuratedMCPs() {
     license: c.license ?? null,
     stars: null,
     source: c.source || "MCP Registry",
+    // Lets lib/indexable.ts keep these pages indexed: they were asked for,
+    // even when an auth-walled server with no public repo leaves them thin.
+    curated: true,
     updatedAt: null,
   }));
 
