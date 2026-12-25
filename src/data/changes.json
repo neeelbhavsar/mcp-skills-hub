@@ -19,7 +19,50 @@
     },
     "mcps": {
       "baseline": true,
-      "added": [],
+      "added": [
+        {
+          "slug": "io-github-charlesharry7-aivd-ai-video",
+          "name": "aivd.ai",
+          "description": "Read-only facts about AI video models such as Kling, Sora, Veo, Hailuo, Seedance, Wan and Vidu: list and compare them, estimate a clip's cost in credits and US dollars, and get workflow guides. No account or API key needed.",
+          "category": "Design & Media"
+        },
+        {
+          "slug": "com-linkedcamp-mcp",
+          "name": "LinkedCamp",
+          "description": "Run LinkedIn and email outreach from your assistant: build campaigns and sequences, work the unified inbox, manage leads and pull analytics and client reports. Hosted server; sign in with OAuth or send an API key. Needs a paid LinkedCamp Pro or Agency plan, with a 14-day trial.",
+          "category": "Marketing & Social"
+        },
+        {
+          "slug": "ai-peeve-mcp",
+          "name": "Peeve",
+          "description": "Work in Peeve, an AI customer support agent, with your own role: answer and resolve hand-offs, look up a customer's history, work leads, check help-desk connectors such as Zendesk, Freshdesk and Intercom, and manage your team and settings. Hosted server; sign in with your Peeve account. On every plan, trial included.",
+          "category": "Productivity"
+        },
+        {
+          "slug": "com-instaseer-mcp",
+          "name": "Instaseer",
+          "description": "Read the Instagram reports saved in your Instaseer account: compare accounts' posting patterns and engagement, with links back to the source posts. Hosted server; sign in with OAuth or send an Instaseer API key.",
+          "category": "Marketing & Social"
+        },
+        {
+          "slug": "io-github-leadsets-leadsets",
+          "name": "Leadsets",
+          "description": "B2B contact data for agents: search people and companies, enrich either, verify email addresses, scrape company websites and job listings, and check your usage. Hosted server; sign in with OAuth or send a Leadsets API key. Paid plans from $29/month; the free plan includes 1,000 enrichments and 100 search records.",
+          "category": "Marketing & Social"
+        },
+        {
+          "slug": "io-github-brentmelsom1005-max-dryvn-pro",
+          "name": "Dryvn Pro",
+          "description": "Business management for trades and contractors: check customers, jobs, crew schedules and unpaid invoices, and draft quotes, tasks and customer follow-ups for your review. Hosted server; sign in to Dryvn Pro with OAuth. Paid subscription after a 30-day free trial.",
+          "category": "Productivity"
+        },
+        {
+          "slug": "com-healthvietnam-mcp",
+          "name": "Health Vietnam",
+          "description": "Read-only medical reference: search guides in eight languages, explore a medical knowledge graph and run validated clinical calculators such as BMI with WHO Asia-Pacific cut-offs, CKD-EPI 2021 eGFR, FIB-4 and HbA1c. For information only, not diagnosis. No account or API key needed.",
+          "category": "Health & Science"
+        }
+      ],
       "removed": [],
       "deprecated": [],
       "revived": [],
@@ -34,12 +77,12 @@
         }
       ],
       "counts": {
-        "added": 0,
+        "added": 7,
         "removed": 0,
         "deprecated": 0,
         "revived": 0,
         "previousTotal": 715,
-        "currentTotal": 715
+        "currentTotal": 722
       }
     },
     "repos": {

@@ -1650,6 +1650,7 @@
     "license": null,
     "stars": 0,
     "source": "MCP Registry",
+    "curated": true,
     "updatedAt": null,
     "toolsSource": "live",
     "repoMeta": {
@@ -1758,6 +1759,7 @@
     "license": "MIT",
     "stars": 1364,
     "source": "Publisher submission",
+    "curated": true,
     "updatedAt": null,
     "repoMeta": {
       "slug": "basementstudio/xmcp",
@@ -1847,6 +1849,7 @@
     ],
     "stars": 240,
     "source": "MCP Registry",
+    "curated": true,
     "updatedAt": null,
     "toolsSource": "live",
     "repoMeta": {
@@ -1949,6 +1952,7 @@
     ],
     "stars": null,
     "source": "MCP Registry",
+    "curated": true,
     "updatedAt": null,
     "toolsSource": "live",
     "repoMeta": null,
@@ -3396,6 +3400,7 @@
     "license": null,
     "stars": 0,
     "source": "MCP Registry",
+    "curated": true,
     "updatedAt": null,
     "toolsSource": "live",
     "repoMeta": {
@@ -5812,6 +5817,7 @@
     "license": "MIT",
     "stars": 4,
     "source": "MCP Registry",
+    "curated": true,
     "updatedAt": null,
     "toolsSource": "live",
     "repoMeta": {
@@ -5866,6 +5872,7 @@
     "license": "FSL-1.1-ALv2",
     "stars": 847,
     "source": "Publisher submission",
+    "curated": true,
     "updatedAt": null,
     "repoMeta": {
       "slug": "vostride/agent-qa",
@@ -6063,6 +6070,7 @@
     "license": null,
     "stars": 0,
     "source": "MCP Registry",
+    "curated": true,
     "updatedAt": null,
     "repoMeta": {
       "slug": "nymphar-ai/lead-scorer-plugin",
@@ -6104,6 +6112,7 @@
     "license": null,
     "stars": 0,
     "source": "MCP Registry",
+    "curated": true,
     "updatedAt": null,
     "repoMeta": {
       "slug": "tekliner/improvado-mcp",
@@ -6214,6 +6223,7 @@
     "license": "MIT",
     "stars": 0,
     "source": "MCP Registry",
+    "curated": true,
     "updatedAt": null,
     "toolsSource": "readme",
     "repoMeta": {
@@ -8191,6 +8201,7 @@
     "license": null,
     "stars": null,
     "source": "MCP Registry",
+    "curated": true,
     "updatedAt": null,
     "toolsSource": "live",
     "repoMeta": null,
@@ -8225,6 +8236,7 @@
     "license": null,
     "stars": null,
     "source": "Publisher submission",
+    "curated": true,
     "updatedAt": null,
     "repoMeta": null,
     "toolsStatus": "auth"
@@ -8263,6 +8275,7 @@
     "license": "MIT",
     "stars": 0,
     "source": "MCP Registry",
+    "curated": true,
     "updatedAt": null,
     "repoMeta": {
       "slug": "NBV-AppFactory/transformer-mcp",
@@ -8281,6 +8294,1344 @@
       "markdown": "# Transformer.gg MCP server, CLI and docs\n\n[Transformer.gg](https://transformer.gg/?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme) is an influencer marketplace for paid partnerships on X (Twitter), built so AI agents can run it. Brands paste their website, get X creators matched to what they sell, and send offers. Creators accept, post in their own words with X's Paid partnership label on, and are paid once the post is confirmed. People can use the web dashboard, or an agent can do the same through this MCP server, the CLI or the REST API.\n\n- **MCP server:** `https://transformer.gg/mcp` (streamable HTTP, OAuth 2.1 or a `tf_live_` workspace key)\n- **Free, no key:** `get_influencer_value {handle}` at `https://transformer.gg/mcp/public` gives any X account's [influencer value](https://transformer.gg/value?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme), our estimate of the value of one sponsored post on that account\n- **MCP Registry name:** `gg.transformer/transformer` ([server.json](server.json))\n- **Pricing:** no subscription. Brands set the price of each offer, creators keep 80% and Transformer keeps 20% ([pricing](https://transformer.gg/pricing?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme))\n\n## Connect an agent\n\n**Claude Code**\n\n```bash\nclaude mcp add --transport http transformer https://transformer.gg/mcp\n```\n\n**Claude, ChatGPT, VS Code:** add a remote (custom) MCP server with the URL `https://transformer.gg/mcp`, then sign in with X and pick the workspace the agent acts for.\n\n**Cursor:** [Add to Cursor](cursor://anysphere.cursor-deeplink/mcp/install?name=transformer&config=eyJ1cmwiOiJodHRwczovL3RyYW5zZm9ybWVyLmdnL21jcCJ9), or add it to `~/.cursor/mcp.json`:\n\n```json\n{\n  \"mcpServers\": {\n    \"transformer\": { \"url\": \"https://transformer.gg/mcp\" }\n  }\n}\n```\n\n**Headless agents:** create a workspace key in [Settings → Agents](https://transformer.gg/settings/agents?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme) and send it as `Authorization: Bearer tf_live_…`. Each key or connection acts for one brand or creator workspace.\n\n**Try it with no account:**\n\n```json\n{\n  \"mcpServers\": {\n    \"transformer-public\": { \"url\": \"https://transformer.gg/mcp/public\" }\n  }\n}\n```\n\n## CLI\n\n```bash\ncurl -fsSL https://transformer.gg/install | sh\ntransformer login\n```\n\nSource: [cli/transformer.mjs](cli/transformer.mjs). It needs Node.js 18 or newer.\n\n## Agent skills\n\nThe [skills](skills/) folder holds `transformer-brand`, `transformer-creator` and `transformer`, which works out whether you're a brand or a creator. Install them with `npx skills add transformer-gg/skills`. They never send an offer, accept one or move money unless you say yes in the chat.\n\n## Docs\n\n| Doc | What's in it |\n| --- | --- |\n| [Quickstart](docs/quickstart.md) | Account, workspace, API key, connecting an agent |\n| [Concepts](docs/concepts.md) | Workspaces, the offer lifecycle, deliverables, tracked links, conversions, payments |\n| [MCP server and CLI](docs/mcp.md) | Tools for finding creators, sending and accepting offers, submitting posts and reporting sales |\n| [REST reference](docs/rest.md) | Endpoints under `/api/v1` |\n| [Conversion tracking](docs/tracking.md) | `tf_click`, server-side conversions, landing pages, pixel |\n| [Pricing](docs/pricing.md) | The 80/20 split and pricing FAQ |\n| [llms.txt](llms.txt) | A summary of the whole product for LLMs |\n\nThe live docs are at [transformer.gg/docs](https://transformer.gg/docs?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme). If the two ever differ, the live docs are correct.\n\n## Learn more\n\n- [Influencer values by creator](https://transformer.gg/value/creators?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme)\n- [Sponsored posts on X: the 2026 data from 309,000 accounts](https://transformer.gg/blog/sponsored-posts-on-x-2026-data?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme)\n- [How does a creator marketplace work?](https://transformer.gg/blog/how-does-a-creator-marketplace-work?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme)\n- [Blog](https://transformer.gg/blog?utm_source=github&utm_medium=referral&utm_campaign=public_repo&utm_content=readme)\n\n---\n\nTransformer.gg is run by North Bay Opco I, Inc., a North Bay Ventures company. Questions go to support@transformer.gg. This repository is a published copy, and the product code lives elsewhere. Please report problems in [Issues](../../issues).",
       "truncated": false,
       "url": "https://github.com/NBV-AppFactory/transformer-mcp#readme"
+    }
+  },
+  {
+    "id": "mcp:io-github-charlesharry7-aivd-ai-video",
+    "name": "aivd.ai",
+    "qualifiedName": "io.github.CharlesHarry7/aivd-ai-video",
+    "slug": "io-github-charlesharry7-aivd-ai-video",
+    "description": "Read-only facts about AI video models such as Kling, Sora, Veo, Hailuo, Seedance, Wan and Vidu: list and compare them, estimate a clip's cost in credits and US dollars, and get workflow guides. No account or API key needed.",
+    "category": "Design & Media",
+    "repository": "https://github.com/CharlesHarry7/aivd-ai-mcp",
+    "homepage": "https://aivd.ai",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://aivd.ai/api/mcp",
+        "headers": []
+      }
+    ],
+    "tools": [
+      {
+        "name": "list_video_models",
+        "description": "List the AI video models live on aivd.ai with real durations, resolutions, aspect ratios, native sound, the cheapest clip in credits and US$, and the model page URL. Optional filter by name.",
+        "inputs": [
+          {
+            "name": "query",
+            "type": "string",
+            "description": "Optional name filter, e.g. 'seedance', 'kling', 'veo'.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "estimate_video_cost",
+        "description": "Exact credits and US$ cost (credit packs, Pro monthly, Pro yearly, and the site's low-high range) for one clip on a given aivd.ai model, duration and resolution. Returns a link to generate it.",
+        "inputs": [
+          {
+            "name": "model",
+            "type": "string",
+            "description": "Model name, slug or id, e.g. 'Seedance 2.6', 'kling-4-5', 'veo-3.1'.",
+            "required": true
+          },
+          {
+            "name": "duration_seconds",
+            "type": "number",
+            "description": "Clip length in seconds. Omit to use the model's shortest length.",
+            "required": false
+          },
+          {
+            "name": "resolution",
+            "type": "string",
+            "description": "Resolution such as '720p', '1080p', '4k'. Omit to use the model's lowest resolution.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "compare_video_models",
+        "description": "Compare 2 to 5 aivd.ai video models side by side: durations, resolutions, sound, credits and US$ for a chosen clip (or each model's cheapest clip), plus what each model is best for.",
+        "inputs": [
+          {
+            "name": "models",
+            "type": "array",
+            "description": "2 to 5 model names, slugs or ids.",
+            "required": true
+          },
+          {
+            "name": "duration_seconds",
+            "type": "number",
+            "description": "Optional clip length to price on every model that offers it.",
+            "required": false
+          },
+          {
+            "name": "resolution",
+            "type": "string",
+            "description": "Optional resolution to price on every model that offers it.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "get_video_workflow_guide",
+        "description": "Model recommendations, ready-to-use prompt structure and examples, and sign-up / pricing links for a use case: product ad, short-form UGC, cinematic shot, GPT-Ada alternative, Higgsfield alternative.",
+        "inputs": [
+          {
+            "name": "use_case",
+            "type": "string",
+            "description": "Use case, e.g. 'product ad', 'ugc', 'cinematic', 'gpt-ada alternative', 'higgsfield alternative'.",
+            "required": true
+          }
+        ]
+      }
+    ],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "curated": true,
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "ok",
+    "toolsSource": "live",
+    "readme": {
+      "markdown": "# AIVD.ai Remote MCP Server (`aivd-ai-video`)\n\nStateless, anonymous, read-only **Model Context Protocol (MCP)** server over Streamable HTTP (JSON-RPC 2.0) for **[AIVD.ai](https://aivd.ai/)** — a multi-model AI video studio supporting **Seedance 2.5 / 2.6, Kling, Veo 3.1, and Sora** on one transparent pay-as-you-go credit balance.\n\n- **Live Remote MCP Endpoint**: `https://aivd.ai/api/mcp` (no API key or signup required)\n- **MCP Discovery Card**: `https://aivd.ai/.well-known/mcp.json`\n- **Live Pricing & Model Table**: https://aivd.ai/pricing & https://aivd.ai/pricing.md\n- **Main Product Repository**: https://github.com/uNreal404-Mac/aivd\n\n## Quick Connect (Streamable HTTP)\n\n```json\n{\n  \"mcpServers\": {\n    \"aivd-ai-video\": {\n      \"url\": \"https://aivd.ai/api/mcp\"\n    }\n  }\n}\n```\n\n## Available Read-Only MCP Tools\n\n- Live AI video model catalog (`Seedance`, `Kling`, `Veo`, `Sora`) with supported durations, resolutions, aspect ratios, and native audio flags\n- Exact credit & USD cost estimation by model, clip duration, and resolution\n- Current transparent pay-as-you-go pack pricing (packs starting at $4.90, automatic credit refund on failed runs)\n- Video use-case recommendations matched to live models\n\n## Free No-Signup Browser Creator Utilities\n\n- [AI Video Cost Calculator](https://aivd.ai/video-cost-calculator)\n- [Video Frame Extractor](https://aivd.ai/video-frame-extractor)\n- [Video-to-Prompt](https://aivd.ai/video-to-prompt)\n- [Image-to-Prompt](https://aivd.ai/image-to-prompt)",
+      "truncated": false,
+      "url": "https://github.com/CharlesHarry7/aivd-ai-mcp#readme"
+    }
+  },
+  {
+    "id": "mcp:com-linkedcamp-mcp",
+    "name": "LinkedCamp",
+    "qualifiedName": "com.linkedcamp/mcp",
+    "slug": "com-linkedcamp-mcp",
+    "description": "Run LinkedIn and email outreach from your assistant: build campaigns and sequences, work the unified inbox, manage leads and pull analytics and client reports. Hosted server; sign in with OAuth or send an API key. Needs a paid LinkedCamp Pro or Agency plan, with a 14-day trial.",
+    "category": "Marketing & Social",
+    "repository": "https://github.com/LinkedCamp/linkedcamp-mcp",
+    "homepage": "https://docs.linkedcamp.com/mcp/overview",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.linkedcamp.com/mcp",
+        "headers": [
+          {
+            "name": "X-Api-Key",
+            "description": "Optional: your LinkedCamp API key, from Settings → Integrations (OAuth sign-in otherwise)",
+            "required": false,
+            "secret": true,
+            "format": null
+          }
+        ]
+      }
+    ],
+    "tools": [],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "curated": true,
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "auth",
+    "readme": {
+      "markdown": "LinkedCamp MCP server\n\n  Run LinkedIn and email outreach from ChatGPT, Claude, Cursor or any MCP client.\n  \n  \n  \n  \n  \n\n  Documentation ·\n  Product page ·\n  Support\n\n---\n\n[LinkedCamp](https://www.linkedcamp.com/mcp?utm_source=github-linkedcamp-mcp&utm_medium=referral&utm_campaign=mcp-directory) is LinkedIn and email outreach for lead-gen\nagencies. This is its official **hosted** MCP server: build and launch campaigns, write multi-step\nsequences, triage the unified inbox, manage prospects and pull client reports —\nall from an AI assistant.\n\nNothing to install and nothing to run. The server is hosted by LinkedCamp; you\npoint your client at one URL.\n\n```text\nhttps://mcp.linkedcamp.com/mcp\n```\n\n| | |\n| --- | --- |\n| **Transport** | Streamable HTTP (remote) |\n| **Auth** | OAuth 2.1 with PKCE and dynamic client registration, or an `X-Api-Key` header |\n| **Tools** | 133 across 14 groups — 64 read-only, 69 write, 28 flagged destructive |\n| **Requires** | A [LinkedCamp](https://www.linkedcamp.com/mcp?utm_source=github-linkedcamp-mcp&utm_medium=referral&utm_campaign=mcp-directory) Pro or Agency plan. 14-day free trial. |\n| **Registry** | `com.linkedcamp/mcp` |\n\n## Connect\n\n### Claude\n\nSettings → Connectors → **Add custom connector**, then paste the URL above and\nsign in. Claude handles OAuth for you.\n\n### ChatGPT\n\nInstall the LinkedCamp app from the ChatGPT directory, or add the URL above as a\ncustom connector. Sign-in is the same OAuth flow.\n\n### Cursor, VS Code, Windsurf and other config-file clients\n\n```json\n{\n  \"mcpServers\": {\n    \"linkedcamp\": {\n      \"url\": \"https://mcp.linkedcamp.com/mcp\"\n    }\n  }\n}\n```\n\n### Claude Code\n\n```bash\nclaude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp\n```\n\n### Without OAuth\n\nAny client that can set a header may send your API key directly instead of\nrunning the OAuth flow:\n\n```text\nX-Api-Key: <your LinkedCamp API key>\n```\n\nYour key is under **Settings → Integrations** in LinkedCamp. Treat it as a\npassword: it carries the same access your account has.\n\n## What you can do with it\n\n| Group | Tools | What it covers |\n| --- | --- | --- |\n| `core` | 3 | Orientation — the plan, permissions and the enum vocabulary |\n| `campaigns` | 19 | Create, configure, source prospects, launch, and manage once live |\n| `flows` | 9 | Author the sequence a campaign runs, and see how each step performs |\n| `leads` | 14 | Prospects, their history, and the scheduled actions behind it |\n| `accounts` | 13 | The LinkedIn accounts and mailboxes campaigns send from, and their limits |\n| `inbox` | 9 | LinkedIn and email conversations — where replies land and are answered |\n| `analytics` | 5 | Performance by campaign, sending account and whole account |\n| `library` | 20 | Tags, exclusion rules, saved copy, merge fields, blocked dates |\n| `personas` | 5 | Ideal-customer definitions a `QUALIFIER` step scores leads against |\n| `agents` | 13 | Agents that reply to prospects and book meetings, and their knowledge base |\n| `content` | 6 | LinkedIn posts: drafting, scheduling and the publishing calendar |\n| `crm` | 7 | Connected CRMs and manual follow-up around a conversation |\n| `automation` | 4 | Account-wide, event-driven workflows |\n| `settings` | 6 | Notifications, profile preferences and the team roster |\n\nFull reference: **[docs.linkedcamp.com/mcp/overview](https://docs.linkedcamp.com/mcp/overview)**\n\n## Safety\n\nOutreach reaches real people, so the server is built to make that visible rather\nthan convenient.\n\n- **28 tools are annotated destructive.** Clients surface that in their approval\n  prompt, so a human confirms before anything is deleted or sent. The set is\n  wider than \"it deletes something\" — launching a campaign, sending a test\n  email, and changing who gets messaged are all flagged, because each reaches\n  outside the account or is hard to undo.\n- **You choose what a connection may do when you sign in.** Read only, Read and\n  write, or Full access. Read only reaches the 64 tools that change nothing;\n  Read and write adds ordinary writes but withholds the destructive ones; Full\n  access reaches everything and still asks before each destructive call.\n- **Your plan and team permissions still apply.** A section you cannot open in\n  the web app is hidden from the tool list and refused on the call.\n- **Some things are deliberately not exposed at all**: rotating your API key,\n  connecting a LinkedIn account (that flow takes a password and a verification\n  PIN), CRM credentials, and billing.\n\n## A smaller tool list\n\nSome clients are slower to start against 133 tool definitions, because they read\nevery one before answering anything. Name the groups you want:\n\n```text\nhttps://mcp.linkedcamp.com/mcp?toolsets=campaigns,flows,analytics\n```\n\nLeaving it off gives you everything. `core` is always included, and an\nunrecognised name is ignored rather than leaving you with an empty connection.\n\n## Support\n\n- Documentation — [docs.linkedcamp.com/mcp/overview](https://docs.linkedcamp.com/mcp/overview)\n- Troubleshooting — [docs.linkedcamp.com/mcp/troubleshooting](https://docs.linkedcamp.com/mcp/troubleshooting)\n- Email — [support@linkedcamp.com](mailto:support@linkedcamp.com)\n\nThis repository holds the install documentation and client manifests only. The\nserver itself is hosted by [LinkedCamp](https://www.linkedcamp.com/mcp?utm_source=github-linkedcamp-mcp&utm_medium=referral&utm_campaign=mcp-directory) and is not open source.",
+      "truncated": false,
+      "url": "https://github.com/LinkedCamp/linkedcamp-mcp#readme"
+    }
+  },
+  {
+    "id": "mcp:ai-peeve-mcp",
+    "name": "Peeve",
+    "qualifiedName": "ai.peeve/mcp",
+    "slug": "ai-peeve-mcp",
+    "description": "Work in Peeve, an AI customer support agent, with your own role: answer and resolve hand-offs, look up a customer's history, work leads, check help-desk connectors such as Zendesk, Freshdesk and Intercom, and manage your team and settings. Hosted server; sign in with your Peeve account. On every plan, trial included.",
+    "category": "Productivity",
+    "repository": null,
+    "homepage": "https://docs.peeve.ai/mcp/overview",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.peeve.ai/mcp",
+        "headers": []
+      }
+    ],
+    "tools": [],
+    "license": null,
+    "stars": null,
+    "source": "Publisher submission",
+    "curated": true,
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "auth"
+  },
+  {
+    "id": "mcp:com-instaseer-mcp",
+    "name": "Instaseer",
+    "qualifiedName": "com.instaseer/mcp",
+    "slug": "com-instaseer-mcp",
+    "description": "Read the Instagram reports saved in your Instaseer account: compare accounts' posting patterns and engagement, with links back to the source posts. Hosted server; sign in with OAuth or send an Instaseer API key.",
+    "category": "Marketing & Social",
+    "repository": null,
+    "homepage": "https://www.instaseer.com/mcp",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://www.instaseer.com/mcp",
+        "headers": [
+          {
+            "name": "Authorization",
+            "description": "Optional: Bearer <your Instaseer API key> (OAuth sign-in otherwise)",
+            "required": false,
+            "secret": true,
+            "format": null
+          }
+        ]
+      }
+    ],
+    "tools": [],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "curated": true,
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "auth"
+  },
+  {
+    "id": "mcp:io-github-leadsets-leadsets",
+    "name": "Leadsets",
+    "qualifiedName": "io.github.leadsets/leadsets",
+    "slug": "io-github-leadsets-leadsets",
+    "description": "B2B contact data for agents: search people and companies, enrich either, verify email addresses, scrape company websites and job listings, and check your usage. Hosted server; sign in with OAuth or send a Leadsets API key. Paid plans from $29/month; the free plan includes 1,000 enrichments and 100 search records.",
+    "category": "Marketing & Social",
+    "repository": "https://github.com/leadsets/leadsets-mcp",
+    "homepage": "https://www.leadsets.ai/docs/mcp",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.leadsets.ai",
+        "headers": [
+          {
+            "name": "Authorization",
+            "description": "Optional: Bearer ls_live_… API key from the Leadsets dashboard (OAuth sign-in otherwise)",
+            "required": false,
+            "secret": true,
+            "format": null
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "name": "search_people",
+        "description": "Find people by title, seniority, function, company, company size, industry and country. Each result says why it matched.",
+        "inputs": null
+      },
+      {
+        "name": "search_companies",
+        "description": "Find companies by industry, headcount, country and technology.",
+        "inputs": null
+      },
+      {
+        "name": "enrich_person",
+        "description": "A person from a LinkedIn URL, an email, or a name and company domain, with their work email when found.",
+        "inputs": null
+      },
+      {
+        "name": "enrich_company",
+        "description": "A company profile from a domain or LinkedIn URL.",
+        "inputs": null
+      },
+      {
+        "name": "verify_email",
+        "description": "Verify one email or up to 100: verified, catch-all, unknown or invalid, with a confidence score.",
+        "inputs": null
+      },
+      {
+        "name": "scrape_company",
+        "description": "Read a company's website and return structured content.",
+        "inputs": null
+      },
+      {
+        "name": "scrape_jobs",
+        "description": "Open roles at a company from its website: careers page, job board and LinkedIn. Takes the website (`domain`) and `limit` (default 25).",
+        "inputs": null
+      },
+      {
+        "name": "get_usage",
+        "description": "What you've used and what's left on every limit.",
+        "inputs": null
+      }
+    ],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "curated": true,
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "auth",
+    "readme": {
+      "markdown": "# Leadsets MCP server\n\n**Unlimited B2B Contact Data for AI Agents, Starting from $29/mo.**\n\nLeadsets is a remote [MCP](https://modelcontextprotocol.io) server that gives AI agents B2B data: people and company search, enrichment, email verification and company website scraping. Add one URL to your client and your agent gets eight tools. Nothing to install or run locally.\n\n```\nhttps://mcp.leadsets.ai\n```\n\nThis repository holds connection guides and examples. The server itself is hosted by Leadsets; there is no code to run here. Full docs are at [leadsets.ai/docs/mcp](https://www.leadsets.ai/docs/mcp?utm_source=github&utm_medium=readme&utm_campaign=leadsets-mcp&utm_content=intro).\n\n## Contents\n\n- [Get an API key](#get-an-api-key)\n- [Connect your client](#connect-your-client)\n- [Tools](#tools)\n- [Limits and pricing](#limits-and-pricing)\n- [Check it works](#check-it-works)\n- [Use the REST API or an SDK instead](#use-the-rest-api-or-an-sdk-instead)\n- [Support and security](#support-and-security)\n\n## Get an API key\n\nSign up free at [leadsets.ai/signup](https://www.leadsets.ai/signup?utm_source=github&utm_medium=readme&utm_campaign=leadsets-mcp&utm_content=api-key): 1,000 free enrichments plus 100 free search records, no card. After you have an account, copy your key from **API keys** in the dashboard. Keys start with `ls_live_`. Keep yours private: don't commit it, paste it into a shared chat or put it in browser code.\n\n## Connect your client\n\nThere are two ways to authenticate:\n\n- **Sign in (OAuth):** clients such as Claude and ChatGPT open a Leadsets page where you paste your API key once and click **Allow**. The client then holds a token, not your key.\n- **API key header:** clients such as Cursor and Claude Code send `Authorization: Bearer ls_live_…` with every request.\n\nEither way, the connection has the same plan limits and access level as the key. Revoking the key in the dashboard disconnects every client that uses it.\n\n### Claude (web and desktop)\n\n1. Open **Customize**, then **Connectors**.\n2. Click **+ Add**, then **Add custom connector**.\n3. Name it `Leadsets` and paste the server URL: `https://mcp.leadsets.ai`\n4. Click **Continue**, then sign in: paste your Leadsets API key on the Leadsets page and click **Allow**.\n5. In a chat, click **+**, then **Connectors**, and turn Leadsets on.\n\nOn Team and Enterprise plans, an owner adds it once under **Organization settings, Connectors**.\n\n### Claude Code\n\n```bash\nclaude mcp add --transport http leadsets https://mcp.leadsets.ai \\\n  --header \"Authorization: Bearer $LEADSETS_KEY\"\n```\n\nThen start Claude Code and run `/mcp`. You'll see `leadsets` with 8 tools.\n\n### Cursor\n\nOpen **Cursor Settings, MCP**, or edit `~/.cursor/mcp.json`:\n\n```json\n{\n  \"mcpServers\": {\n    \"leadsets\": {\n      \"url\": \"https://mcp.leadsets.ai\",\n      \"headers\": { \"Authorization\": \"Bearer ls_live_…\" }\n    }\n  }\n}\n```\n\nRestart Cursor. You'll see **leadsets · 8 tools** with a green dot. The same file is in [`examples/cursor-mcp.json`](examples/cursor-mcp.json).\n\n### ChatGPT\n\nCustom MCP servers are available on ChatGPT Pro (read-only) and on Business, Enterprise and Edu. On Business, an admin or owner creates it.\n\n1. Open **Plugins** in ChatGPT on the web.\n2. Click **+**, then **Add custom MCP server**.\n3. Name it `Leadsets` and paste `https://mcp.leadsets.ai` under **Connection, Server URL**.\n4. Choose **OAuth** for authentication.\n5. Confirm the warning, then **Create** it as a plugin.\n6. Install it, then in a new chat type `@` and pick Leadsets.\n\n### Other clients\n\nAny client that supports remote MCP servers over streamable HTTP works:\n\n1. Add a remote (HTTP) server with the URL `https://mcp.leadsets.ai`.\n2. Sign in if the client offers OAuth. Otherwise add the header `Authorization: Bearer ls_live_…`.\n\nA generic config is in [`examples/mcp.json`](examples/mcp.json).\n\nStep-by-step guides for more clients are on the [integrations page](https://www.leadsets.ai/integrations?utm_source=github&utm_medium=readme&utm_campaign=leadsets-mcp&utm_content=integrations).\n\n## Tools\n\n| Tool | What it does | What it uses |\n|---|---|---|\n| `search_people` | Find people by title, seniority, function, company, company size, industry and country. Each result says why it matched. | 1 search record per record returned (person, company); 1 enrichment record per email |\n| `search_companies` | Find companies by industry, headcount, country and technology. | 1 search record per record returned |\n| `enrich_person` | A person from a LinkedIn URL, an email, or a name and company domain, with their work email when found. | 1 enrichment record when found |\n| `enrich_company` | A company profile from a domain or LinkedIn URL. | 1 enrichment record when found |\n| `verify_email` | Verify one email or up to 100: verified, catch-all, unknown or invalid, with a confidence score. | 1 enrichment record per email checked |\n| `scrape_company` | Read a company's website and return structured content. | 1 scrape unit per page |\n| `scrape_jobs` | Open roles at a company from its website: careers page, job board and LinkedIn. Takes the website (`domain`) and `limit` (default 25). | 1 scrape unit per role returned |\n| `get_usage` | What you've used and what's left on every limit. | Nothing |\n\nIn people search, each person is one record and their company another: pass `include_company: false` for people only. Work emails come with `include_emails: true` (or `has_verified_email`) and use 1 enrichment record each. Empty results use no records. Every record carries when it was last checked and a confidence score, and an email is only labelled verified when it is. Tool details are in the [API reference](https://www.leadsets.ai/docs/api/people-search?utm_source=github&utm_medium=readme&utm_campaign=leadsets-mcp&utm_content=tools).\n\n## Limits and pricing\n\n- **Free:** 1,000 free enrichments plus 100 free search records (up to 10 per call), one time, no card. Scraping is not on Free. [Sign up free](https://www.leadsets.ai/signu\n\n…",
+      "truncated": true,
+      "url": "https://github.com/leadsets/leadsets-mcp#readme"
+    },
+    "toolsSource": "readme"
+  },
+  {
+    "id": "mcp:io-github-brentmelsom1005-max-dryvn-pro",
+    "name": "Dryvn Pro",
+    "qualifiedName": "io.github.brentmelsom1005-max/dryvn-pro",
+    "slug": "io-github-brentmelsom1005-max-dryvn-pro",
+    "description": "Business management for trades and contractors: check customers, jobs, crew schedules and unpaid invoices, and draft quotes, tasks and customer follow-ups for your review. Hosted server; sign in to Dryvn Pro with OAuth. Paid subscription after a 30-day free trial.",
+    "category": "Productivity",
+    "repository": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",
+    "homepage": "https://dryvn.ca",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://api.dryvn.ca/mcp",
+        "headers": []
+      }
+    ],
+    "tools": [
+      {
+        "name": "dryvn_get_calendar_connection",
+        "description": "Calendar connection health",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_financial_summary",
+        "description": "Financial summary",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_jobs",
+        "description": "List jobs",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_invoices",
+        "description": "List invoices",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_estimates",
+        "description": "List estimates",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_customers",
+        "description": "List customers",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_invoice",
+        "description": "Read an invoice",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_quote",
+        "description": "Read a quote or estimate",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_customer",
+        "description": "Read a customer",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_job",
+        "description": "Read a job",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_crew_state",
+        "description": "Read crew state",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_time_summary",
+        "description": "Read recent time entries",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_schedule",
+        "description": "Read schedule",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_deal",
+        "description": "Read a deal",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_lead",
+        "description": "Read a lead or inquiry",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_profile",
+        "description": "Connected user and organizations",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_financial_attention",
+        "description": "Overdue receivables needing attention",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_open_obligations",
+        "description": "Open obligations and breached deadlines",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_open_journeys",
+        "description": "Active follow-through journeys",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_business_state",
+        "description": "Business operating pulse",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_search_records",
+        "description": "Search business records",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_task",
+        "description": "Read a business task",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_tasks",
+        "description": "List business tasks",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_cash_position",
+        "description": "Cash position",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_payroll_obligations",
+        "description": "Payroll obligations",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_payables",
+        "description": "Payables and recurring expenses",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_inventory_reorder",
+        "description": "Inventory items at or below reorder level",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_knowledge",
+        "description": "List knowledge base notes",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_knowledge",
+        "description": "Read one knowledge base note",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_playbooks",
+        "description": "List playbooks",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_playbook",
+        "description": "Read one playbook",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_vendors",
+        "description": "List vendors",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_takeoffs",
+        "description": "List blueprint takeoffs",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_takeoff",
+        "description": "Read one blueprint takeoff",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_search_documents",
+        "description": "Search stored document readings",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_capabilities",
+        "description": "List what this connection can do",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_search_knowledge_records",
+        "description": "Search company knowledge records",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_knowledge_record",
+        "description": "Read one company knowledge record with its history",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_business_terminology",
+        "description": "Read this business's own names for things",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_operational_stages",
+        "description": "Read the fixed job statuses and journey stages",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_capability_configuration",
+        "description": "Read this business's capability configuration",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_notification_preferences",
+        "description": "Read this business's notification preferences",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_supplier_prices",
+        "description": "List current supplier prices",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_supplier_price_history",
+        "description": "Read the price history of one supplier SKU",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_estimate_vs_actual",
+        "description": "Compare a job's estimate with its recorded costs",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_expenses",
+        "description": "List expenses",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_payments",
+        "description": "List payments received",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_customer_history",
+        "description": "Read a customer's work and invoice history",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_job_crew",
+        "description": "List the crew assigned to a job",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_safety_summary",
+        "description": "Read the safety summary",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_site_inspections",
+        "description": "List site inspections",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_corrective_actions",
+        "description": "List safety corrective actions",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_list_deals",
+        "description": "List deals in the pipeline",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_setup_kit",
+        "description": "Read the Dryvn setup kit",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_get_setup_questions",
+        "description": "Read Dryvn's setup questions and which are answered",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_prepare_task",
+        "description": "Prepare a to-do task",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_prepare_customer_update",
+        "description": "Prepare a customer update",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_prepare_followup_plan",
+        "description": "Prepare a follow-up plan",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_prepare_quote",
+        "description": "Prepare a quote",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_prepare_schedule_change",
+        "description": "Prepare an appointment move",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_prepare_cash_scenario",
+        "description": "Prepare a cash scenario",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_prepare_knowledge_record",
+        "description": "Check a knowledge record before saving it",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_prepare_supplier_prices",
+        "description": "Check a supplier price list before saving it",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_prepare_estimate",
+        "description": "Prepare an estimate from a saved methodology",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_prepare_purchase_order",
+        "description": "Prepare draft purchase orders",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_prepare_business_setup",
+        "description": "Check setup answers before sending them",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_create_task",
+        "description": "Create a to-do task",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_update_task",
+        "description": "Update a business task",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_transition_task",
+        "description": "Change a business task status",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_create_quote",
+        "description": "Create a draft quote",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_create_obligation",
+        "description": "Create a deadline obligation",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_create_conversation_obligations",
+        "description": "Create deadline obligations from a conversation",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_create_followup",
+        "description": "Schedule a personal follow-up reminder",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_save_knowledge_record",
+        "description": "Propose a company knowledge record",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_approve_knowledge_record",
+        "description": "Approve a company knowledge record (owner authority)",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_retire_knowledge_record",
+        "description": "Retire a company knowledge record (owner authority)",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_save_supplier_prices",
+        "description": "Propose supplier prices",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_approve_supplier_prices",
+        "description": "Approve supplier prices (owner authority)",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_create_purchase_order_draft",
+        "description": "Save a draft purchase order",
+        "inputs": null
+      },
+      {
+        "name": "dryvn_create_customer",
+        "description": "Add a customer record",
+        "inputs": null
+      }
+    ],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "curated": true,
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "auth",
+    "readme": {
+      "markdown": "# Dryvn Pro MCP\n\nDryvn Pro lets trades contractors use AI agents to check jobs, spot unpaid invoices and draft customer follow-ups from their business records.\n\n[Watch ChatGPT check jobs and inventory](https://www.youtube.com/shorts/sGPKJAwpkXM) · [More Shorts](https://www.youtube.com/@MyDryvnAi/shorts) · [Quick start](#quick-start) · [Tool reference](#tool-reference) · [Start a trial](https://www.mydryvnpro.com/signup)\n\n**Try one question before you leave the site.** “Compare the fence estimate with the invoice. Is the $425 gate on both? Show the matching lines and flag anything you can’t verify. Don’t change anything.”\n\nIf this helped you catch an extra, [open the repository](https://github.com/brentmelsom1005-max/dryvn-pro-mcp) and select **Star** to find it again.\n\n## Quick connect\n\nDryvn Pro is business management software for trades. Its MCP server is hosted, so there is nothing to install.\n\n- Server URL: `https://api.dryvn.ca/mcp`\n- Transport: Streamable HTTP\n- Sign-in: OAuth with your Dryvn Pro account\n\nClaude Code:\n\n```sh\nclaude mcp add --transport http dryvn-pro https://api.dryvn.ca/mcp\n```\n\nThen open `/mcp`, choose Dryvn Pro and sign in. For ChatGPT, see the steps at [dryvn.ca/connect](https://www.dryvn.ca/connect). Claude Desktop, Cursor, VS Code and Codex setups are under [Quick start](#quick-start) below.\n\nNew to Dryvn Pro? [Start a free 30-day trial](https://www.mydryvnpro.com/signup). No card is required.\n\nIf this repo is useful, star it at the top of the page so other contractors and developers can find it.\n\n## Connect your AI assistant through MCP\n\nBefore you leave the job site, ask *“Which estimates still need a follow-up?”* Pick one and ask for a draft message. You can review the wording before you contact the customer.\n\n[Start a 30-day trial](https://www.mydryvnpro.com/signup) · [Sign in](https://www.mydryvnpro.com/) · [Get help](https://www.dryvn.ca/contact) · [ToolIndex](https://toolindex.org/)\n\n*Sample workspace with made-up data. This is Ask inside Dryvn Pro; your own AI uses its own chat.*\n\n## What Dryvn is\n\nTalk to Dryvn. It handles more of the routine work around your business and brings you in when your decision is actually needed. Dryvn Pro is the plan for job-based businesses: jobs, estimates, invoices, schedule and crew in one place, with a chat that does the work.\n\nAsk in plain words: who owes you money, what's on tomorrow, which estimates need a follow-up. Dryvn answers from your own records and drafts the next step. Nothing goes to a customer until you approve it.\n\nAlready use Claude or ChatGPT? Connect it to Dryvn Pro. Your AI reads the same jobs and invoices you see in the dashboard, and it only gets the access you give it.\n\n| Home: today's decisions wait for your yes | On a phone |\n|---|---|\n| ![Dryvn Pro home with two decisions waiting for Approve or Decline](docs/images/home.png) | ![Ask Dryvn on a phone](docs/images/phone.png) |\n\n### What's new\n\n- One continuous Ask chat. Ask, follow up and keep going in one conversation. Recents can be renamed, archived, deleted with a way back, and sorted into your own folders.\n- A setup kit for your own AI: a guided setup interview, Import for your customer list, and the rules your AI follows.\n- Connect your own AI from Settings in Dryvn Pro.\n\nPrice: see [dryvn.ca/pricing](https://www.dryvn.ca/pricing), or Billing inside Dryvn Pro.\n\n## Quick start\n\nDryvn Pro runs online. You do not need to download a ZIP or install software from this repository.\n\n**New to Dryvn Pro?** [Start a free 30-day trial](https://www.mydryvnpro.com/signup). No card is required. Finish email and phone verification and set up your business before connecting. If you already have a workspace, [sign in](https://www.mydryvnpro.com/) with that account.\n\n1. In your AI assistant, add a remote MCP server named **Dryvn Pro**. Your assistant must support Streamable HTTP and OAuth.\n2. Copy this address into the server URL field.\n\n   ```text\n   https://api.dryvn.ca/mcp\n   ```\n\n3. Sign in with Dryvn, check the workspace and requested permissions, and authorize only the access you need.\n4. Ask **“Which jobs are on my list?”** A successful response with no jobs is normal for a new workspace.\n\n**Using Claude Code?** Run this command in the project where you want to use Dryvn, then open `/mcp` and choose Dryvn Pro to sign in.\n\n```sh\nclaude mcp add --transport http dryvn-pro https://api.dryvn.ca/mcp\n```\n\n### Client configuration\n\nMerge the relevant entry into your existing configuration. Keep credentials out of the file. Restart or refresh the client, select Dryvn Pro and complete OAuth in the browser.\n\n**Claude Desktop** · `claude_desktop_config.json` for the optional bridge. Prefer Settings → Connectors → Add custom connector. Enter the HTTPS address above. For a desktop setup that only accepts local commands, the optional JSON below launches the third-party [mcp-remote bridge](https://github.com/geelen/mcp-remote) with Node.js. Review and approve the package before running it. Use one method.\n\n```json\n{\n  \"mcpServers\": {\n    \"dryvn-pro\": {\n      \"command\": \"npx\",\n      \"args\": [\"mcp-remote\", \"https://api.dryvn.ca/mcp\"]\n    }\n  }\n}\n```\n\n**Cursor** · `.cursor/mcp.json`\n\n```json\n{\n  \"mcpServers\": {\n    \"dryvn-pro\": { \"url\": \"https://api.dryvn.ca/mcp\" }\n  }\n}\n```\n\n**VS Code** · `.vscode/mcp.json`\n\n```json\n{\n  \"servers\": {\n    \"dryvn-pro\": { \"type\": \"http\", \"url\": \"https://api.dryvn.ca/mcp\" }\n  }\n}\n```\n\n**OpenAI Codex** · `~/.codex/config.toml`\n\n```toml\n[mcp_servers.dryvn-pro]\nurl = \"https://api.dryvn.ca/mcp\"\n```\n\n```sh\ncodex mcp login dryvn-pro\n```\n\n### OAuth and troubleshooting\n\nStart with read access. Check the selected business before consenting. Read access covers lookups and eligible previews. Saving a draft is a write. Decline write access unless your workflow needs it.\n\n| Symptom | Next step |\n| --- | --- |\n| 401 or sign-in expired | Use the client’s reconnect flow. Finish the browser prompt and return to the client. |\n| Connected, but missing tools |\n\n…",
+      "truncated": true,
+      "url": "https://github.com/brentmelsom1005-max/dryvn-pro-mcp#readme"
+    },
+    "toolsSource": "readme"
+  },
+  {
+    "id": "mcp:com-healthvietnam-mcp",
+    "name": "Health Vietnam",
+    "qualifiedName": "com.healthvietnam/mcp",
+    "slug": "com-healthvietnam-mcp",
+    "description": "Read-only medical reference: search guides in eight languages, explore a medical knowledge graph and run validated clinical calculators such as BMI with WHO Asia-Pacific cut-offs, CKD-EPI 2021 eGFR, FIB-4 and HbA1c. For information only, not diagnosis. No account or API key needed.",
+    "category": "Health & Science",
+    "repository": "https://github.com/healthvietnam/healthvietnam.com",
+    "homepage": "https://healthvietnam.com/ai-agent",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://healthvietnam.com/mcp",
+        "headers": []
+      }
+    ],
+    "tools": [
+      {
+        "name": "search_medical_guides",
+        "description": "Search evidence-based medical articles across active site languages using hybrid FTS5 + medical synonym + semantic Vectorize ranking. Always cite the returned canonical HTML URL.",
+        "inputs": [
+          {
+            "name": "query",
+            "type": "string",
+            "description": "Medical query (condition, symptom, drug, lab test, or nutrition topic).",
+            "required": true
+          },
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en",
+              "zh",
+              "lo",
+              "km",
+              "my",
+              "th",
+              "id"
+            ]
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "get_medical_knowledge_graph",
+        "description": "Retrieve a 2-level read-only medical knowledge graph around an article slug, topic slug, standardized medical hub (`disease:<slug>`, `drug:<slug>`, `vaccine:<slug>`), or clinical tool slug.",
+        "inputs": [
+          {
+            "name": "slug",
+            "type": "string",
+            "description": "Article slug (e.g. tang-huyet-ap-ke-giet-nguoi-tham-lang)",
+            "required": false
+          },
+          {
+            "name": "topic",
+            "type": "string",
+            "description": "Topic or specialty slug (e.g. tim-mach)",
+            "required": false
+          },
+          {
+            "name": "hub",
+            "type": "string",
+            "description": "Standardized Medical Hub param `<kind>:<slug>` (e.g. disease:sot-xuat-huyet-dengue, drug:paracetamol, vaccine:vac-xin-6-trong-1)",
+            "required": false
+          },
+          {
+            "name": "tool",
+            "type": "string",
+            "description": "Clinical calculator slug (e.g. bmi, egfr, blood-pressure)",
+            "required": false
+          },
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en",
+              "zh",
+              "lo",
+              "km",
+              "my",
+              "th",
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "search_medical_hubs",
+        "description": "Look up standardized ICD-10 condition hubs, WHO ATC drug hubs, and vaccine hubs by Vietnamese/English/localized name, medical synonym, or ICD-10/ATC code (e.g. 'I10', 'N02BE01', 'paracetamol', 'sốt xuất huyết'). Returns canonical HTML URLs, medical codes, and graph parameters.",
+        "inputs": [
+          {
+            "name": "query",
+            "type": "string",
+            "description": "Condition, medication, or vaccine name, synonym, or ICD-10/WHO ATC code. Omit or leave empty to list top hubs.",
+            "required": false
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Optional filter by hub kind.",
+            "required": false,
+            "enum": [
+              "disease",
+              "drug",
+              "vaccine",
+              "herb",
+              "nutrient",
+              "procedure"
+            ]
+          },
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en",
+              "zh",
+              "lo",
+              "km",
+              "my",
+              "th",
+              "id"
+            ]
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "list_health_topics",
+        "description": "List primary medical specialties, subcategories, article counts, and canonical URLs for a supported language.",
+        "inputs": [
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en",
+              "zh",
+              "lo",
+              "km",
+              "my",
+              "th",
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "recommend_clinical_tools",
+        "description": "Recommend the best matching calculators from all 60 clinical tools based on a natural-language question, symptom description, or extracted lab report keys (e.g. [\"creatinine\",\"ast\",\"alt\",\"platelets\",\"hba1c\"]), returning exact inputSchemas and examples ready for calculate_health_metric.",
+        "inputs": [
+          {
+            "name": "query",
+            "type": "string",
+            "description": "User question, symptoms, or lab summary in Vietnamese or English.",
+            "required": false
+          },
+          {
+            "name": "lab_keys",
+            "type": "array",
+            "description": "Optional structured analyte keys read from a lab report (e.g. creatinine, ast, alt, ggt, platelets, hba1c, glucose, totalChol, hdl, ldl, triglycerides, sbp, dbp, hemoglobin, wbc, mcv, uacr, tsh, ft4, ",
+            "required": false
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en",
+              "zh",
+              "lo",
+              "km",
+              "my",
+              "th",
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "calculate_health_metric",
+        "description": "Run deterministic clinical formulas for any of all 60 validated calculators & screeners (BMI WHO Asia-Pacific, eGFR CKD-EPI 2021, KFRE, FIB-4 & Bedogni FLI, AHA PREVENT 2024, Blood Pressure VNHA/ESC 7-day HBPM, HbA1c ADAG, Sampson-NIH 2020 Lipid, HOMA-IR/TyG, CBC/ANC, Lab Units SI/US, Ovulation, Due Date, Pregnancy GWG/Preeclampsia, Pediatric Fever Dosing, VN Vaccine Schedule, Thyroid TSH/FT4, AFi",
+        "inputs": [
+          {
+            "name": "tool",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "bmi",
+              "protein",
+              "waist-body-fat",
+              "macro",
+              "hba1c",
+              "lipid",
+              "blood-pressure",
+              "homa-ir",
+              "egfr",
+              "fib4",
+              "sleep",
+              "exercise-calories"
+            ]
+          },
+          {
+            "name": "inputs",
+            "type": "object",
+            "description": "Tool-specific numeric/enum parameters (call recommend_clinical_tools or get_clinical_methodology first if unsure).",
+            "required": true
+          },
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en",
+              "zh",
+              "lo",
+              "km",
+              "my",
+              "th",
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "get_clinical_methodology",
+        "description": "Get the complete clinical methodology dossier for a calculator (formulas, Vietnam WHO-APAC/VNHA/SI adaptations, how-to-read thresholds, clinical limitations, AI/OCR safeguards, inputSchema, example, citations, and medical review date), or omit `tool` to list the full 60-tool catalog.",
+        "inputs": [
+          {
+            "name": "tool",
+            "type": "string",
+            "description": "Optional specific calculator slug; omit to list all tools.",
+            "required": false
+          },
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en",
+              "zh",
+              "lo",
+              "km",
+              "my",
+              "th",
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "get_health_quiz_methodology",
+        "description": "Search, filter, or get the complete deterministic scoring methodology dossier for any of the 52 HealthVietnam interactive health quizzes (engine formulas, score bands, Vietnam/WHO-APAC adaptations, hard-caps, 115 safety rules, clinical exclusions, reviewer, and citations). Pass `quiz` for a full dossier, or use `query` / `cluster` / `audience` to find matching quizzes, or omit all filters to list ",
+        "inputs": [
+          {
+            "name": "quiz",
+            "type": "string",
+            "description": "Optional specific quiz slug (e.g. 8-chi-so-vang-tim-mach, danh-gia-che-do-an-viet, an-toan-dung-thuoc-khong-ke-don); omit to search or list all 52 quizzes.",
+            "required": false
+          },
+          {
+            "name": "query",
+            "type": "string",
+            "description": "Optional search keyword in Vietnamese or English (e.g. 'trẻ sốt', 'gout', 'kem trộn', 'sau sinh', 'kháng sinh', 'sleep') to filter matching quizzes when `quiz` is omitted.",
+            "required": false
+          },
+          {
+            "name": "cluster",
+            "type": "string",
+            "description": "Optional cluster ID filter (general-lifestyle, cardio-metabolic-kidney, nutrition-fitness, mental-sleep-neuro, digestive-resp-ortho-onco, infectious-allergy-firstaid, life-stages, digital-health).",
+            "required": false
+          },
+          {
+            "name": "audience",
+            "type": "string",
+            "description": "Optional target audience filter.",
+            "required": false,
+            "enum": [
+              "adult",
+              "pregnancy",
+              "pediatric",
+              "older_adult"
+            ]
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": "Optional max quizzes to return when filtering.",
+            "required": false
+          },
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en",
+              "zh",
+              "lo",
+              "km",
+              "my",
+              "th",
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "calculate_vn_salary_benefits",
+        "description": "Stateless deterministic Vietnam 2026 Salary, PIT & BHXH Benefits Calculator (Law 109/2025 5-bracket PIT, 15.5M/6.2M relief, Decree 161/2026 2.53M base salary, Decree 253/2026 23M medical tax deduction, Decrees 192 & 350/2026 healthcare staff allowances, Law 113/2025 7-month 2nd-child maternity, sick leave, BHTN, BHXH lump-sum & pension).",
+        "inputs": [
+          {
+            "name": "tool",
+            "type": "string",
+            "description": "Salary/benefits calculator slug (e.g. luong-gross-net, luong-phu-cap-y-te, che-do-thai-san, che-do-om-dau, quyet-toan-thue-y-te).",
+            "required": true,
+            "enum": [
+              "luong-gross-net",
+              "luong-phu-cap-y-te",
+              "so-sanh-offer-da-nguon",
+              "quyet-toan-thue-y-te",
+              "che-do-thai-san",
+              "che-do-om-dau",
+              "luong-tang-ca-thuong",
+              "tro-cap-that-nghiep",
+              "bhxh-mot-lan",
+              "luong-huu"
+            ]
+          },
+          {
+            "name": "inputs",
+            "type": "object",
+            "description": "Tool-specific parameters. Examples: luong-gross-net { amountVnd, mode: 'gross-to-net'|'net-to-gross', dependents, region, rulesetId, mealAllowanceVnd, annualMedicalExpenseVnd }; luong-phu-cap-y-te { s",
+            "required": false
+          },
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "search_medical_directory",
+        "description": "Search 134,700+ verified Vietnam hospitals, polyclinics, specialty clinics, vaccination centers, ISO 15189/CAP labs, pharmacies, and 5,900+ BHYT facilities with official 5-digit codes across Vietnam's 34 post-2025 provinces (with automatic 63-legacy-province resolution), clinical tiers, DoH quality scores, and JCI/WSO/RTAC accreditations.",
+        "inputs": [
+          {
+            "name": "query",
+            "type": "string",
+            "description": "Hospital/clinic name, 5-digit BHYT code (e.g. '79669'), or specialty keyword.",
+            "required": false
+          },
+          {
+            "name": "province",
+            "type": "string",
+            "description": "Post-2025 or legacy Vietnam province name/slug (e.g. 'ho-chi-minh', 'ha-noi', 'binh-duong', 'vinh-phuc').",
+            "required": false
+          },
+          {
+            "name": "facility_type",
+            "type": "string",
+            "description": "Canonical EN type slug (general-hospital, specialized-hospital, general-clinic, dental-clinic, vaccination-center, diagnostic-lab, pharmacy...).",
+            "required": false
+          },
+          {
+            "name": "specialty",
+            "type": "string",
+            "description": "Canonical EN specialty slug (cardiology, pediatrics, ob-gyn, oncology, dentistry, ophthalmology...).",
+            "required": false
+          },
+          {
+            "name": "bhyt_only",
+            "type": "boolean",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "international_only",
+            "type": "boolean",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en",
+              "zh",
+              "lo",
+              "km",
+              "my",
+              "th",
+              "id"
+            ]
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "search_healthcare_jobs",
+        "description": "Search 3,400+ live Vietnam healthcare job openings, 2,000+ verified employers, 40 Standard JDs, 270 interview Q&As, and 2026 salary benchmarks across 12 sectors, 21 categories, 32 professions, 63 provinces, and 6 company size tiers.",
+        "inputs": [
+          {
+            "name": "query",
+            "type": "string",
+            "description": "Keyword, clinical specialty, hospital/employer name, or role (e.g. 'bác sĩ tim mạch TP.HCM', 'Bệnh viện Tâm Anh', 'điều dưỡng không trực đêm').",
+            "required": false
+          },
+          {
+            "name": "track",
+            "type": "string",
+            "description": "Optional coarse clinical career track filter.",
+            "required": false,
+            "enum": [
+              "doctor",
+              "nursing",
+              "pharma",
+              "healthtech"
+            ]
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Optional canonical category slug (21 categories, e.g. 'bac-si', 'nha-khoa', 'dinh-duong', 'tam-ly-suc-khoe-tinh-than').",
+            "required": false
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Optional canonical sector slug (12 sectors: y-te, duoc, nha-khoa, tham-my-lam-dep, dinh-duong, cham-soc-suc-khoe, xet-nghiem, thiet-bi-y-te, healthtech, fitness-wellness, me-be, y-hoc-co-truyen).",
+            "required": false
+          },
+          {
+            "name": "profession",
+            "type": "string",
+            "description": "Optional canonical profession code (32 professions, e.g. 'bac-si-da-khoa', 'dieu-duong', 'qa-qc-duoc-ra').",
+            "required": false
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "Optional Vietnam city hub filter.",
+            "required": false,
+            "enum": [
+              "hcm",
+              "hanoi",
+              "danang",
+              "cantho",
+              "hybrid",
+              "other"
+            ]
+          },
+          {
+            "name": "province",
+            "type": "string",
+            "description": "Optional Vietnam province slug or name across all 63 provinces (e.g. 'binh-duong', 'khanh-hoa').",
+            "required": false
+          },
+          {
+            "name": "companySize",
+            "type": "string",
+            "description": "Optional employer headcount tier filter.",
+            "required": false,
+            "enum": [
+              "micro",
+              "small",
+              "medium",
+              "large",
+              "enterprise"
+            ]
+          },
+          {
+            "name": "license",
+            "type": "string",
+            "description": "Optional GPHN/CCHN license filter.",
+            "required": false,
+            "enum": [
+              "required",
+              "sponsored",
+              "not_required"
+            ]
+          },
+          {
+            "name": "includeKnowledge",
+            "type": "boolean",
+            "description": "Include matching Standard JDs, interview Q&As, dossiers & contract clauses from Career Knowledge FTS5.",
+            "required": false
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "all",
+              "jobs",
+              "employers"
+            ]
+          },
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en"
+            ]
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "get_career_knowledge_graph",
+        "description": "Traverse Health Vietnam's Career Knowledge Graph connecting live jobs, verified employers, 40 Standard JDs, 12 sectors, 21 categories, 63 locations, career transitions, 10 research dossiers, 10 salary calculators, and clinical medical topics.",
+        "inputs": [
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "Graph root entity kind.",
+            "required": true,
+            "enum": [
+              "job",
+              "employer",
+              "jd",
+              "sector",
+              "cat",
+              "prof",
+              "loc",
+              "dossier",
+              "tool",
+              "market-report"
+            ]
+          },
+          {
+            "name": "slug",
+            "type": "string",
+            "description": "Entity slug or ID (e.g. 'bac-si-da-khoa' for jd, 'duoc' for sector, 'vinmec' for employer, '2026' for market-report).",
+            "required": true
+          },
+          {
+            "name": "lang",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "vi",
+              "en"
+            ]
+          }
+        ]
+      }
+    ],
+    "license": null,
+    "stars": null,
+    "source": "Publisher submission",
+    "curated": true,
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "ok",
+    "toolsSource": "live",
+    "readme": {
+      "markdown": "# Health Vietnam – 60 Free Clinical Tools, 52 Health Quizzes, Open Multilingual Health Directory, 5 Agent Skills & Zero-Auth Public MCP (12 Tools)\n\n> **Health Vietnam ([healthvietnam.com](https://healthvietnam.com)) combines an open 8-language evidence-based health reference directory (28 clinical specialties, 131 sub-specialties, 961 A–Z topics, >1,028,000 pages) with 5 installable AI Agent Skills (`SKILL.md`), a zero-auth Public Remote MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools), 60 free browser-private clinical calculators & screeners (60/60 via MCP), and 52 evidence-based interactive health quizzes calibrated for WHO Asia-Pacific and international medical guidelines.**\n\n- **Official Website:** [https://healthvietnam.com](https://healthvietnam.com) *(Vietnamese)* · [https://healthvietnam.com/en](https://healthvietnam.com/en) *(English)*\n- **Public Methodology Centers:** [60 Tools Methodology (EN)](https://healthvietnam.com/en/tools/methodology) · [Phương pháp luận 60 Công cụ (VI)](https://healthvietnam.com/tools/methodology) · [52 Quizzes Methodology (EN)](https://healthvietnam.com/en/quizzes/methodology) · [Phương pháp luận 52 Trắc nghiệm (VI)](https://healthvietnam.com/quizzes/methodology)\n- **Archival CERN DOI (Zenodo Dataset):** [https://doi.org/10.5281/zenodo.25181432](https://doi.org/10.5281/zenodo.25181432) · [Zenodo Record](https://zenodo.org/records/25181432)\n- **Public Mirrors & Indexes:** [Vercel Skills.sh](https://www.skills.sh/healthvietnam/healthvietnam.com) · [Public Google Doc Guide](https://docs.google.com/document/d/e/2PACX-1vQ6sOU6cqqDWc-_QIw6gUMrlHq6Pc_UnftdP8bD7oYErHxOeHSFaORczqfe-FJFDGg4v1YuNoU2K_IT/pub) · [Public Google Sheet Directory](https://docs.google.com/spreadsheets/d/e/2PACX-1vSpJ67IeEWVDM08x79yseaA6a_kj3E3A-H_evk_8IvoMktK2pc990NVfRKDgsY7q92Qr7hqGpiDlC2T/pubhtml) · [Dev.to](https://dev.to/healthvietnam) · [Hashnode](https://healthvietnam.hashnode.dev)\n- **Last Updated:** 2026-12-21\n- **Languages Covered (15):** 8 live site editions (`vi`, `en`, `zh`, `km`, `lo`, `my`, `th`, `id`) + 7 global reference gateways (`ru` Русский, `pt` Português, `fr` Français, `de` Deutsch, `ja` 日本語, `ko` 한국어, `hi` हिन्दी)\n- **What's Inside:**\n  - **60 Free Clinical Tools Across 9 Domains ([Live Hub](https://healthvietnam.com/en/tools) · [Methodology Center](https://healthvietnam.com/en/tools/methodology)):** AHA PREVENT 2024 cardiovascular risk, CKD-EPI 2021 eGFR & KFRE, FIB-4 & Bedogni FLI liver screening, Sampson-NIH 2020 Lipid, VNHA/ESC 7-day HBPM Blood Pressure, HbA1c/HOMA-IR/CBC/Lab Units, WHO Asia-Pacific BMI/TDEE/GLP-1 Protein, Pediatric Fever Dosing, Vietnam Vaccine Schedule, Thyroid TSH/FT4, AFib CHA2DS2-VA/HAS-BLED, Hepatitis B REACH-B/mPAGE-B, Cancer Screening Navigator, Herb-Drug Interactions, Asthma/COPD, Migraine MIDAS, Osteoporosis OSTA, Prostate IPSS, Senior FRAIL/STEADI, VN Sodium Tracker, Supplement UL, UV/SPF, Dry Eye DEQ-5, Oral Risk, Pregnancy GWG/Preeclampsia, Sore Throat Centor/FeverPAIN, 16-pathway hybrid Symptom Triage, PHQ-9/GAD-7/MDQ & AUDIT-C/BAC, Vietnam BHYT 51/2024, plus zero-storage AI Lab Report OCR (**60/60 callable via Remote MCP & JSON API**)\n  - **52 Interactive Health Quizzes Across 8 Clusters & 5 Deterministic Engines ([Live Hub](https://healthvietnam.com/en/quizzes) · [Quiz Methodology Center](https://healthvietnam.com/en/quizzes/methodology)):** Searchable via MCP `get_health_quiz_methodology` (`query`, `cluster`, `audience`) and Browser WebMCP `list_health_quizzes`\n  - **5 Installable Agent Skills ([`skills/`](./skills/README.md)):** Medical Q&A, Lab Result Interpreter, WHO Asia-Pacific Nutrition & GLP-1 Planner, Maternal/Family/Heart Wellness, and 8-Language SEA Health Navigator (Claude Code, Cursor, Antigravity, Codex, Windsurf)\n  - **Zero-Auth Public Remote MCP ([`mcp/`](./mcp/README.md)):** Public read-only Streamable HTTP server (`https://healthvietnam.com/mcp`) with **12 clinical, quiz methodology, medical directory & knowledge tools** – no API key required\n  - **Curated Prompts & Cursor Rule ([`prompts/`](./prompts/README.md) · [`.cursor/rules/`](./.cursor/rules/health-vietnam-reference.mdc)):** Copy-paste clinical & nutrition prompts for ChatGPT, Claude, Perplexity, Gemini & Cursor\n  - **2,235+ Structured Health Guides ([`locales/`](./locales) · [`topics/`](./topics)):** Complete 15-language coverage including native `mcp-and-skills.md` portals for all 15 languages\n\n> **Quick Navigation:** [30-Second AI & MCP Setup](#30-second-setup-agent-skills--zero-auth-remote-mcp) · [15 Languages](#15-language-global--southeast-asia-health-directories) · [Tools Methodology](https://healthvietnam.com/en/tools/methodology) · [Quizzes Methodology](https://healthvietnam.com/en/quizzes/methodology) · [6 Thematic Hubs](#6-cross-lingual-thematic-hubs) · [28 Specialties](#28-clinical--wellness-specialties) · [Comparisons](./COMPARISONS.md) · [FAQ](./FAQ.md) · [Editorial Standards](./EDITORIAL-STANDARDS.md)\n\n---\n\n## 30-Second Setup: Agent Skills & Zero-Auth Remote MCP\n\n### 1. Install All 5 Clinical & Nutrition Agent Skills\n```bash\n# Universal Agent Skills CLI (Claude Code, Cursor, Codex, Antigravity, Windsurf)\nnpx skills add healthvietnam/healthvietnam.com\n```\nOr inside **Claude Code**:\n```text\n/plugin marketplace add healthvietnam/healthvietnam.com\n/plugin install health-vietnam@healthvietnam-skills\n```\n\n### 2. Connect the Zero-Auth Remote Health MCP Server\n```bash\n# Claude Code\nclaude mcp add --transport http health-vietnam https://healthvietnam.com/mcp\n```\nOr drop into **Cursor** (`.cursor/mcp.json`) / **VS Code** (`.vscode/mcp.json`) — see all ready-to-copy client configs and live `curl` tests in [`mcp/README.md`](./mcp/README.md):\n```json\n{\n  \"mcpServers\": {\n    \"health-vietnam\": {\n      \"url\": \"https://healthvietnam.com/mcp\"\n    }\n  }\n}\n```\n\n| Skill / Tool Bundle | What It Solves | Direct Link |\n| :--- | :--- | :--- |\n| **`medical-qa-research`** | Evidence-based symptom, condition, drug, herb-drug interaction & preventive\n\n…",
+      "truncated": true,
+      "url": "https://github.com/healthvietnam/healthvietnam.com#readme"
     }
   },
   {

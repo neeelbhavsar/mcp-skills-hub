@@ -12,7 +12,9 @@ import type { Mcp, Skill } from "./types";
  * A page qualifies when it has something of its own to show: a README of
  * real length, or a tool list (which also feeds the /tools comparison pages).
  * Entries a publisher or a curator added on purpose always qualify, since
- * their pages were asked for.
+ * their pages were asked for. That includes curated registry entries: a
+ * hosted server behind sign-in with no public repo (Instaseer) has neither a
+ * README nor a probed tool list, yet its publisher asked for the listing.
  *
  * The rest keep working and stay linked as `noindex, follow`, so link equity
  * still flows to the listings. This governs indexing and the sitemap, and
@@ -24,7 +26,7 @@ const MIN_README_CHARS = 600;
 const readmeChars = (x: { readme?: { markdown?: string | null } | null }) => x.readme?.markdown?.length ?? 0;
 
 export function isIndexableMcp(m: Mcp): boolean {
-  if (m.source !== "MCP Registry") return true;
+  if (m.source !== "MCP Registry" || m.curated) return true;
   return readmeChars(m) >= MIN_README_CHARS || (m.tools?.length ?? 0) > 0;
 }
 

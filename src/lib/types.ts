@@ -165,6 +165,8 @@ export interface Mcp {
   license?: string | null;
   stars: number | null;
   source: string;
+  /** Hand-curated in scripts/curated-mcps.mjs, whatever its `source`. */
+  curated?: boolean;
   updatedAt: string | null;
   repoMeta?: RepoMeta | null;
 }

@@ -272,6 +272,148 @@ const CURATED = [
     ],
     packages: [],
   },
+  {
+    // Registry: io.github.CharlesHarry7/aivd-ai-video — published 2026-12-25,
+    // after the last import. The repo holds only the server descriptor.
+    qualifiedName: "io.github.CharlesHarry7/aivd-ai-video",
+    name: "aivd.ai",
+    category: "Design & Media",
+    description:
+      "Read-only facts about AI video models such as Kling, Sora, Veo, Hailuo, Seedance, Wan and Vidu: list and compare them, estimate a clip's cost in credits and US dollars, and get workflow guides. No account or API key needed.",
+    repository: "https://github.com/CharlesHarry7/aivd-ai-mcp",
+    homepage: "https://aivd.ai",
+    license: null,
+    remotes: [{ type: "streamable-http", url: "https://aivd.ai/api/mcp", headers: [] }],
+    packages: [],
+  },
+  {
+    // Registry: com.linkedcamp/mcp — past the registry page cap. The repo holds
+    // client configs and docs only, so its MIT licence does not cover the server.
+    qualifiedName: "com.linkedcamp/mcp",
+    name: "LinkedCamp",
+    category: "Marketing & Social",
+    description:
+      "Run LinkedIn and email outreach from your assistant: build campaigns and sequences, work the unified inbox, manage leads and pull analytics and client reports. Hosted server; sign in with OAuth or send an API key. Needs a paid LinkedCamp Pro or Agency plan, with a 14-day trial.",
+    repository: "https://github.com/LinkedCamp/linkedcamp-mcp",
+    homepage: "https://docs.linkedcamp.com/mcp/overview",
+    license: null,
+    remotes: [
+      {
+        type: "streamable-http",
+        url: "https://mcp.linkedcamp.com/mcp",
+        headers: [
+          {
+            name: "X-Api-Key",
+            description: "Optional: your LinkedCamp API key, from Settings → Integrations (OAuth sign-in otherwise)",
+            required: false,
+            secret: true,
+            format: null,
+          },
+        ],
+      },
+    ],
+    packages: [],
+  },
+  {
+    // Not on the registry — submitted by the Peeve team. Sign-in is OAuth only.
+    qualifiedName: "ai.peeve/mcp",
+    name: "Peeve",
+    category: "Productivity",
+    description:
+      "Work in Peeve, an AI customer support agent, with your own role: answer and resolve hand-offs, look up a customer's history, work leads, check help-desk connectors such as Zendesk, Freshdesk and Intercom, and manage your team and settings. Hosted server; sign in with your Peeve account. On every plan, trial included.",
+    repository: null,
+    homepage: "https://docs.peeve.ai/mcp/overview",
+    license: null,
+    remotes: [{ type: "streamable-http", url: "https://mcp.peeve.ai/mcp", headers: [] }],
+    packages: [],
+    source: "Publisher submission",
+  },
+  {
+    // Registry: com.instaseer/mcp — past the registry page cap. No public repo.
+    qualifiedName: "com.instaseer/mcp",
+    name: "Instaseer",
+    category: "Marketing & Social",
+    description:
+      "Read the Instagram reports saved in your Instaseer account: compare accounts' posting patterns and engagement, with links back to the source posts. Hosted server; sign in with OAuth or send an Instaseer API key.",
+    repository: null,
+    homepage: "https://www.instaseer.com/mcp",
+    license: null,
+    remotes: [
+      {
+        type: "streamable-http",
+        url: "https://www.instaseer.com/mcp",
+        headers: [
+          {
+            name: "Authorization",
+            description: "Optional: Bearer <your Instaseer API key> (OAuth sign-in otherwise)",
+            required: false,
+            secret: true,
+            format: null,
+          },
+        ],
+      },
+    ],
+    packages: [],
+  },
+  {
+    // Registry: io.github.leadsets/leadsets — past the registry page cap. The
+    // repo holds connection guides only, so its MIT licence does not cover the
+    // server.
+    qualifiedName: "io.github.leadsets/leadsets",
+    name: "Leadsets",
+    category: "Marketing & Social",
+    description:
+      "B2B contact data for agents: search people and companies, enrich either, verify email addresses, scrape company websites and job listings, and check your usage. Hosted server; sign in with OAuth or send a Leadsets API key. Paid plans from $29/month; the free plan includes 1,000 enrichments and 100 search records.",
+    repository: "https://github.com/leadsets/leadsets-mcp",
+    homepage: "https://www.leadsets.ai/docs/mcp",
+    license: null,
+    remotes: [
+      {
+        type: "streamable-http",
+        url: "https://mcp.leadsets.ai",
+        headers: [
+          {
+            name: "Authorization",
+            description: "Optional: Bearer ls_live_… API key from the Leadsets dashboard (OAuth sign-in otherwise)",
+            required: false,
+            secret: true,
+            format: null,
+          },
+        ],
+      },
+    ],
+    packages: [],
+  },
+  {
+    // Registry: io.github.brentmelsom1005-max/dryvn-pro — published
+    // 2026-12-18, after the last import. The repo holds setup docs and the
+    // manifest, with no licence file.
+    qualifiedName: "io.github.brentmelsom1005-max/dryvn-pro",
+    name: "Dryvn Pro",
+    category: "Productivity",
+    description:
+      "Business management for trades and contractors: check customers, jobs, crew schedules and unpaid invoices, and draft quotes, tasks and customer follow-ups for your review. Hosted server; sign in to Dryvn Pro with OAuth. Paid subscription after a 30-day free trial.",
+    repository: "https://github.com/brentmelsom1005-max/dryvn-pro-mcp",
+    homepage: "https://dryvn.ca",
+    license: null,
+    remotes: [{ type: "streamable-http", url: "https://api.dryvn.ca/mcp", headers: [] }],
+    packages: [],
+  },
+  {
+    // Not on the registry — submitted by the Health Vietnam project. The repo's
+    // CC-BY-4.0 licence covers the directory content, not the hosted server.
+    qualifiedName: "com.healthvietnam/mcp",
+    name: "Health Vietnam",
+    category: "Health & Science",
+    description:
+      "Read-only medical reference: search guides in eight languages, explore a medical knowledge graph and run validated clinical calculators such as BMI with WHO Asia-Pacific cut-offs, CKD-EPI 2021 eGFR, FIB-4 and HbA1c. For information only, not diagnosis. No account or API key needed.",
+    repository: "https://github.com/healthvietnam/healthvietnam.com",
+    homepage: "https://healthvietnam.com/ai-agent",
+    license: null,
+    remotes: [{ type: "streamable-http", url: "https://healthvietnam.com/mcp", headers: [] }],
+    packages: [],
+    source: "Publisher submission",
+  },
 ];
 
 export async function fetchCuratedMCPs() {
@@ -290,6 +432,9 @@ export async function fetchCuratedMCPs() {
     license: c.license ?? null,
     stars: null,
     source: c.source || "MCP Registry",
+    // Lets lib/indexable.ts keep these pages indexed: they were asked for,
+    // even when an auth-walled server with no public repo leaves them thin.
+    curated: true,
     updatedAt: null,
   }));
 
