@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:38:49.338Z",
+  "generatedAt": "2026-12-25T13:28:34.605Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -29,8 +29,8 @@
           "name": "Cairn.ink Memory",
           "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
           "category": "AI & Memory",
-          "delta": 21,
-          "stars": 128
+          "delta": 8,
+          "stars": 136
         }
       ],
       "counts": {
@@ -46,31 +46,29 @@
       "baseline": true,
       "added": [
         {
-          "slug": "librechat-ai-librechat",
-          "name": "LibreChat",
-          "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access…",
-          "category": "RAG & Retrieval"
+          "slug": "bittersecurity-decepticon",
+          "name": "Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "category": "AI Agents"
         }
       ],
-      "removed": [],
+      "removed": [
+        {
+          "slug": "vanna-ai-vanna",
+          "name": "vanna",
+          "description": "🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄.",
+          "category": "AI Agents"
+        }
+      ],
       "deprecated": [],
       "revived": [],
-      "movers": [
-        {
-          "slug": "orkas-ai-orkas",
-          "name": "Orkas",
-          "description": "Local-first, MIT-licensed AI desktop workspace for macOS and Windows. A Commander coordinates specialist agents to take a project from research and source files to a report, presentation, code change or video. Files stay on the device by default; model usage can cost extra.",
-          "category": "AI Agents",
-          "delta": -1046,
-          "stars": 5433
-        }
-      ],
+      "movers": [],
       "counts": {
         "added": 1,
-        "removed": 0,
+        "removed": 1,
         "deprecated": 0,
         "revived": 0,
-        "previousTotal": 138,
+        "previousTotal": 139,
         "currentTotal": 139
       }
     }
