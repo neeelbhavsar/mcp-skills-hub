@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:00:37.174Z",
+  "generatedAt": "2026-12-28T16:03:56.611Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -21,20 +21,22 @@
       "baseline": true,
       "added": [],
       "removed": [],
-      "deprecated": [
+      "deprecated": [],
+      "revived": [],
+      "movers": [
         {
-          "slug": "io-github-dankaro-projects-project-memory",
-          "name": "Project Memory",
-          "description": "Local decisions, evidence, outcomes and reviewed lessons with bounded retrieval and an HTML viewer.",
-          "category": "Dev Tools & Git"
+          "slug": "ink-cairn-memory",
+          "name": "Cairn.ink Memory",
+          "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
+          "category": "AI & Memory",
+          "delta": 21,
+          "stars": 166
         }
       ],
-      "revived": [],
-      "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,
-        "deprecated": 1,
+        "deprecated": 0,
         "revived": 0,
         "previousTotal": 722,
         "currentTotal": 722
@@ -42,24 +44,26 @@
     },
     "repos": {
       "baseline": true,
-      "added": [
-        {
-          "slug": "yzhao062-anomaly-detection-resources",
-          "name": "anomaly-detection-resources",
-          "description": "Learn anomaly detection with books, courses, papers, datasets, and software, including work on large language models and AI agents.",
-          "category": "Awesome Lists"
-        }
-      ],
+      "added": [],
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "bittersecurity-decepticon",
+          "name": "Decepticon",
+          "description": "Autonomous Hacking Agent for Red Team",
+          "category": "AI Agents",
+          "delta": 1954,
+          "stars": 27237
+        }
+      ],
       "counts": {
-        "added": 1,
+        "added": 0,
         "removed": 0,
         "deprecated": 0,
         "revived": 0,
-        "previousTotal": 139,
+        "previousTotal": 140,
         "currentTotal": 140
       }
     }
