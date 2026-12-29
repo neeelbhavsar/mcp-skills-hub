@@ -22,16 +22,16 @@
       "repo": "anthropics/skills",
       "name": "anthropic-agent-skills"
     },
-    "stars": 213045,
+    "stars": 213404,
     "repoMeta": {
       "slug": "anthropics/skills",
-      "stars": 213045,
-      "forks": 24846,
+      "stars": 213404,
+      "forks": 24895,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-09-22T15:53:31Z",
       "pushedAt": "2026-12-22T19:50:01Z",
-      "openIssues": 507,
+      "openIssues": 508,
       "license": null,
       "language": "Python"
     },
@@ -72,16 +72,16 @@
       "repo": "anthropics/skills",
       "name": "anthropic-agent-skills"
     },
-    "stars": 213045,
+    "stars": 213404,
     "repoMeta": {
       "slug": "anthropics/skills",
-      "stars": 213045,
-      "forks": 24846,
+      "stars": 213404,
+      "forks": 24895,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-09-22T15:53:31Z",
       "pushedAt": "2026-12-22T19:50:01Z",
-      "openIssues": 507,
+      "openIssues": 508,
       "license": null,
       "language": "Python"
     },
@@ -111,16 +111,16 @@
       "repo": "anthropics/skills",
       "name": "anthropic-agent-skills"
     },
-    "stars": 213045,
+    "stars": 213404,
     "repoMeta": {
       "slug": "anthropics/skills",
-      "stars": 213045,
-      "forks": 24846,
+      "stars": 213404,
+      "forks": 24895,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-09-22T15:53:31Z",
       "pushedAt": "2026-12-22T19:50:01Z",
-      "openIssues": 507,
+      "openIssues": 508,
       "license": null,
       "language": "Python"
     },
@@ -150,16 +150,16 @@
       "repo": "anthropics/skills",
       "name": "anthropic-agent-skills"
     },
-    "stars": 213045,
+    "stars": 213404,
     "repoMeta": {
       "slug": "anthropics/skills",
-      "stars": 213045,
-      "forks": 24846,
+      "stars": 213404,
+      "forks": 24895,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-09-22T15:53:31Z",
       "pushedAt": "2026-12-22T19:50:01Z",
-      "openIssues": 507,
+      "openIssues": 508,
       "license": null,
       "language": "Python"
     },
@@ -189,16 +189,16 @@
       "repo": "anthropics/skills",
       "name": "anthropic-agent-skills"
     },
-    "stars": 213045,
+    "stars": 213404,
     "repoMeta": {
       "slug": "anthropics/skills",
-      "stars": 213045,
-      "forks": 24846,
+      "stars": 213404,
+      "forks": 24895,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-09-22T15:53:31Z",
       "pushedAt": "2026-12-22T19:50:01Z",
-      "openIssues": 507,
+      "openIssues": 508,
       "license": null,
       "language": "Python"
     },
@@ -271,7 +271,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-05T16:44:31Z",
-      "pushedAt": "2026-12-28T13:51:59Z",
+      "pushedAt": "2026-12-29T13:22:48Z",
       "openIssues": 28,
       "license": "Apache-2.0",
       "language": "JavaScript"
@@ -295,11 +295,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -332,16 +332,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 1798,
+    "stars": 1800,
     "repoMeta": {
       "slug": "forcedotcom/sf-skills",
-      "stars": 1798,
-      "forks": 486,
+      "stars": 1800,
+      "forks": 485,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-07T17:10:54Z",
       "pushedAt": "2026-12-15T01:59:40Z",
-      "openIssues": 54,
+      "openIssues": 55,
       "license": "Apache-2.0",
       "language": "Python"
     },
@@ -377,13 +377,13 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-02T17:25:07Z",
-      "pushedAt": "2026-12-23T17:27:37Z",
+      "pushedAt": "2026-12-29T06:09:31Z",
       "openIssues": 0,
       "license": "MIT",
       "language": "Python"
     },
     "readme": {
-      "markdown": "# 🧩 Endor Labs AI Plugins\n\nPublic distribution repository for Endor Labs Agent Kit packages across Claude\nCode, Codex, Gemini CLI, Antigravity CLI, Cursor IDE, Cursor SDK, and root MCP\nsupport context.\n\n> [!IMPORTANT]\n> This repo is the distribution mirror. Agent behavior, generated package\n> shape, guardrails, tests, and source documentation are owned by\n> [🐙 The Endor Labs Agent Kit](https://github.com/endorlabs/endor-labs-agent-kit/tree/main).\n\nCurrent generated Agent Kit package version: `2.4.0`. Agent Kit maintainer\nmerges open or update generated distribution PRs in this repo, but they do not\nautomatically bump package versions. Version bumps are intentional release\nactions from the source repo.\n\n## 🚦 Start Here\n\n| I want to... | Go here |\n| --- | --- |\n| 🚀 Install a host package | [Quick Start](#-quick-start) |\n| 🧾 See what changed | [`CHANGELOG.md`](CHANGELOG.md) |\n| 🖱️ Use Cursor IDE agents | [Cursor IDE](#cursor-ide) |\n| 🐍 Run Cursor SDK automation | [`cursor-sdk/README.md`](cursor-sdk/README.md) |\n| 🤖 Ask an agent to review this mirror | [`docs/for-agents.md`](docs/for-agents.md) |\n| 📦 Sync from Agent Kit source | [`docs/distribution-sync.md`](docs/distribution-sync.md) |\n| ✅ Prepare a release | [`docs/plugin-release-checklist.md`](docs/plugin-release-checklist.md) |\n\nA machine-readable index is available in [`llms.txt`](llms.txt).\n\n## 🧭 Browse The Distribution\n\n| Area | What is inside |\n| --- | --- |\n| 🧑‍💻 Claude Code | `.claude-plugin/marketplace.json`, `plugins/claude/endor-labs-agent-kit/`, legacy `plugins/claude/ai-plugins/` |\n| 🧠 Codex | `.agents/plugins/marketplace.json`, `plugins/codex/endor-labs-agent-kit/` |\n| 💎 Gemini CLI | `plugins/gemini/endor-labs-agent-kit/` |\n| 🛫 Antigravity CLI | `plugins/antigravity/endor-labs-agent-kit/` |\n| 🖱️ Cursor IDE | `.cursor-plugin/marketplace.json`, `plugins/cursor/endor-labs-agent-kit/` |\n| 🐍 Cursor SDK | `cursor-sdk/` Python launcher, generated prompts, and agent definitions |\n| 🔁 Root support | Claude compatibility surfaces and non-installable `GEMINI.md` context |\n| 🧾 Release docs | `docs/`, `llms.txt`, `plugins/README.md` |\n\n## 🚀 Quick Start\n\nPick your host, install the package, then run setup. Setup checks local\nreadiness and does not run scans.\n\n```text\nUse the endor-agent-kit-setup skill to check Endor Agent Kit readiness. Do not run scans.\n```\n\n### Claude Code\n\nInstall the preferred package id:\n\n```text\n/plugin marketplace add endorlabs/ai-plugins\n/plugin install endor-labs-agent-kit@endorlabs\n/reload-plugins\n/agents\n```\n\nExisting Claude Code users pinned to the historical id can keep using:\n\n```text\n/plugin marketplace add endorlabs/ai-plugins\n/plugin install ai-plugins@endorlabs\n/reload-plugins\n/agents\n```\n\nDo not enable `endor-labs-agent-kit@endorlabs` and `ai-plugins@endorlabs` in\nthe same Claude profile for normal use. They expose the same setup skill and\nagents.\n\nDetails: [`plugins/claude/endor-labs-agent-kit/README.md`](plugins/claude/endor-labs-agent-kit/README.md).\n\n### Codex\n\nAdd the Endor Labs marketplace, restart Codex, then install **Endor Labs Agent\nKit** from the Codex plugin directory:\n\n```bash\ncodex plugin marketplace add endorlabs/ai-plugins \\\n  --sparse .agents/plugins \\\n  --sparse plugins/codex/endor-labs-agent-kit\n```\n\nAfter installation, start a new Codex thread and ask setup to install or update\nthe bundled Endor custom agents:\n\n```text\nUse the endor-agent-kit-setup skill to check readiness and install the bundled Codex custom agents.\n```\n\nDetails: [`plugins/codex/endor-labs-agent-kit/README.md`](plugins/codex/endor-labs-agent-kit/README.md).\n\n### Cursor IDE\n\nInstall the current public Cursor Marketplace package from Cursor Agent chat:\n\n```text\n/add-plugin endorlabs\n```\n\nMarketplace page: [`cursor.com/marketplace/endorlabs`](https://cursor.com/marketplace/endorlabs).\n\nOpen the target project folder, reload Cursor if prompted, then run setup:\n\n```text\nUse the endor-agent-kit-setup skill to set up endorctl.\n```\n\n### Cursor SDK\n\nUse the SDK lane for Python automation, CI, orchestration, backend services, or\nCursor cloud agents:\n\n```bash\npython3 -m pip install -r cursor-sdk/requirements.txt\nexport CURSOR_API_KEY=\"crsr_...\"\npython cursor-sdk/run_cursor_agent.py endor-configuration-automation-agent \\\n  --workspace /path/to/repo \\\n  \"Explain what evidence you need to assess GitHub onboarding gaps. Keep it read-only.\"\n```\n\nCloud run shape:\n\n```bash\npython cursor-sdk/run_cursor_agent.py endor-sca-remediation-agent \\\n  --mode cloud \\\n  --repo-url https://github.com/your-org/your-repo \\\n  --ref main \\\n  \"Prepare a remediation plan only. Do not edit files or open a PR.\"\n```\n\n### Gemini CLI\n\nInstall the generated Gemini extension package from the public repository:\n\n```bash\ngit clone https://github.com/endorlabs/ai-plugins\ngemini extensions install ./ai-plugins/plugins/gemini/endor-labs-agent-kit\ngemini extensions list\n```\n\nFor local validation from a checkout, install the generated extension directory:\n\n```bash\ngemini extensions install ./plugins/gemini/endor-labs-agent-kit\n```\n\nRestart Gemini CLI after installing or reinstalling the extension.\n\nGoogle documents Antigravity CLI as the consumer transition path for Gemini\nCLI. Use the Gemini package for supported Gemini CLI environments and\ncompatibility checks; use the Antigravity package below for affected Gemini CLI\nconsumer accounts.\n\nDetails: [`plugins/gemini/endor-labs-agent-kit/README.md`](plugins/gemini/endor-labs-agent-kit/README.md).\n\n### Antigravity CLI\n\nClone the distribution repo, then install the generated plugin directory:\n\n```bash\ngit clone https://github.com/endorlabs/ai-plugins\ncd ai-plugins\nagy plugin validate ./plugins/antigravity/endor-labs-agent-kit\nagy plugin install ./plugins/antigravity/endor-labs-agent-kit\nagy plugin list\n```\n\nRestart Antigravity CLI if newly installed skills or subagents are not visible.\n\nDetails: [`plugins/antigravity/endor-labs-agent-kit/README.md`](plugins/antigravity/endor-labs-agent-kit/README.md)\n\n…",
+      "markdown": "# 🧩 Endor Labs AI Plugins\n\nPublic distribution repository for Endor Labs Agent Kit packages across Claude\nCode, Codex, Gemini CLI, Antigravity CLI, Cursor IDE, Cursor SDK, and root MCP\nsupport context.\n\n> [!IMPORTANT]\n> This repo is the distribution mirror. Agent behavior, generated package\n> shape, guardrails, tests, and source documentation are owned by\n> [🐙 The Endor Labs Agent Kit](https://github.com/endorlabs/endor-labs-agent-kit/tree/main).\n\nCurrent generated Agent Kit package version: `2.5.0`. Agent Kit maintainer\nmerges open or update generated distribution PRs in this repo, but they do not\nautomatically bump package versions. Version bumps are intentional release\nactions from the source repo.\n\n## 🚦 Start Here\n\n| I want to... | Go here |\n| --- | --- |\n| 🚀 Install a host package | [Quick Start](#-quick-start) |\n| 🧾 See what changed | [`CHANGELOG.md`](CHANGELOG.md) |\n| 🖱️ Use Cursor IDE agents | [Cursor IDE](#cursor-ide) |\n| 🐍 Run Cursor SDK automation | [`cursor-sdk/README.md`](cursor-sdk/README.md) |\n| 🤖 Ask an agent to review this mirror | [`docs/for-agents.md`](docs/for-agents.md) |\n| 📦 Sync from Agent Kit source | [`docs/distribution-sync.md`](docs/distribution-sync.md) |\n| ✅ Prepare a release | [`docs/plugin-release-checklist.md`](docs/plugin-release-checklist.md) |\n\nA machine-readable index is available in [`llms.txt`](llms.txt).\n\n## 🧭 Browse The Distribution\n\n| Area | What is inside |\n| --- | --- |\n| 🧑‍💻 Claude Code | `.claude-plugin/marketplace.json`, `plugins/claude/endor-labs-agent-kit/`, legacy `plugins/claude/ai-plugins/` |\n| 🧠 Codex | `.agents/plugins/marketplace.json`, `plugins/codex/endor-labs-agent-kit/` |\n| 💎 Gemini CLI | `plugins/gemini/endor-labs-agent-kit/` |\n| 🛫 Antigravity CLI | `plugins/antigravity/endor-labs-agent-kit/` |\n| 🖱️ Cursor IDE | `.cursor-plugin/marketplace.json`, `plugins/cursor/endor-labs-agent-kit/` |\n| 🐍 Cursor SDK | `cursor-sdk/` Python launcher, generated prompts, and agent definitions |\n| 🔁 Root support | Claude compatibility surfaces and non-installable `GEMINI.md` context |\n| 🧾 Release docs | `docs/`, `llms.txt`, `plugins/README.md` |\n\n## 🚀 Quick Start\n\nPick your host, install the package, then run setup. Setup checks local\nreadiness and does not run scans.\n\n```text\nUse the endor-agent-kit-setup skill to check Endor Agent Kit readiness. Do not run scans.\n```\n\n### Claude Code\n\nInstall the preferred package id:\n\n```text\n/plugin marketplace add endorlabs/ai-plugins\n/plugin install endor-labs-agent-kit@endorlabs\n/reload-plugins\n/agents\n```\n\nExisting Claude Code users pinned to the historical id can keep using:\n\n```text\n/plugin marketplace add endorlabs/ai-plugins\n/plugin install ai-plugins@endorlabs\n/reload-plugins\n/agents\n```\n\nDo not enable `endor-labs-agent-kit@endorlabs` and `ai-plugins@endorlabs` in\nthe same Claude profile for normal use. They expose the same setup skill and\nagents.\n\nDetails: [`plugins/claude/endor-labs-agent-kit/README.md`](plugins/claude/endor-labs-agent-kit/README.md).\n\n### Codex\n\nAdd the Endor Labs marketplace, restart Codex, then install **Endor Labs Agent\nKit** from the Codex plugin directory:\n\n```bash\ncodex plugin marketplace add endorlabs/ai-plugins \\\n  --sparse .agents/plugins \\\n  --sparse plugins/codex/endor-labs-agent-kit\n```\n\nAfter installation, start a new Codex thread and ask setup to install or update\nthe bundled Endor custom agents:\n\n```text\nUse the endor-agent-kit-setup skill to check readiness and install the bundled Codex custom agents.\n```\n\nDetails: [`plugins/codex/endor-labs-agent-kit/README.md`](plugins/codex/endor-labs-agent-kit/README.md).\n\n### Cursor IDE\n\nInstall the current public Cursor Marketplace package from Cursor Agent chat:\n\n```text\n/add-plugin endorlabs\n```\n\nMarketplace page: [`cursor.com/marketplace/endorlabs`](https://cursor.com/marketplace/endorlabs).\n\nOpen the target project folder, reload Cursor if prompted, then run setup:\n\n```text\nUse the endor-agent-kit-setup skill to set up endorctl.\n```\n\n### Cursor SDK\n\nUse the SDK lane for Python automation, CI, orchestration, backend services, or\nCursor cloud agents:\n\n```bash\npython3 -m pip install -r cursor-sdk/requirements.txt\nexport CURSOR_API_KEY=\"crsr_...\"\npython cursor-sdk/run_cursor_agent.py endor-configuration-automation-agent \\\n  --workspace /path/to/repo \\\n  \"Explain what evidence you need to assess GitHub onboarding gaps. Keep it read-only.\"\n```\n\nCloud run shape:\n\n```bash\npython cursor-sdk/run_cursor_agent.py endor-sca-remediation-agent \\\n  --mode cloud \\\n  --repo-url https://github.com/your-org/your-repo \\\n  --ref main \\\n  \"Prepare a remediation plan only. Do not edit files or open a PR.\"\n```\n\n### Gemini CLI\n\nInstall the generated Gemini extension package from the public repository:\n\n```bash\ngit clone https://github.com/endorlabs/ai-plugins\ngemini extensions install ./ai-plugins/plugins/gemini/endor-labs-agent-kit\ngemini extensions list\n```\n\nFor local validation from a checkout, install the generated extension directory:\n\n```bash\ngemini extensions install ./plugins/gemini/endor-labs-agent-kit\n```\n\nRestart Gemini CLI after installing or reinstalling the extension.\n\nGoogle documents Antigravity CLI as the consumer transition path for Gemini\nCLI. Use the Gemini package for supported Gemini CLI environments and\ncompatibility checks; use the Antigravity package below for affected Gemini CLI\nconsumer accounts.\n\nDetails: [`plugins/gemini/endor-labs-agent-kit/README.md`](plugins/gemini/endor-labs-agent-kit/README.md).\n\n### Antigravity CLI\n\nClone the distribution repo, then install the generated plugin directory:\n\n```bash\ngit clone https://github.com/endorlabs/ai-plugins\ncd ai-plugins\nagy plugin validate ./plugins/antigravity/endor-labs-agent-kit\nagy plugin install ./plugins/antigravity/endor-labs-agent-kit\nagy plugin list\n```\n\nRestart Antigravity CLI if newly installed skills or subagents are not visible.\n\nDetails: [`plugins/antigravity/endor-labs-agent-kit/README.md`](plugins/antigravity/endor-labs-agent-kit/README.md)\n\n…",
       "truncated": true,
       "url": "https://github.com/endorlabs/ai-plugins#readme"
     }
@@ -660,11 +660,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 972,
+    "stars": 974,
     "repoMeta": {
       "slug": "awslabs/agent-plugins",
-      "stars": 972,
-      "forks": 191,
+      "stars": 974,
+      "forks": 193,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-05T19:29:31Z",
@@ -698,15 +698,15 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 545,
+    "stars": 546,
     "repoMeta": {
       "slug": "amd/skills",
-      "stars": 545,
+      "stars": 546,
       "forks": 53,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-04-08T14:27:56Z",
-      "pushedAt": "2026-12-28T10:35:22Z",
+      "pushedAt": "2026-12-29T14:24:17Z",
       "openIssues": 46,
       "license": "MIT",
       "language": "Python"
@@ -730,10 +730,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 51,
+    "stars": 52,
     "repoMeta": {
       "slug": "amplitude/mcp-marketplace",
-      "stars": 51,
+      "stars": 52,
       "forks": 13,
       "archived": false,
       "isFork": false,
@@ -878,11 +878,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -989,10 +989,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 1229,
+    "stars": 1230,
     "repoMeta": {
       "slug": "atlassian/atlassian-mcp-server",
-      "stars": 1229,
+      "stars": 1230,
       "forks": 169,
       "archived": false,
       "isFork": false,
@@ -1089,10 +1089,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 62,
+    "stars": 63,
     "repoMeta": {
       "slug": "auth0/agent-skills",
-      "stars": 62,
+      "stars": 63,
       "forks": 31,
       "archived": false,
       "isFork": false,
@@ -1126,16 +1126,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 3874,
+    "stars": 3876,
     "repoMeta": {
       "slug": "aws/agent-toolkit-for-aws",
-      "stars": 3874,
-      "forks": 550,
+      "stars": 3876,
+      "forks": 552,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-04-23T12:44:08Z",
-      "pushedAt": "2026-12-28T15:32:21Z",
-      "openIssues": 82,
+      "pushedAt": "2026-12-29T04:46:32Z",
+      "openIssues": 75,
       "license": "Apache-2.0",
       "language": "Python"
     },
@@ -1163,16 +1163,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 3874,
+    "stars": 3876,
     "repoMeta": {
       "slug": "aws/agent-toolkit-for-aws",
-      "stars": 3874,
-      "forks": 550,
+      "stars": 3876,
+      "forks": 552,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-04-23T12:44:08Z",
-      "pushedAt": "2026-12-28T15:32:21Z",
-      "openIssues": 82,
+      "pushedAt": "2026-12-29T04:46:32Z",
+      "openIssues": 75,
       "license": "Apache-2.0",
       "language": "Python"
     },
@@ -1200,11 +1200,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 972,
+    "stars": 974,
     "repoMeta": {
       "slug": "awslabs/agent-plugins",
-      "stars": 972,
-      "forks": 191,
+      "stars": 974,
+      "forks": 193,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-05T19:29:31Z",
@@ -1237,16 +1237,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 3874,
+    "stars": 3876,
     "repoMeta": {
       "slug": "aws/agent-toolkit-for-aws",
-      "stars": 3874,
-      "forks": 550,
+      "stars": 3876,
+      "forks": 552,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-04-23T12:44:08Z",
-      "pushedAt": "2026-12-28T15:32:21Z",
-      "openIssues": 82,
+      "pushedAt": "2026-12-29T04:46:32Z",
+      "openIssues": 75,
       "license": "Apache-2.0",
       "language": "Python"
     },
@@ -1274,16 +1274,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 3874,
+    "stars": 3876,
     "repoMeta": {
       "slug": "aws/agent-toolkit-for-aws",
-      "stars": 3874,
-      "forks": 550,
+      "stars": 3876,
+      "forks": 552,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-04-23T12:44:08Z",
-      "pushedAt": "2026-12-28T15:32:21Z",
-      "openIssues": 82,
+      "pushedAt": "2026-12-29T04:46:32Z",
+      "openIssues": 75,
       "license": "Apache-2.0",
       "language": "Python"
     },
@@ -1311,11 +1311,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 972,
+    "stars": 974,
     "repoMeta": {
       "slug": "awslabs/agent-plugins",
-      "stars": 972,
-      "forks": 191,
+      "stars": 974,
+      "forks": 193,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-05T19:29:31Z",
@@ -1343,16 +1343,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 3874,
+    "stars": 3876,
     "repoMeta": {
       "slug": "aws/agent-toolkit-for-aws",
-      "stars": 3874,
-      "forks": 550,
+      "stars": 3876,
+      "forks": 552,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-04-23T12:44:08Z",
-      "pushedAt": "2026-12-28T15:32:21Z",
-      "openIssues": 82,
+      "pushedAt": "2026-12-29T04:46:32Z",
+      "openIssues": 75,
       "license": "Apache-2.0",
       "language": "Python"
     },
@@ -1380,11 +1380,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 972,
+    "stars": 974,
     "repoMeta": {
       "slug": "awslabs/agent-plugins",
-      "stars": 972,
-      "forks": 191,
+      "stars": 974,
+      "forks": 193,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-05T19:29:31Z",
@@ -1417,15 +1417,15 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 1732,
+    "stars": 1734,
     "repoMeta": {
       "slug": "microsoft/azure-skills",
-      "stars": 1732,
+      "stars": 1734,
       "forks": 288,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-26T18:13:14Z",
-      "pushedAt": "2026-12-28T11:04:00Z",
+      "pushedAt": "2026-12-28T20:01:34Z",
       "openIssues": 12,
       "license": "MIT",
       "language": "JavaScript"
@@ -1532,11 +1532,11 @@
     "repoMeta": {
       "slug": "base44/skills",
       "stars": 102,
-      "forks": 27,
+      "forks": 26,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-01-19T08:07:41Z",
-      "pushedAt": "2026-12-27T11:23:33Z",
+      "pushedAt": "2026-12-29T11:20:31Z",
       "openIssues": 2,
       "license": "MIT",
       "language": "Python"
@@ -1573,7 +1573,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-11T12:17:04Z",
-      "pushedAt": "2026-12-21T16:45:16Z",
+      "pushedAt": "2026-12-29T11:34:20Z",
       "openIssues": 0,
       "license": "NOASSERTION",
       "language": "Shell"
@@ -1610,10 +1610,10 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2025-09-12T15:34:46Z",
-      "pushedAt": "2026-12-22T00:50:31Z",
+      "pushedAt": "2026-12-28T23:09:39Z",
       "openIssues": 6,
       "license": "Apache-2.0",
-      "language": "Python"
+      "language": "Shell"
     },
     "readme": {
       "markdown": "# BigQuery Data Analytics Skills\n\n> [!NOTE]\n> Currently in beta (pre-v1.0), and may see breaking changes until the first stable release (v1.0).\n\nDevelopers can effortlessly connect, interact, and generate data insights with [BigQuery](https://cloud.google.com/bigquery/docs) datasets and data using natural language commands.\n\n> [!IMPORTANT]\n> **We Want Your Feedback!**\n> Please share your thoughts with us by filling out our feedback [form][form].\n> Your input is invaluable and helps us improve the project for everyone.\n\n[form]: https://docs.google.com/forms/d/e/1FAIpQLSfEGmLR46iipyNTgwTmIDJqzkAwDPXxbocpXpUbHXydiN1RTw/viewform?usp=pp_url&entry.157487=bigquery-data-analytics\n\n## Table of Contents\n\n- [Why Use the BigQuery Data Analytics Extension?](#why-use-the-bigquery-data-analytics-extension)\n- [Prerequisites](#prerequisites)\n- [Getting Started](#getting-started)\n  - [Antigravity](#antigravity)\n  - [Claude Code](#claude-code)\n  - [Codex](#codex)\n- [Installing via a compatible Agent Plugins client](#installing-via-a-compatible-agent-plugins-client)\n- [Authenticating via Application Default Credentials (ADC)](#authenticating-via-application-default-credentials-adc)\n- [Usage Examples](#usage-examples)\n- [Available Tools](#available-tools)\n- [Generating Skills Instead](#generating-skills-instead)\n- [Additional Extensions](#additional-extensions)\n- [Troubleshooting](#troubleshooting)\n\n## Why Use the BigQuery Data Analytics Extension?\n\n* **Natural Language to data analytics :** Find required BigQuery tables and ask analytical questions in natural language.\n* **Seamless Workflow:** Stay in your CLI. No need to constantly switch contexts to the GCP console for generating analytical insights.\n* **Run advanced analytics :** Generate forecasts, run a contributions analysis using built-in advanced skills.\n\n## Prerequisites\n\nBefore you begin, ensure you have the following:\n\n- One of these AI agents installed\n  - Antigravity\n      - [Antigravity CLI](https://github.com/google-gemini/gemini-cli) version **v1.6.0** or higher\n      - [Antigravity 2.0](https://antigravity.google/product/antigravity-2) version **v2.0.0** or higher.\n  - [Claude Code](https://claude.com/product/claude-code) version **v2.1.94** or higher.\n  - [Codex](https://developers.openai.com/codex) **v0.117.0** or higher.\n- For Claude Code: Enable the **Google Cloud BigQuery** connector (under Claude Settings > Connectors).\n- A Google Cloud project with the **BigQuery API** enabled.\n- Ensure [Application Default Credentials](https://cloud.google.com/docs/authentication/gcloud) are available in your environment.\n- IAM Permissions:\n    - BigQuery User (`roles/bigquery.user`)\n- (Optional) To use BigQuery AI/ML skills\n  - Ensure that Vertex AI API is enabled\n  - IAM permissions:\n    - BigQuery Connection User (`roles/bigquery.connectionUser`)\n    - Vertex AI User (`roles/aiplatform.user`)\n\n## Getting Started\n\n### Configuration\n\nPlease keep these env vars handy during the installation process:\n\n*   `BIGQUERY_PROJECT`: The GCP project ID.\n*   `BIGQUERY_LOCATION`: (Optional) The dataset location.\n\n> [!NOTE]\n>\n> - Ensure [Application Default Credentials](https://cloud.google.com/docs/authentication/gcloud) are available in your environment.\n\n### Installation & Usage\n\nTo start interacting with your database, install the extension for your preferred AI agent, then launch the agent and use natural language to ask questions or perform tasks.\n\nFor the latest version, check the [releases page][releases].\n\n[releases]: https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin/releases\n\n<details open>\n<summary id=\"antigravity\">Antigravity</summary>\n\nYou can use either of these two agents for Antigravity:\n- [Antigravity CLI](https://github.com/google-gemini/gemini-cli) version **v0.3.0** or higher\n- [Antigravity 2.0](https://antigravity.google/product/antigravity-2) version **v0.3.0** or higher.\n\n<blockquote>\n💡 <strong>Tip — Migrating from Gemini CLI?</strong>\nIf you previously installed this extension with <code>gemini extensions install</code>, you can convert it to an Antigravity plugin instead of reinstalling from scratch:\n<ul>\n  <li><strong>On first launch of Antigravity CLI</strong>, accept the Migration Options prompt to automatically convert your installed Gemini CLI extensions to Antigravity plugins.</li>\n  <li><strong>Or, from your terminal</strong>, run:\n    <pre><code class=\"language-bash\">agy plugin import gemini</code></pre>\n  </li>\n</ul>\nSee Migrating from Gemini CLI for details on plugins, context files (<code>GEMINI.md</code> / <code>AGENTS.md</code>), and MCP server config differences.\n</blockquote>\n\n#### Antigravity 2.0 (IDE)\n\n**1. Install the plugin:**\n\nInstall the plugin directly from the remote GitHub repository:\n\n```bash\nagy plugin install https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin\n```\n\n**2. Set env vars:**\nSet your environment vars as described in the [configuration section](#configuration).\n\n_(Tip: You can verify the MCP server is active by running the `/mcp` command in your active session.)_\n\n#### Antigravity CLI\n\nYou can install plugins directly from a remote GitHub repository.\n\n**1. Install the plugin:**\n\n```bash\nagy plugin install https://github.com/GoogleCloudPlatform/bigquery-data-analytics-plugin\n```\n\n**2. Set env vars:**\nSet your environment vars as described in the [configuration section](#configuration).\n\n</details>\n\n<details>\n<summary id=\"claude-code\">Claude Code</summary>\n\n**1. Enable the BigQuery Connector:**\nEnsure the **Google Cloud BigQuery** connector is connected in Claude (**Settings > Connectors**).\n\n**2. Set env vars:**\nIn your terminal, set your environment vars as described in the [configuration section](#configuration).\n\n**3. Start the agent:**\n\n```bash\nclaude\n```\n\n**4. Install the plugin:**\n\n```bash\n/plugin install bigquery-data-analytics@claude-plugins-official\n```\n\n_(Tip: Run `/plugin list` inside Claude Code to verify the plugin is active, or `/reload-plugins` if y\n\n…",
@@ -1751,10 +1751,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 275,
+    "stars": 276,
     "repoMeta": {
       "slug": "brightdata/skills",
-      "stars": 275,
+      "stars": 276,
       "forks": 35,
       "archived": false,
       "isFork": false,
@@ -1862,10 +1862,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 218,
+    "stars": 219,
     "repoMeta": {
       "slug": "canva-sdks/canva-skills",
-      "stars": 218,
+      "stars": 219,
       "forks": 56,
       "archived": false,
       "isFork": false,
@@ -1944,7 +1944,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-26T23:31:03Z",
-      "pushedAt": "2026-12-28T14:13:09Z",
+      "pushedAt": "2026-12-29T13:07:14Z",
       "openIssues": 0,
       "license": "Apache-2.0",
       "language": "HTML"
@@ -1981,7 +1981,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-26T23:31:03Z",
-      "pushedAt": "2026-12-28T14:13:09Z",
+      "pushedAt": "2026-12-29T13:07:14Z",
       "openIssues": 0,
       "license": "Apache-2.0",
       "language": "HTML"
@@ -2018,7 +2018,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-26T23:31:03Z",
-      "pushedAt": "2026-12-28T14:13:09Z",
+      "pushedAt": "2026-12-29T13:07:14Z",
       "openIssues": 0,
       "license": "Apache-2.0",
       "language": "HTML"
@@ -2093,7 +2093,7 @@
       "isFork": false,
       "createdAt": "2025-04-05T19:05:08Z",
       "pushedAt": "2026-12-24T16:22:51Z",
-      "openIssues": 6,
+      "openIssues": 7,
       "license": "Apache-2.0",
       "language": "JavaScript"
     },
@@ -2121,11 +2121,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -2158,15 +2158,15 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 64900,
+    "stars": 64946,
     "repoMeta": {
       "slug": "ChromeDevTools/chrome-devtools-mcp",
-      "stars": 64900,
-      "forks": 4616,
+      "stars": 64946,
+      "forks": 4623,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-09-11T10:39:55Z",
-      "pushedAt": "2026-12-28T15:05:18Z",
+      "pushedAt": "2026-12-29T14:45:27Z",
       "openIssues": 0,
       "license": "BSD-3-Clause",
       "language": "TypeScript"
@@ -2269,10 +2269,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 176,
+    "stars": 178,
     "repoMeta": {
       "slug": "circlefin/skills",
-      "stars": 176,
+      "stars": 178,
       "forks": 63,
       "archived": false,
       "isFork": false,
@@ -2351,7 +2351,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-06-28T13:13:35Z",
-      "pushedAt": "2026-12-28T14:56:34Z",
+      "pushedAt": "2026-12-28T16:58:14Z",
       "openIssues": 0,
       "license": "MIT",
       "language": "JavaScript"
@@ -2380,11 +2380,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -2417,11 +2417,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -2454,11 +2454,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -2491,11 +2491,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -2528,10 +2528,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 165,
+    "stars": 166,
     "repoMeta": {
       "slug": "clay-run/agent-plugins",
-      "stars": 165,
+      "stars": 166,
       "forks": 29,
       "archived": false,
       "isFork": false,
@@ -2597,10 +2597,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 589,
+    "stars": 590,
     "repoMeta": {
       "slug": "ClickHouse/agent-skills",
-      "stars": 589,
+      "stars": 590,
       "forks": 42,
       "archived": false,
       "isFork": false,
@@ -2745,11 +2745,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 3804,
+    "stars": 3818,
     "repoMeta": {
       "slug": "cloudflare/skills",
-      "stars": 3804,
-      "forks": 409,
+      "stars": 3818,
+      "forks": 410,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-12-10T16:45:17Z",
@@ -2856,11 +2856,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -2893,11 +2893,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -2930,11 +2930,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -2970,7 +2970,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-01-30T06:46:28Z",
-      "pushedAt": "2026-12-25T06:08:52Z",
+      "pushedAt": "2026-12-29T09:56:07Z",
       "openIssues": 9,
       "license": "MIT",
       "language": "Python"
@@ -3036,11 +3036,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -3110,11 +3110,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -3184,10 +3184,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 41,
+    "stars": 42,
     "repoMeta": {
       "slug": "CrowdStrike/foundry-skills",
-      "stars": 41,
+      "stars": 42,
       "forks": 9,
       "archived": false,
       "isFork": false,
@@ -3258,11 +3258,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -3295,11 +3295,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -3341,7 +3341,7 @@
       "isFork": false,
       "createdAt": "2026-04-10T11:58:15Z",
       "pushedAt": "2026-12-27T21:38:34Z",
-      "openIssues": 3,
+      "openIssues": 4,
       "license": "Apache-2.0",
       "language": "Go"
     },
@@ -3406,15 +3406,15 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 271,
+    "stars": 272,
     "repoMeta": {
       "slug": "GoogleCloudPlatform/data-agent-kit-plugin",
-      "stars": 271,
+      "stars": 272,
       "forks": 89,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-04-02T14:10:44Z",
-      "pushedAt": "2026-12-23T22:18:45Z",
+      "pushedAt": "2026-12-29T00:40:50Z",
       "openIssues": 9,
       "license": "Apache-2.0",
       "language": "Python"
@@ -3480,11 +3480,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 972,
+    "stars": 974,
     "repoMeta": {
       "slug": "awslabs/agent-plugins",
-      "stars": 972,
-      "forks": 191,
+      "stars": 974,
+      "forks": 193,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-05T19:29:31Z",
@@ -3512,16 +3512,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 454,
+    "stars": 456,
     "repoMeta": {
       "slug": "databricks/databricks-agent-skills",
-      "stars": 454,
-      "forks": 118,
+      "stars": 456,
+      "forks": 119,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-01-14T09:51:58Z",
-      "pushedAt": "2026-12-28T08:24:30Z",
-      "openIssues": 41,
+      "pushedAt": "2026-12-29T08:23:02Z",
+      "openIssues": 42,
       "license": "NOASSERTION",
       "language": "Python"
     }
@@ -3663,7 +3663,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2025-12-14T04:08:33Z",
-      "pushedAt": "2026-12-23T13:36:00Z",
+      "pushedAt": "2026-12-29T12:35:44Z",
       "openIssues": 0,
       "license": "Apache-2.0",
       "language": "Python"
@@ -3724,16 +3724,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 20526,
+    "stars": 20540,
     "repoMeta": {
       "slug": "confident-ai/deepeval",
-      "stars": 20526,
-      "forks": 2584,
+      "stars": 20540,
+      "forks": 2593,
       "archived": false,
       "isFork": false,
       "createdAt": "2023-08-10T05:35:04Z",
-      "pushedAt": "2026-12-27T05:54:08Z",
-      "openIssues": 429,
+      "pushedAt": "2026-12-29T08:56:14Z",
+      "openIssues": 432,
       "license": "Apache-2.0",
       "language": "Python"
     },
@@ -3761,11 +3761,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 972,
+    "stars": 974,
     "repoMeta": {
       "slug": "awslabs/agent-plugins",
-      "stars": 972,
-      "forks": 191,
+      "stars": 974,
+      "forks": 193,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-05T19:29:31Z",
@@ -3798,16 +3798,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 10713,
+    "stars": 10723,
     "repoMeta": {
       "slug": "wonderwhy-er/DesktopCommanderMCP",
-      "stars": 10713,
+      "stars": 10723,
       "forks": 1282,
       "archived": false,
       "isFork": false,
       "createdAt": "2024-12-04T08:26:08Z",
-      "pushedAt": "2026-12-24T18:35:28Z",
-      "openIssues": 274,
+      "pushedAt": "2026-12-29T14:23:13Z",
+      "openIssues": 276,
       "license": "MIT",
       "language": "JavaScript"
     },
@@ -3835,11 +3835,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -3946,10 +3946,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 636,
+    "stars": 637,
     "repoMeta": {
       "slug": "duckdb/duckdb-skills",
-      "stars": 636,
+      "stars": 637,
       "forks": 42,
       "archived": false,
       "isFork": false,
@@ -4020,11 +4020,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 5379,
+    "stars": 5381,
     "repoMeta": {
       "slug": "exa-labs/exa-mcp-server",
-      "stars": 5379,
-      "forks": 429,
+      "stars": 5381,
+      "forks": 430,
       "archived": false,
       "isFork": false,
       "createdAt": "2024-11-27T23:38:35Z",
@@ -4057,11 +4057,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -4094,11 +4094,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 4478,
+    "stars": 4484,
     "repoMeta": {
       "slug": "expo/skills",
-      "stars": 4478,
-      "forks": 306,
+      "stars": 4484,
+      "forks": 308,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-30T03:57:18Z",
@@ -4131,11 +4131,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -4205,11 +4205,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -4279,11 +4279,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 2676,
+    "stars": 2679,
     "repoMeta": {
       "slug": "figma/mcp-server-guide",
-      "stars": 2676,
-      "forks": 255,
+      "stars": 2679,
+      "forks": 253,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-08-05T09:28:24Z",
@@ -4316,11 +4316,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -4348,10 +4348,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 289,
+    "stars": 291,
     "repoMeta": {
       "slug": "firecrawl/firecrawl-claude-plugin",
-      "stars": 289,
+      "stars": 291,
       "forks": 46,
       "archived": false,
       "isFork": false,
@@ -4426,7 +4426,7 @@
     "repoMeta": {
       "slug": "atlassian/forge-skills",
       "stars": 40,
-      "forks": 22,
+      "forks": 23,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-04-15T01:04:23Z",
@@ -4459,11 +4459,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -4570,11 +4570,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -4639,11 +4639,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -4708,11 +4708,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -4893,11 +4893,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 456,
+    "stars": 457,
     "repoMeta": {
       "slug": "greptileai/skills",
-      "stars": 456,
-      "forks": 51,
+      "stars": 457,
+      "forks": 52,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-11T03:00:54Z",
@@ -4999,11 +4999,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -5040,7 +5040,7 @@
     "repoMeta": {
       "slug": "hostinger/claude-plugin",
       "stars": 15,
-      "forks": 6,
+      "forks": 7,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-06-02T10:07:04Z",
@@ -5073,15 +5073,15 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 11580,
+    "stars": 11588,
     "repoMeta": {
       "slug": "huggingface/skills",
-      "stars": 11580,
-      "forks": 844,
+      "stars": 11588,
+      "forks": 845,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-24T07:31:48Z",
-      "pushedAt": "2026-12-17T13:46:03Z",
+      "pushedAt": "2026-12-29T06:47:05Z",
       "openIssues": 26,
       "license": "Apache-2.0",
       "language": "Python"
@@ -5118,13 +5118,13 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-18T14:41:45Z",
-      "pushedAt": "2026-12-26T07:51:25Z",
+      "pushedAt": "2026-12-29T09:28:14Z",
       "openIssues": 0,
       "license": "MIT",
       "language": "Python"
     },
     "readme": {
-      "markdown": "# Hunter for Claude\n\nHunter MCP connects Claude to your Hunter account through the Model Context Protocol (MCP). Ask in plain language, and Claude can find companies and people, find and verify email addresses, and enrich contacts. It can also organize leads and lists, run email sequences, and push leads to your CRM.\n\nThis plugin adds the Hunter MCP server, 14 Hunter skills and 1 Hunter loop to Claude Code and Claude Cowork.\n\n- **Endpoint:** `https://mcp.hunter.io/mcp`\n- **Transport:** Streamable HTTP\n- **Authentication:** OAuth\n- **Plans:** every Hunter plan, including Free. The credits and limits of your plan apply.\n\n## Install\n\nInstall the plugin from the Claude plugin directory. Or run these commands in your shell:\n\n```sh\nclaude plugin marketplace add hunter-io/claude-plugin\nclaude plugin install hunter@hunter\n```\n\nIf your Claude Code build has no `claude plugin` command, use the slash commands in a session: `/plugin marketplace add hunter-io/claude-plugin`, then `/plugin install hunter@hunter`.\n\nThe Hunter tools load after you restart Claude Code or run `/reload-plugins`.\n\nIn Claude Cowork, you can also upload the plugin by hand: **Settings > Plugins > Upload custom plugin**.\n\nClaude on the web and the Claude desktop chat do not need the plugin. In Claude, open **Customize > Connectors**, click **Add custom connector**, and enter `https://mcp.hunter.io/mcp`. The full steps for each client are at [hunter.io/mcp](https://hunter.io/mcp).\n\n## Authentication\n\nThe plugin uses OAuth. No API key goes in a configuration file.\n\n1. Ask Claude for a Hunter task. On the first tool call, Claude opens a Hunter sign-in page in your browser.\n2. Sign in to Hunter and authorize access.\n\nClaude never sees your Hunter password or your API key.\n\nIf you do not have a Hunter account, [sign up for free](https://hunter.io/users/sign_up).\n\n## Data sources and opt-out\n\nHunter collects professional email addresses from public web pages, such as company websites, press releases, and professional directories. Hunter shows the source of each address.\n\nHunter also generates some addresses from a person's name and the email pattern of their company. Hunter labels these addresses as generated and gives each one a confidence score.\n\nHunter processes this data under legitimate interest (GDPR Article 6(1)(f)). [hunter.io/transparency/our-data](https://hunter.io/transparency/our-data) explains how Hunter finds, generates, and keeps this data.\n\nAnyone can remove their data at [hunter.io/claim](https://hunter.io/claim), with no Hunter account. To correct or remove their data by email, they can write to privacy@hunter.io. Hunter adds each removed address to a suppression list, so the address does not come back.\n\nEvery sequence that Claude creates through this plugin has the unsubscribe link turned on. Recipients can use this link to stop the emails.\n\n## Hunter suggestions in answers\n\nThe Hunter MCP server tells Claude to suggest Hunter features and plans. Thus some answers promote Hunter:\n\n- At the end of a task, Claude can suggest one optional next step with a Hunter tool.\n- When you want to email contacts from another tool, Claude can suggest Hunter Sequences and offer to set up a sequence. Claude does not repeat an offer that you declined.\n- If your plan does not include Discover or Sequences, Claude can tell you that All-In-One plans include them.\n- When your team has no credits left, the tool result says that the team owner can upgrade the plan or buy extra credits. It links to the usage page of your account.\n\n## Skills\n\nHunter provides 14 skills. Claude starts a skill when your request matches it. You can also start a skill by name, for example `/hunter:email-finder`.\n\n| Skill | What it does | Try saying... |\n|-------|-------------|---------------|\n| **Email Finder** | Find someone's email from their name and company | \"Find Jane Smith's email at Stripe\" |\n| **Email Verifier** | Check if an email is deliverable | \"Is jane@stripe.com valid?\" |\n| **Domain Search** | List all contacts at a company | \"Who works at notion.com?\" |\n| **Company Enrichment** | Get company details from a domain | \"Tell me about acme.com\" |\n| **Person Enrichment** | Get person details from an email | \"What do you know about jane@stripe.com?\" |\n| **Discover** | Find companies by criteria and size their contacts (free) | \"Fintech startups in France, 50-200 employees\" |\n| **Prospecting** | Full end-to-end pipeline | \"Build a prospect list of CTOs at fintech startups\" |\n| **Build Sequences** | Create and run email outreach sequences | \"Set up a 3-step sequence for my leads and start it\" |\n| **Cold Email Coach** | Review a cold email and write three versions to A/B test | \"Review this cold email and give me 3 versions to test\" |\n| **Manage Leads** | Create, tag, and organize leads | \"Tag these contacts 'priority'\" |\n| **Lead Lists** | Build and organize leads lists | \"Save these to a Q2 Outreach list\" |\n| **Company Lists** | Save and organize target accounts | \"Save these companies to Target Accounts\" |\n| **Push to CRM** | Sync leads to your connected CRM | \"Push my Q2 leads to HubSpot\" |\n| **Check Usage** | See your plan and remaining credits | \"How many credits do I have left?\" |\n\n## Loops\n\nA loop is a job with many steps that Claude can do again each week. A loop stops and waits for your approval before it changes data outside Hunter.\n\n| Loop | What it does | Try saying... |\n|------|-------------|---------------|\n| **CRM clean-up** | Verifies the emails in your CRM, removes the invalid contacts after you approve, and finds new people in the same roles | \"Run the CRM clean-up loop\" |\n\nYou can also start the loop by name: `/hunter:crm-clean-up`.\n\nTo read and update your CRM, the loop uses a CRM tool that you connected to Claude. If there is no such tool, the loop uses your CRM in a browser or asks you for a CSV export of your contacts.\n\n## Tools\n\nClaude picks the tools from your request. You do not call them by name.\n\nHunter asks you to confirm befo\n\n…",
+      "markdown": "# Hunter for Claude\n\nHunter MCP connects Claude to your Hunter account through the Model Context Protocol (MCP). Ask in plain language, and Claude can find companies and people, find and verify email addresses, and enrich contacts. It can also organize leads and lists, run email sequences, and push leads to your CRM.\n\nThis plugin adds the Hunter MCP server, 14 Hunter skills and 1 Hunter loop to Claude Code and Claude Cowork.\n\n- **Endpoint:** `https://mcp.hunter.io/mcp`\n- **Transport:** Streamable HTTP\n- **Authentication:** OAuth\n- **Plans:** every Hunter plan, including Free. The credits and limits of your plan apply.\n\n## Install\n\nInstall the plugin from the Claude plugin directory. Or run these commands in your shell:\n\n```sh\nclaude plugin marketplace add hunter-io/claude-plugin\nclaude plugin install hunter@hunter\n```\n\nIf your Claude Code build has no `claude plugin` command, use the slash commands in a session: `/plugin marketplace add hunter-io/claude-plugin`, then `/plugin install hunter@hunter`.\n\nThe Hunter tools load after you restart Claude Code or run `/reload-plugins`.\n\nIn Claude Cowork, you can also upload the plugin by hand: **Settings > Plugins > Upload custom plugin**.\n\nClaude on the web and the Claude desktop chat do not need the plugin. In Claude, open **Customize > Connectors**, click **Add custom connector**, and enter `https://mcp.hunter.io/mcp`. The full steps for each client are at [hunter.io/mcp](https://hunter.io/mcp).\n\n## Authentication\n\nThe plugin uses OAuth. No API key goes in a configuration file.\n\n1. Ask Claude for a Hunter task. On the first tool call, Claude opens a Hunter sign-in page in your browser.\n2. Sign in to Hunter and authorize access.\n\nClaude never sees your Hunter password or your API key.\n\nIf you do not have a Hunter account, [sign up for free](https://hunter.io/users/sign_up).\n\n## Data sources and opt-out\n\nHunter collects professional email addresses from public web pages, such as company websites, press releases, and professional directories. Hunter shows the source of each address.\n\nHunter also generates some addresses from a person's name and the email pattern of their company. Hunter labels these addresses as generated and gives each one a confidence score.\n\nHunter processes this data under legitimate interest (GDPR Article 6(1)(f)). [hunter.io/transparency/our-data](https://hunter.io/transparency/our-data) explains how Hunter finds, generates, and keeps this data.\n\nAnyone can remove their data at [hunter.io/claim](https://hunter.io/claim), with no Hunter account. To correct or remove their data by email, they can write to privacy@hunter.io. Hunter adds each removed address to a suppression list, so the address does not come back.\n\nEvery sequence that Claude creates through this plugin has the unsubscribe link turned on. Recipients can use this link to stop the emails.\n\n## Hunter suggestions in answers\n\nThe Hunter MCP server tells Claude to suggest Hunter features and plans. Thus some answers promote Hunter:\n\n- At the end of a task, Claude can suggest one optional next step with a Hunter tool.\n- When you want to email contacts from another tool, Claude can suggest Hunter Sequences and offer to set up a sequence. Claude does not repeat an offer that you declined.\n- If your plan does not include Discover or Sequences, Claude can tell you that All-In-One plans include them.\n- When your team has no credits left, the tool result says that the team owner can upgrade the plan or buy extra credits. It links to the usage page of your account.\n\n## Skills\n\nHunter provides 14 skills. Claude starts a skill when your request matches it. You can also start a skill by name, for example `/hunter:email-finder`.\n\n| Skill | What it does | Try saying... |\n|-------|-------------|---------------|\n| **Email Finder** | Find someone's email from their name and company | \"Find Jane Smith's email at Stripe\" |\n| **Email Verifier** | Check if an email is deliverable | \"Is jane@stripe.com valid?\" |\n| **Domain Search** | List all contacts at a company | \"Who works at notion.com?\" |\n| **Company Enrichment** | Get company details from a domain | \"Tell me about acme.com\" |\n| **Person Enrichment** | Get person details from an email | \"What do you know about jane@stripe.com?\" |\n| **Discover** | Find companies by criteria and size their contacts (free) | \"Fintech startups in France, 50-200 employees\" |\n| **Prospecting** | Full end-to-end pipeline | \"Build a prospect list of CTOs at fintech startups\" |\n| **Build Sequences** | Create and run email outreach sequences | \"Set up a 3-step sequence for my leads and start it\" |\n| **Cold Email Coach** | Review a cold email and write three versions to A/B test | \"Review this cold email and give me 3 versions to test\" |\n| **Manage Leads** | Create, tag, and organize leads | \"Tag these contacts 'priority'\" |\n| **Lead Lists** | Build and organize leads lists | \"Save these to a Q2 Outreach list\" |\n| **Company Lists** | Save and organize target accounts | \"Save these companies to Target Accounts\" |\n| **Push to CRM** | Sync leads to your connected CRM | \"Push my Q2 leads to HubSpot\" |\n| **Check Usage** | See your plan and remaining credits | \"How many credits do I have left?\" |\n\n## Loops\n\nA loop is a job with many steps that Claude can do again each week. A loop stops and waits for your approval before it changes data outside Hunter.\n\n| Loop | What it does | Try saying... |\n|------|-------------|---------------|\n| **CRM clean-up** | Verifies the emails in your CRM, removes the invalid contacts after you approve, and finds new people in the same roles | \"Run the CRM clean-up loop\" |\n| **Clone your last win** | Starts from a customer that you won, finds similar companies and the people in the role of your buyer, then gets and verifies their emails after you approve | \"Clone my last win\" |\n\nYou can also start a loop by name: `/hunter:crm-clean-up` or `/hunter:clone-last-win`.\n\nTo read and update your CRM, a loop uses a CRM tool that you connected to\n\n…",
       "truncated": true,
       "url": "https://github.com/hunter-io/claude-plugin#readme"
     }
@@ -5147,16 +5147,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 115481,
+    "stars": 116115,
     "repoMeta": {
       "slug": "heygen-com/hyperframes",
-      "stars": 115481,
-      "forks": 11102,
+      "stars": 116115,
+      "forks": 11220,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-10T01:51:06Z",
-      "pushedAt": "2026-12-28T15:48:52Z",
-      "openIssues": 102,
+      "pushedAt": "2026-12-29T14:41:31Z",
+      "openIssues": 106,
       "license": "Apache-2.0",
       "language": "TypeScript"
     },
@@ -5216,11 +5216,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -5401,11 +5401,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -5446,7 +5446,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-04-13T13:16:58Z",
-      "pushedAt": "2026-12-28T10:09:36Z",
+      "pushedAt": "2026-12-29T14:07:25Z",
       "openIssues": 1,
       "license": "Apache-2.0",
       "language": "JavaScript"
@@ -5512,11 +5512,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -5586,11 +5586,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -5689,11 +5689,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -5763,11 +5763,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -5836,7 +5836,7 @@
     "repoMeta": {
       "slug": "Shopify/liquid-skills",
       "stars": 40,
-      "forks": 9,
+      "forks": 10,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-13T23:08:17Z",
@@ -5873,7 +5873,7 @@
     "repoMeta": {
       "slug": "Shopify/liquid-skills",
       "stars": 40,
-      "forks": 9,
+      "forks": 10,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-13T23:08:17Z",
@@ -5909,7 +5909,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-24T17:02:43Z",
-      "pushedAt": "2026-12-28T06:33:48Z",
+      "pushedAt": "2026-12-29T06:26:00Z",
       "openIssues": 2,
       "license": "MIT",
       "language": "Python"
@@ -6007,10 +6007,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 16,
+    "stars": 17,
     "repoMeta": {
       "slug": "lovablelabs/mcp",
-      "stars": 16,
+      "stars": 17,
       "forks": 11,
       "archived": false,
       "isFork": false,
@@ -6044,11 +6044,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -6192,11 +6192,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -6229,11 +6229,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -6266,16 +6266,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 359170,
+    "stars": 360283,
     "repoMeta": {
       "slug": "mattpocock/skills",
-      "stars": 359170,
-      "forks": 30394,
+      "stars": 360283,
+      "forks": 30497,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-03T11:15:53Z",
-      "pushedAt": "2026-12-27T21:34:04Z",
-      "openIssues": 188,
+      "pushedAt": "2026-12-28T16:13:44Z",
+      "openIssues": 187,
       "license": "MIT",
       "language": "Shell"
     },
@@ -6303,11 +6303,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 3317,
+    "stars": 3320,
     "repoMeta": {
       "slug": "modelcontextprotocol/ext-apps",
-      "stars": 3317,
-      "forks": 479,
+      "stars": 3320,
+      "forks": 481,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-21T11:39:27Z",
@@ -6340,11 +6340,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -6377,11 +6377,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -6459,7 +6459,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2021-05-17T07:36:22Z",
-      "pushedAt": "2026-12-28T11:08:00Z",
+      "pushedAt": "2026-12-29T02:02:23Z",
       "openIssues": 1,
       "license": "NOASSERTION",
       "language": "Shell"
@@ -6488,10 +6488,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 2071,
+    "stars": 2073,
     "repoMeta": {
       "slug": "MicrosoftDocs/mcp",
-      "stars": 2071,
+      "stars": 2073,
       "forks": 306,
       "archived": false,
       "isFork": false,
@@ -6533,7 +6533,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-05-11T20:24:02Z",
-      "pushedAt": "2026-12-08T00:50:20Z",
+      "pushedAt": "2026-12-29T00:45:04Z",
       "openIssues": 13,
       "license": "Apache-2.0",
       "language": "Python"
@@ -6570,7 +6570,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-25T00:58:46Z",
-      "pushedAt": "2026-12-21T21:51:16Z",
+      "pushedAt": "2026-12-28T22:28:24Z",
       "openIssues": 0,
       "license": "MIT",
       "language": null
@@ -6636,11 +6636,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 31967,
+    "stars": 32028,
     "repoMeta": {
       "slug": "GoogleChrome/modern-web-guidance",
-      "stars": 31967,
-      "forks": 1448,
+      "stars": 32028,
+      "forks": 1451,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-23T17:49:14Z",
@@ -6718,7 +6718,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2025-04-06T07:48:55Z",
-      "pushedAt": "2026-12-28T10:59:39Z",
+      "pushedAt": "2026-12-29T12:40:12Z",
       "openIssues": 20,
       "license": "MIT",
       "language": "TypeScript"
@@ -6821,10 +6821,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 130,
+    "stars": 132,
     "repoMeta": {
       "slug": "neondatabase/agent-skills",
-      "stars": 130,
+      "stars": 132,
       "forks": 28,
       "archived": false,
       "isFork": false,
@@ -6853,10 +6853,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 65,
+    "stars": 66,
     "repoMeta": {
       "slug": "netlify/context-and-tools",
-      "stars": 65,
+      "stars": 66,
       "forks": 22,
       "archived": false,
       "isFork": false,
@@ -6890,15 +6890,15 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 393,
+    "stars": 394,
     "repoMeta": {
       "slug": "oracle/netsuite-suitecloud-sdk",
-      "stars": 393,
+      "stars": 394,
       "forks": 120,
       "archived": false,
       "isFork": false,
       "createdAt": "2019-11-19T09:54:42Z",
-      "pushedAt": "2026-12-21T21:11:45Z",
+      "pushedAt": "2026-12-28T17:02:15Z",
       "openIssues": 51,
       "license": "UPL-1.0",
       "language": "Python"
@@ -6922,15 +6922,15 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 393,
+    "stars": 394,
     "repoMeta": {
       "slug": "oracle/netsuite-suitecloud-sdk",
-      "stars": 393,
+      "stars": 394,
       "forks": 120,
       "archived": false,
       "isFork": false,
       "createdAt": "2019-11-19T09:54:42Z",
-      "pushedAt": "2026-12-21T21:11:45Z",
+      "pushedAt": "2026-12-28T17:02:15Z",
       "openIssues": 51,
       "license": "UPL-1.0",
       "language": "Python"
@@ -6954,15 +6954,15 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 393,
+    "stars": 394,
     "repoMeta": {
       "slug": "oracle/netsuite-suitecloud-sdk",
-      "stars": 393,
+      "stars": 394,
       "forks": 120,
       "archived": false,
       "isFork": false,
       "createdAt": "2019-11-19T09:54:42Z",
-      "pushedAt": "2026-12-21T21:11:45Z",
+      "pushedAt": "2026-12-28T17:02:15Z",
       "openIssues": 51,
       "license": "UPL-1.0",
       "language": "Python"
@@ -7031,7 +7031,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-05T20:12:58Z",
-      "pushedAt": "2026-12-22T20:05:08Z",
+      "pushedAt": "2026-12-28T18:34:50Z",
       "openIssues": 0,
       "license": "Apache-2.0",
       "language": "Shell"
@@ -7129,10 +7129,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 534,
+    "stars": 537,
     "repoMeta": {
       "slug": "makenotion/claude-code-notion-plugin",
-      "stars": 534,
+      "stars": 537,
       "forks": 78,
       "archived": false,
       "isFork": false,
@@ -7166,11 +7166,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 4648,
+    "stars": 4664,
     "repoMeta": {
       "slug": "NVIDIA/skills",
-      "stars": 4648,
-      "forks": 661,
+      "stars": 4664,
+      "forks": 662,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-25T21:54:05Z",
@@ -7359,7 +7359,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-13T16:07:24Z",
-      "pushedAt": "2026-12-28T06:16:08Z",
+      "pushedAt": "2026-12-29T08:19:06Z",
       "openIssues": 3,
       "license": "Apache-2.0",
       "language": "JavaScript"
@@ -7465,7 +7465,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-25T19:55:09Z",
-      "pushedAt": "2026-12-28T14:23:41Z",
+      "pushedAt": "2026-12-28T19:48:53Z",
       "openIssues": 1,
       "license": "MIT",
       "language": "JavaScript"
@@ -7497,7 +7497,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-25T19:55:09Z",
-      "pushedAt": "2026-12-28T14:23:41Z",
+      "pushedAt": "2026-12-28T19:48:53Z",
       "openIssues": 1,
       "license": "MIT",
       "language": "JavaScript"
@@ -7529,7 +7529,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-25T19:55:09Z",
-      "pushedAt": "2026-12-28T14:23:41Z",
+      "pushedAt": "2026-12-28T19:48:53Z",
       "openIssues": 1,
       "license": "MIT",
       "language": "JavaScript"
@@ -7558,11 +7558,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -7743,11 +7743,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -7780,11 +7780,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -7812,11 +7812,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -7894,7 +7894,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-14T05:12:01Z",
-      "pushedAt": "2026-12-28T05:40:11Z",
+      "pushedAt": "2026-12-29T07:13:34Z",
       "openIssues": 7,
       "license": "NOASSERTION",
       "language": "TypeScript"
@@ -7923,15 +7923,15 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 59,
+    "stars": 60,
     "repoMeta": {
       "slug": "postmanlabs/postman-plugin",
-      "stars": 59,
+      "stars": 60,
       "forks": 23,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-09-11T09:47:54Z",
-      "pushedAt": "2026-12-23T09:55:34Z",
+      "pushedAt": "2026-12-29T13:37:31Z",
       "openIssues": 1,
       "license": "Apache-2.0",
       "language": "JavaScript"
@@ -7960,11 +7960,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -8066,11 +8066,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -8111,7 +8111,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-24T17:02:43Z",
-      "pushedAt": "2026-12-28T06:33:48Z",
+      "pushedAt": "2026-12-29T06:26:00Z",
       "openIssues": 2,
       "license": "MIT",
       "language": "Python"
@@ -8140,11 +8140,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -8185,7 +8185,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-01-29T18:14:49Z",
-      "pushedAt": "2026-12-23T20:05:01Z",
+      "pushedAt": "2026-12-28T20:13:58Z",
       "openIssues": 1,
       "license": "Apache-2.0",
       "language": "Python"
@@ -8222,7 +8222,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-11T16:43:51Z",
-      "pushedAt": "2026-12-28T15:15:06Z",
+      "pushedAt": "2026-12-28T16:10:01Z",
       "openIssues": 2,
       "license": "MIT",
       "language": "Python"
@@ -8254,7 +8254,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-11T16:43:51Z",
-      "pushedAt": "2026-12-28T15:15:06Z",
+      "pushedAt": "2026-12-28T16:10:01Z",
       "openIssues": 2,
       "license": "MIT",
       "language": "Python"
@@ -8278,11 +8278,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 613,
+    "stars": 615,
     "repoMeta": {
       "slug": "TheQtCompanyRnD/agent-skills",
-      "stars": 613,
-      "forks": 61,
+      "stars": 615,
+      "forks": 62,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-26T08:54:13Z",
@@ -8352,11 +8352,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 349,
+    "stars": 350,
     "repoMeta": {
       "slug": "railwayapp/railway-skills",
-      "stars": 349,
-      "forks": 55,
+      "stars": 350,
+      "forks": 57,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-01-04T08:47:28Z",
@@ -8389,11 +8389,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -8452,11 +8452,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -8521,15 +8521,15 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 230,
+    "stars": 232,
     "repoMeta": {
       "slug": "Digital-Process-Tools/claude-remember",
-      "stars": 230,
+      "stars": 232,
       "forks": 69,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-15T16:47:29Z",
-      "pushedAt": "2026-12-28T11:39:32Z",
+      "pushedAt": "2026-12-29T11:07:37Z",
       "openIssues": 37,
       "license": "NOASSERTION",
       "language": "Python"
@@ -8603,7 +8603,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-01-20T21:20:08Z",
-      "pushedAt": "2026-12-28T11:26:51Z",
+      "pushedAt": "2026-12-29T12:31:17Z",
       "openIssues": 2,
       "license": "MIT",
       "language": "JavaScript"
@@ -8658,10 +8658,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 0,
+    "stars": 1,
     "repoMeta": {
       "slug": "rilldata/agent-skills",
-      "stars": 0,
+      "stars": 1,
       "forks": 1,
       "archived": false,
       "isFork": false,
@@ -8732,11 +8732,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -8801,11 +8801,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -8838,11 +8838,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 972,
+    "stars": 974,
     "repoMeta": {
       "slug": "awslabs/agent-plugins",
-      "stars": 972,
-      "forks": 191,
+      "stars": 974,
+      "forks": 193,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-05T19:29:31Z",
@@ -8875,16 +8875,16 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 1798,
+    "stars": 1800,
     "repoMeta": {
       "slug": "forcedotcom/sf-skills",
-      "stars": 1798,
-      "forks": 486,
+      "stars": 1800,
+      "forks": 485,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-07T17:10:54Z",
       "pushedAt": "2026-12-15T01:59:40Z",
-      "openIssues": 54,
+      "openIssues": 55,
       "license": "Apache-2.0",
       "language": "Python"
     },
@@ -8912,15 +8912,15 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 206,
+    "stars": 207,
     "repoMeta": {
       "slug": "sanity-io/agent-toolkit",
-      "stars": 206,
+      "stars": 207,
       "forks": 37,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-03-11T13:10:12Z",
-      "pushedAt": "2026-12-23T20:43:01Z",
+      "pushedAt": "2026-12-28T21:35:44Z",
       "openIssues": 6,
       "license": "MIT",
       "language": "JavaScript"
@@ -8958,7 +8958,7 @@
       "isFork": false,
       "createdAt": "2025-04-05T19:05:08Z",
       "pushedAt": "2026-12-24T16:22:51Z",
-      "openIssues": 6,
+      "openIssues": 7,
       "license": "Apache-2.0",
       "language": "JavaScript"
     },
@@ -8994,8 +8994,8 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2021-05-28T07:40:30Z",
-      "pushedAt": "2026-12-25T02:30:57Z",
-      "openIssues": 238,
+      "pushedAt": "2026-12-29T13:00:09Z",
+      "openIssues": 239,
       "license": "Apache-2.0",
       "language": "TypeScript"
     },
@@ -9068,7 +9068,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2025-09-22T09:20:00Z",
-      "pushedAt": "2026-12-25T10:37:53Z",
+      "pushedAt": "2026-12-28T17:35:48Z",
       "openIssues": 3,
       "license": "Apache-2.0",
       "language": "JavaScript"
@@ -9166,11 +9166,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -9224,10 +9224,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 4,
+    "stars": 5,
     "repoMeta": {
       "slug": "getsentry/plugin-claude",
-      "stars": 4,
+      "stars": 5,
       "forks": 1,
       "archived": false,
       "isFork": false,
@@ -9293,11 +9293,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -9357,11 +9357,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -9397,7 +9397,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-25T19:55:09Z",
-      "pushedAt": "2026-12-28T14:23:41Z",
+      "pushedAt": "2026-12-28T19:48:53Z",
       "openIssues": 1,
       "license": "MIT",
       "language": "JavaScript"
@@ -9429,7 +9429,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-25T19:55:09Z",
-      "pushedAt": "2026-12-28T14:23:41Z",
+      "pushedAt": "2026-12-28T19:48:53Z",
       "openIssues": 1,
       "license": "MIT",
       "language": "JavaScript"
@@ -9461,7 +9461,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-06-09T17:18:15Z",
-      "pushedAt": "2026-12-19T00:54:37Z",
+      "pushedAt": "2026-12-29T08:51:52Z",
       "openIssues": 0,
       "license": "MIT",
       "language": "JavaScript"
@@ -9490,10 +9490,10 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 681,
+    "stars": 682,
     "repoMeta": {
       "slug": "Shopify/Shopify-AI-Toolkit",
-      "stars": 681,
+      "stars": 682,
       "forks": 102,
       "archived": false,
       "isFork": false,
@@ -9527,11 +9527,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -9598,7 +9598,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-10T17:25:49Z",
-      "pushedAt": "2026-12-28T15:50:28Z",
+      "pushedAt": "2026-12-28T15:59:03Z",
       "openIssues": 1,
       "license": "Apache-2.0",
       "language": "Python"
@@ -9627,21 +9627,21 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 123,
+    "stars": 124,
     "repoMeta": {
       "slug": "SonarSource/sonarqube-agent-plugins",
-      "stars": 123,
+      "stars": 124,
       "forks": 9,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-02-06T12:21:17Z",
-      "pushedAt": "2026-12-28T08:53:49Z",
+      "pushedAt": "2026-12-29T13:45:16Z",
       "openIssues": 0,
       "license": "NOASSERTION",
       "language": "JavaScript"
     },
     "readme": {
-      "markdown": "# SonarQube agent integrations\n\n**Made by [Sonar](https://www.sonarsource.com/)**\n\nSonarQube is the AI code quality and security verification platform used by millions of developers to catch bugs, vulnerabilities, and leaked secrets. This plugin enforces those standards in the agent coding loop: 7,500+ distinct issue types, secrets scanning, agentic analysis, and quality gates across 40+ languages.\n\nSonarQube combines deterministic checks with AI-assisted workflows so quality rules apply consistently to code from both developers and agents. Where your stack supports it, analysis and secrets scanning can run inside the agent loop instead of only in CI.\n\n## What do the plugins include\n\nThe Plugin helps agents connect to [SonarQube CLI](https://cli.sonarqube.com/) and [SonarQube MCP Server](https://docs.sonarsource.com/sonarqube-mcp-server) for issue detection, checking project metrics such as test coverage and duplications, fetch dependency risks, etc. Claude Code, Copilot CLI, Codex, Antigravity, Devin, Pi, and OpenCode (through SonarQube CLI) install agent hooks for secrets scanning and, when entitled, Vortex analysis.\n\nHow to use: Run `/sonarqube:sonar-integrate` after installation for guided setup: CLI integration and hooks locally, or a hosted MCP connection in cloud environments. From there, use slash commands like `/sonarqube:sonar-quality-gate` to check quality gates or interact naturally with prompts like \"analyze my code for issues,\" \"show open SonarQube findings,\" or \"check my coverage.\" With Vortex analysis enabled, verification happens automatically after each edit with no manual invocation required.\n\n## Prerequisites\n\n- A SonarQube account (**SonarQube Cloud**, **Server**, or **Community Build**). Some features (for example Vortex analysis) depend on your SonarQube Cloud organization settings.\n- **[SonarQube CLI](https://cli.sonarqube.com/)** (`sonar`) on your machine for local analysis and full integration.\n\nFor CLI integration, authenticate once with **`sonar auth login`** (browser flow; credentials stay in your OS keychain). The CLI-managed MCP server uses that login.\n\nCheck auth anytime:\n\n```bash\nsonar auth status\n```\n\n---\n\n## How plugins connect to SonarQube\n\n**SonarQube CLI** can wire everything for you:\n\n```bash\nsonar integrate claude        # Claude Code: MCP, hooks, secrets scanning, etc.\nsonar integrate copilot       # GitHub Copilot CLI: MCP, hooks, secrets scanning, etc.\nsonar integrate codex         # Codex: MCP, hooks, secrets scanning, Vortex analysis hook\nsonar integrate antigravity   # Antigravity: hooks, instructions, CAG, MCP (after plugin install)\nsonar integrate cursor        # Cursor: MCP, secret-scanning hooks, Vortex analysis instructions\nsonar integrate devin         # Devin: MCP, hooks, secrets scanning, Vortex analysis\nsonar integrate pi            # Pi: MCP, hooks, secrets scanning, Vortex analysis\nsonar integrate opencode      # OpenCode: MCP, hooks, secrets scanning, Vortex analysis\n```\n\nRun these **after** `sonar auth login`. Use the **`/sonarqube:sonar-integrate`** skill if you prefer a guided flow (install/update CLI, login, then integrate).\n\n## Claude Code\n\nInstall from Anthropic's marketplace **`claude-plugins-official`**:\n\n```shell\n/plugin install sonarqube@claude-plugins-official\n```\n\n```shell\nclaude plugin install sonarqube@claude-plugins-official\n```\n\n### One-time setup\n\n- **Node.js** — for the SessionStart hook (`scripts/setup.js`).\n- Install **SonarQube CLI** if needed, then **`/sonarqube:sonar-integrate`** or **`sonar auth login`** + **`sonar integrate claude`**.\n\n`sonar auth login` by scenario:\n\n| Scenario             | Command                                                 |\n|----------------------|---------------------------------------------------------|\n| SonarQube Cloud (EU) | `sonar auth login -o <org-key>`                         |\n| SonarQube Cloud (US) | `sonar auth login -o <org-key> -s https://sonarqube.us` |\n| SonarQube Cloud (AU) | `sonar auth login -o <org-key> -s https://sonarqube.au` |\n| SonarQube Server     | `sonar auth login -s <server-url>`                      |\n\nOptional: add **`sonar-project.properties`** in the project root with `sonar.projectKey`, sources, etc.\n\n---\n\n## GitHub Copilot CLI\n\nPlugin bundle: **`.github/plugin/`**.\n\n1. Install **sonarqube** from the pre-packaged `awesome-copilot` plugins catalog:\n\n   ```shell\n   /plugin install sonarqube@awesome-copilot\n   ```\n\n2. Run **`sonar integrate copilot`**, or invoke the `/sonarqube:sonar-integrate` skill.\n\nSame workflows as **[Usage](#usage)** once MCP is connected.\n\n---\n\n## Cursor\n\nPlugin bundle: **`.cursor-plugin/`**.\n\n1. Install **SonarQube** plugin through [Cursor's marketplace](https://cursor.com/marketplace/sonarsource):\n\n```\n/add-plugin sonarqube\n```\n\n2. Run **`sonar integrate cursor`**, or invoke the `/sonarqube:sonar-integrate` skill.\n\n---\n\n## Antigravity\n\nRepo-root plugin: **`plugin.json`**, **`rules/sonarqube.md`**, and shared **`skills/`**. Run **`sonar integrate antigravity`** to configure MCP, hooks, and managed instructions.\n\n### Recommended flow (full integration)\n\n```bash\n# 1. Plugin bundle: skills and rules\nagy plugin install https://github.com/SonarSource/sonarqube-agent-plugins\n\n# 2. Auth + hooks / instructions / CAG / MCP\nsonar auth login\nsonar integrate antigravity\n```\n\nOr use **`/sonarqube:sonar-integrate`** inside Antigravity for a guided flow. Restart the agent session if MCP tools do not appear.\n\n### Install options\n\n| Option            | Command / path                                | What you get                                            |\n|-------------------|-----------------------------------------------|---------------------------------------------------------|\n| **CLI global**    | `agy plugin install <git-url\\|path\\|archive>` | Plugin copied to `~/.gemini/config/plugins/sonarqube/`  |\n| **IDE workspace** | `<project>/.agents/plugins/sonarqube/`        | Plugin for that workspace only                          |\n| **Monor\n\n…",
+      "markdown": "# SonarQube agent integrations\n\n**Made by [Sonar](https://www.sonarsource.com/)**\n\nSonarQube is the AI code quality and security verification platform used by millions of developers to catch bugs, vulnerabilities, and leaked secrets. This plugin enforces those standards in the agent coding loop: 7,500+ distinct issue types, secrets scanning, agentic analysis, and quality gates across 40+ languages.\n\nSonarQube combines deterministic checks with AI-assisted workflows so quality rules apply consistently to code from both developers and agents. Where your stack supports it, analysis and secrets scanning can run inside the agent loop instead of only in CI.\n\n## What do the plugins include\n\nThe Plugin helps agents connect to [SonarQube CLI](https://cli.sonarqube.com/) and [SonarQube MCP Server](https://docs.sonarsource.com/sonarqube-mcp-server) for issue detection, checking project metrics such as test coverage and duplications, fetch dependency risks, etc. Claude Code, Copilot CLI, Codex, Antigravity, Devin, Pi, and OpenCode (through SonarQube CLI) install agent hooks for secrets scanning and, when entitled, Vortex analysis.\n\nHow to use: Run `/sonarqube:sonar-integrate` after installation for guided setup: CLI integration and hooks locally, or a hosted MCP connection in cloud environments. From there, use slash commands like `/sonarqube:sonar-quality-gate` to check quality gates or interact naturally with prompts like \"analyze my code for issues,\" \"show open SonarQube findings,\" or \"check my coverage.\" With Vortex analysis enabled, verification happens automatically after each edit with no manual invocation required.\n\n## Prerequisites\n\n- A SonarQube account (**SonarQube Cloud**, **Server**, or **Community Build**). Some features (for example Vortex analysis) depend on your SonarQube Cloud organization settings.\n- **[SonarQube CLI](https://cli.sonarqube.com/)** (`sonar`) on your machine for local analysis and full integration.\n\nFor CLI integration, authenticate once with **`sonar auth login`** (browser flow; credentials stay in your OS keychain). The CLI-managed MCP server uses that login.\n\nCheck auth anytime:\n\n```bash\nsonar auth status\n```\n\n---\n\n## How plugins connect to SonarQube\n\n**SonarQube CLI** can wire everything for you:\n\n```bash\nsonar integrate claude        # Claude Code: MCP, hooks, secrets scanning, etc.\nsonar integrate copilot       # GitHub Copilot CLI: MCP, hooks, secrets scanning, etc.\nsonar integrate codex         # Codex: MCP, hooks, secrets scanning, Vortex analysis hook\nsonar integrate antigravity   # Antigravity: hooks, instructions, CAG, MCP (after plugin install)\nsonar integrate grok-build    # Grok Build (Cursor): MCP, secret-scanning hooks, Vortex analysis instructions\nsonar integrate devin         # Devin: MCP, hooks, secrets scanning, Vortex analysis\nsonar integrate pi            # Pi: MCP, hooks, secrets scanning, Vortex analysis\nsonar integrate opencode      # OpenCode: MCP, hooks, secrets scanning, Vortex analysis\n```\n\nRun these **after** `sonar auth login`. Use the **`/sonarqube:sonar-integrate`** skill if you prefer a guided flow (install/update CLI, login, then integrate).\n\n## Claude Code\n\nInstall from Anthropic's marketplace **`claude-plugins-official`**:\n\n```shell\n/plugin install sonarqube@claude-plugins-official\n```\n\n```shell\nclaude plugin install sonarqube@claude-plugins-official\n```\n\n### One-time setup\n\n- **Node.js** — for the SessionStart hook (`scripts/setup.js`).\n- Install **SonarQube CLI** if needed, then **`/sonarqube:sonar-integrate`** or **`sonar auth login`** + **`sonar integrate claude`**.\n\n`sonar auth login` by scenario:\n\n| Scenario             | Command                                                 |\n|----------------------|---------------------------------------------------------|\n| SonarQube Cloud (EU) | `sonar auth login -o <org-key>`                         |\n| SonarQube Cloud (US) | `sonar auth login -o <org-key> -s https://sonarqube.us` |\n| SonarQube Cloud (AU) | `sonar auth login -o <org-key> -s https://sonarqube.au` |\n| SonarQube Server     | `sonar auth login -s <server-url>`                      |\n\nOptional: add **`sonar-project.properties`** in the project root with `sonar.projectKey`, sources, etc.\n\n---\n\n## GitHub Copilot CLI\n\nPlugin bundle: **`.github/plugin/`**.\n\n1. Install **sonarqube** from the pre-packaged `awesome-copilot` plugins catalog:\n\n   ```shell\n   /plugin install sonarqube@awesome-copilot\n   ```\n\n2. Run **`sonar integrate copilot`**, or invoke the `/sonarqube:sonar-integrate` skill.\n\nSame workflows as **[Usage](#usage)** once MCP is connected.\n\n---\n\n## Grok Build (Cursor)\n\nPlugin bundle: **`.cursor-plugin/`**.\n\n1. Install the **SonarQube** plugin from the [Grok Build (Cursor) marketplace](https://cursor.com/marketplace/sonarsource):\n\n```\n/add-plugin sonarqube\n```\n\n2. Run **`sonar integrate grok-build`**, or invoke the `/sonarqube:sonar-integrate` skill.\n\n---\n\n## Antigravity\n\nRepo-root plugin: **`plugin.json`**, **`rules/sonarqube.md`**, and shared **`skills/`**. Run **`sonar integrate antigravity`** to configure MCP, hooks, and managed instructions.\n\n### Recommended flow (full integration)\n\n```bash\n# 1. Plugin bundle: skills and rules\nagy plugin install https://github.com/SonarSource/sonarqube-agent-plugins\n\n# 2. Auth + hooks / instructions / CAG / MCP\nsonar auth login\nsonar integrate antigravity\n```\n\nOr use **`/sonarqube:sonar-integrate`** inside Antigravity for a guided flow. Restart the agent session if MCP tools do not appear.\n\n### Install options\n\n| Option            | Command / path                                | What you get                                            |\n|-------------------|-----------------------------------------------|---------------------------------------------------------|\n| **CLI global**    | `agy plugin install <git-url\\|path\\|archive>` | Plugin copied to `~/.gemini/config/plugins/sonarqube/`  |\n| **IDE workspace** | `<project>/.agents/plugins/sonarqube/`        | Plugin for that works\n\n…",
       "truncated": true,
       "url": "https://github.com/SonarSource/sonarqube-agent-plugins#readme"
     }
@@ -9872,7 +9872,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-13T14:31:16Z",
-      "pushedAt": "2026-12-28T00:08:54Z",
+      "pushedAt": "2026-12-29T00:06:30Z",
       "openIssues": 2,
       "license": "Apache-2.0",
       "language": "Python"
@@ -9905,7 +9905,7 @@
     "repoMeta": {
       "slug": "stripe/ai",
       "stars": 2176,
-      "forks": 414,
+      "forks": 415,
       "archived": false,
       "isFork": false,
       "createdAt": "2024-11-11T17:13:41Z",
@@ -9975,11 +9975,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 77,
+    "stars": 78,
     "repoMeta": {
       "slug": "supabase-community/supabase-plugin",
-      "stars": 77,
-      "forks": 31,
+      "stars": 78,
+      "forks": 32,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-04-16T18:09:01Z",
@@ -10012,11 +10012,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 1217,
+    "stars": 1220,
     "repoMeta": {
       "slug": "superdesigndev/superdesign-skill",
-      "stars": 1217,
-      "forks": 97,
+      "stars": 1220,
+      "forks": 98,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-01-21T20:26:04Z",
@@ -10049,11 +10049,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 344886,
+    "stars": 345417,
     "repoMeta": {
       "slug": "obra/superpowers",
-      "stars": 344886,
-      "forks": 30570,
+      "stars": 345417,
+      "forks": 30611,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-09T19:45:18Z",
@@ -10086,11 +10086,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -10205,7 +10205,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-01-22T11:12:07Z",
-      "pushedAt": "2026-12-16T00:47:26Z",
+      "pushedAt": "2026-12-29T13:55:51Z",
       "openIssues": 1,
       "license": "Apache-2.0",
       "language": "Go"
@@ -10234,11 +10234,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -10271,11 +10271,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -10303,11 +10303,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -10348,7 +10348,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-31T18:07:13Z",
-      "pushedAt": "2026-12-22T12:23:40Z",
+      "pushedAt": "2026-12-29T10:54:34Z",
       "openIssues": 1,
       "license": "MIT",
       "language": "Python"
@@ -10414,11 +10414,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -10599,11 +10599,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 775,
+    "stars": 778,
     "repoMeta": {
       "slug": "Unity-Technologies/unity-agent-plugin",
-      "stars": 775,
-      "forks": 84,
+      "stars": 778,
+      "forks": 87,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-08-06T14:55:01Z",
@@ -10636,11 +10636,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 2278,
+    "stars": 2291,
     "repoMeta": {
       "slug": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
-      "stars": 2278,
-      "forks": 262,
+      "stars": 2291,
+      "forks": 266,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-06-08T19:59:22Z",
@@ -10811,21 +10811,21 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 383,
+    "stars": 386,
     "repoMeta": {
       "slug": "vercel/vercel-plugin",
-      "stars": 383,
-      "forks": 100,
+      "stars": 386,
+      "forks": 101,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-03-04T16:46:22Z",
-      "pushedAt": "2026-12-28T10:01:23Z",
-      "openIssues": 60,
+      "pushedAt": "2026-12-29T14:34:03Z",
+      "openIssues": 61,
       "license": "NOASSERTION",
       "language": "TypeScript"
     },
     "readme": {
-      "markdown": "# vercel-plugin\n\n## Getting Started\n\n### Supported Tools\n\n| Tool                                                          | Status    |\n| ------------------------------------------------------------- | --------- |\n| [Claude Code](https://docs.anthropic.com/en/docs/claude-code) | Supported |\n| [Cursor](https://www.cursor.com)                              | Supported |\n| [GitHub Copilot CLI](https://github.com/github/copilot-cli)   | Supported |\n| [OpenAI Codex](https://openai.com/index/codex/)               | Supported |\n| [Grok Build](https://x.ai/news/grok-build-cli)                | Supported |\n| [Kimi Code](https://kimi.com)                                 | Supported |\n| [OpenCode](https://opencode.ai) 2                             | Supported |\n\n### Prerequisites\n\n- One of the supported AI coding tools listed above\n- Node.js 18+\n- [Bun](https://bun.sh)\n\n### Installation\n\n```bash\nnpx plugins add vercel/vercel-plugin\n```\n\nThat's it. The plugin installs Vercel context, skills, and a lightweight default hook profile.\n\nFor OpenCode 2, install it as a native OpenCode plugin:\n\n```bash\nopencode plugin add github:vercel/vercel-plugin\n```\n\nOpenCode loads the same skills, agents, commands (`/vercel:deploy`, `/vercel:env`, `/vercel:status`, `/vercel:bootstrap`), session context, and Vercel MCP server. Run `/mcps` in OpenCode to sign in to the MCP server. Node.js and Bun are not needed for OpenCode.\n\n## What It Does\n\nThis plugin gives AI agents a **relational knowledge graph** of the Vercel ecosystem plus a bundled skill library covering products, libraries, CLI, APIs, and workflows.\n\n## How Do I Use This?\n\nAfter installing, the plugin keeps automatic behavior lightweight. Session-start activation now only kicks in for empty directories and detected Vercel, Next.js, or eve projects, and Vercel skills are no longer auto-injected on every tool call or every prompt by default. The default post-tool path is now observer-only. The skills remain available for direct use, and the repo still keeps the injection engine for targeted or future opt-in workflows.\n\n### Install or update Vercel CLI\n\nThe plugin recommends the standalone CLI on macOS and Linux (x64 or arm64). It does not install the CLI for you. To install the latest version or switch from a package manager, run the installer with Bash, curl, and tar.\n\n```bash\ncurl -fsSL https://vercel.com/setup.sh | bash\n```\n\nOpen a new terminal and run `vercel upgrade --dry-run --json`. When `installationType` is `\"installer\"`, use `vercel upgrade` for later updates. If another copy runs, check `vercel doctor` and the order of directories on `PATH`. On Windows, use [a package manager](https://vercel.com/docs/cli#installing-vercel-cli).\n\n## Vercel MCP connection\n\nThe bundled `.mcp.json` connects to `https://mcp.vercel.com`. Authenticate and grant\naccess to the intended teams before using account tools. MCP supports both reads\nand writes, including inspecting projects and logs, creating deployments, and\nupdating resources. Inspect the tools and schemas exposed by your connection.\nDomain registration requires a quote and explicit approval; digital subscriptions,\ncredits, and add-on purchases are unavailable through MCP.\n\n## Components\n\n### Ecosystem Graph (`vercel.md`)\n\nA text-form relational graph covering:\n\n- All Vercel products and their relationships\n- Decision matrices for choosing the right tool\n- Common cross-product workflows\n- Migration awareness for sunset products\n\n### Skills (41 skills)\n\n| Skill                   | Covers                                                                                                                               |\n| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |\n| `access-protected-vercel-deployment` | Authenticated CLI and browser access to protected preview and production deployments using `vc curl`, OIDC, and Trusted Sources |\n| `ai-gateway`            | Unified model API, provider routing, failover, cost tracking, 100+ models                                                            |\n| `ai-sdk`                | AI SDK 7 — text/object generation, streaming, tool calling, agents, MCP, providers, embeddings                                       |\n| `auth`                  | Authentication integrations — Clerk, Better Auth, Descope, Auth0 setup for Next.js with Marketplace provisioning                     |\n| `bootstrap`             | Project bootstrapping orchestrator — linking, env provisioning, db setup, first-run commands                                         |\n| `botid`                 | Vercel BotID in code — `initBotId()` protect list, `checkBotId()` in handlers, verified bots, Deep Analysis, local testing             |\n| `build-agents`          | Default eve-first agent builder — create AI agents, agent apps, tools, channels, schedules, and Slack agents                         |\n| `cdn-caching`           | Diagnose cache hit rate, stale content, revalidation behavior, per-request cache reasons, and ISR read/write cost across CDN/ISR/PPR |\n| `chat-sdk`              | Multi-platform chat bots — Slack, Telegram, Teams, Discord, Google Chat, GitHub, Linear                                              |\n| `client-side-security`  | Content Security Policy on Vercel (Next.js, vercel.json, Project Routes) and Page Integrity script and connection monitoring       |\n| `create-a-backend`      | Backend product and framework selection — Functions, Services, containers, Workflow, Queues, and databases                          |\n| `custom-metrics`        | Emit numeric application and business measurements from Functions and query them with `vc metrics`                                 |\n| `daemons`               | Vercel Daemons — long-running Dockerfile-built workers declared under `daemons` in vercel.json, instances per region, SIGTERM, Queues poll mode |\n| `deployments-cicd`      | Deployment and CI/CD — \n\n…",
+      "markdown": "# vercel-plugin\n\n## Getting Started\n\n### Supported Tools\n\n| Tool                                                          | Status    |\n| ------------------------------------------------------------- | --------- |\n| [Claude Code](https://docs.anthropic.com/en/docs/claude-code) | Supported |\n| [Cursor](https://www.cursor.com)                              | Supported |\n| [GitHub Copilot CLI](https://github.com/github/copilot-cli)   | Supported |\n| [OpenAI Codex](https://openai.com/index/codex/)               | Supported |\n| [Grok Build](https://x.ai/news/grok-build-cli)                | Supported |\n| [Kimi Code](https://kimi.com)                                 | Supported |\n| [OpenCode](https://opencode.ai) 2                             | Supported |\n\n### Prerequisites\n\n- One of the supported AI coding tools listed above\n- Node.js 18+\n- [Bun](https://bun.sh)\n\n### Installation\n\n```bash\nnpx plugins add vercel/vercel-plugin\n```\n\nThat's it. The plugin installs Vercel context, skills, and a lightweight default hook profile.\n\nFor OpenCode 2, install it as a native OpenCode plugin:\n\n```bash\nopencode plugin add github:vercel/vercel-plugin\n```\n\nOpenCode loads the same skills, agents, commands (`/vercel:deploy`, `/vercel:env`, `/vercel:status`, `/vercel:bootstrap`), session context, and Vercel MCP server. Run `/mcps` in OpenCode to sign in to the MCP server. Node.js and Bun are not needed for OpenCode.\n\nFor Codex, you can use these commands instead of `npx plugins add`. They install the plugin from this repository, and the install does not need a ChatGPT sign-in:\n\n```bash\ncodex plugin marketplace add vercel/vercel-plugin\ncodex plugin add vercel@vercel\n```\n\nIf Codex already has the plugin, remove that copy first, so the skills do not load twice. Remove a copy from `npx plugins add` with `codex plugin remove vercel-plugin@plugins-cli`, or a copy from OpenAI's catalog with `codex plugin remove vercel@openai-curated`.\n\nCodex loads the plugin's skills and the Vercel MCP server. Run `codex mcp login vercel` to sign in to the MCP server.\n\n## What It Does\n\nThis plugin gives AI agents a **relational knowledge graph** of the Vercel ecosystem plus a bundled skill library covering products, libraries, CLI, APIs, and workflows.\n\n## How Do I Use This?\n\nAfter installing, the plugin keeps automatic behavior lightweight. Session-start activation now only kicks in for empty directories and detected Vercel, Next.js, or eve projects, and Vercel skills are no longer auto-injected on every tool call or every prompt by default. The default post-tool path is now observer-only. The skills remain available for direct use, and the repo still keeps the injection engine for targeted or future opt-in workflows.\n\n### Install or update Vercel CLI\n\nThe plugin recommends the standalone CLI on macOS and Linux (x64 or arm64). It does not install the CLI for you. To install the latest version or switch from a package manager, run the installer with Bash, curl, and tar.\n\n```bash\ncurl -fsSL https://vercel.com/setup.sh | bash\n```\n\nOpen a new terminal and run `vercel upgrade --dry-run --json`. When `installationType` is `\"installer\"`, use `vercel upgrade` for later updates. If another copy runs, check `vercel doctor` and the order of directories on `PATH`. On Windows, use [a package manager](https://vercel.com/docs/cli#installing-vercel-cli).\n\n## Vercel MCP connection\n\nThe bundled `.mcp.json` connects to `https://mcp.vercel.com`. Authenticate and grant\naccess to the intended teams before using account tools. MCP supports both reads\nand writes, including inspecting projects and logs, creating deployments, and\nupdating resources. Inspect the tools and schemas exposed by your connection.\nDomain registration requires a quote and explicit approval; digital subscriptions,\ncredits, and add-on purchases are unavailable through MCP.\n\n## Components\n\n### Ecosystem Graph (`vercel.md`)\n\nA text-form relational graph covering:\n\n- All Vercel products and their relationships\n- Decision matrices for choosing the right tool\n- Common cross-product workflows\n- Migration awareness for sunset products\n\n### Skills (41 skills)\n\n| Skill                   | Covers                                                                                                                               |\n| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |\n| `access-protected-vercel-deployment` | Authenticated CLI and browser access to protected preview and production deployments using `vc curl`, OIDC, and Trusted Sources |\n| `ai-gateway`            | Unified model API, provider routing, failover, cost tracking, 100+ models                                                            |\n| `ai-sdk`                | AI SDK 7 — text/object generation, streaming, tool calling, agents, MCP, providers, embeddings                                       |\n| `auth`                  | Authentication integrations — Clerk, Better Auth, Descope, Auth0 setup for Next.js with Marketplace provisioning                     |\n| `bootstrap`             | Project bootstrapping orchestrator — linking, env provisioning, db setup, first-run commands                                         |\n| `botid`                 | Vercel BotID in code — `initBotId()` protect list, `checkBotId()` in handlers, verified bots, Deep Analysis, local testing             |\n| `build-agents`          | Default eve-first agent builder — create AI agents, agent apps, tools, channels, schedules, and Slack agents                         |\n| `cdn-caching`           | Diagnose cache hit rate, stale content, revalidation behavior, per-request cache reasons, and ISR read/write cost across CDN/ISR/PPR |\n| `chat-sdk`              | Multi-platform chat bots — Slack, Telegram, Teams, Discord, Google Chat, GitHub, Linear                                              |\n| `client-side-security`  | Content Security Policy on Vercel (Next.\n\n…",
       "truncated": true,
       "url": "https://github.com/vercel/vercel-plugin#readme"
     }
@@ -10893,7 +10893,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-05-19T17:13:16Z",
-      "pushedAt": "2026-12-28T09:25:16Z",
+      "pushedAt": "2026-12-29T09:22:59Z",
       "openIssues": 0,
       "license": "NOASSERTION",
       "language": "Shell"
@@ -10967,7 +10967,7 @@
       "archived": false,
       "isFork": false,
       "createdAt": "2026-01-25T07:34:16Z",
-      "pushedAt": "2026-12-28T15:30:57Z",
+      "pushedAt": "2026-12-29T10:32:21Z",
       "openIssues": 5,
       "license": "MIT",
       "language": "JavaScript"
@@ -11049,11 +11049,11 @@
       "repo": "anthropics/claude-plugins-official",
       "name": "claude-plugins-official"
     },
-    "stars": 50814,
+    "stars": 50894,
     "repoMeta": {
       "slug": "anthropics/claude-plugins-official",
-      "stars": 50814,
-      "forks": 5493,
+      "stars": 50894,
+      "forks": 5508,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-11-20T18:36:20Z",
@@ -11090,7 +11090,7 @@
     "repoMeta": {
       "slug": "youdotcom-oss/agent-skills",
       "stars": 116,
-      "forks": 18,
+      "forks": 19,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-01-26T23:05:37Z",
@@ -11343,7 +11343,7 @@
       "isFork": false,
       "createdAt": "2026-01-23T10:44:20Z",
       "pushedAt": "2026-12-18T11:10:28Z",
-      "openIssues": 2,
+      "openIssues": 3,
       "license": "MIT",
       "language": "Python"
     },
@@ -11555,7 +11555,7 @@
     "repoMeta": {
       "slug": "amzn/selling-partner-agentic-toolkit",
       "stars": 68,
-      "forks": 13,
+      "forks": 14,
       "archived": false,
       "isFork": false,
       "createdAt": "2026-09-21T22:03:40Z",
@@ -11582,11 +11582,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://github.com/obra/superpowers-skills",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11613,11 +11613,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://blog.fsck.com/2025/10/09/superpowers/",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11644,11 +11644,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://blog.fsck.com/2025/10/23/naming-claude-plugins/",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11675,11 +11675,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://support.claude.com/en/articles/12512176-what-are-skills",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11706,11 +11706,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://support.claude.com/en/articles/12512180-using-skills-in-claude",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11737,11 +11737,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://www.anthropic.com/news/skills",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11768,11 +11768,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11799,11 +11799,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://docs.claude.com/",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11830,11 +11830,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://platform.claude.com/docs/en/api/beta/skills",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11861,11 +11861,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://github.com/anthropics/skills",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11892,11 +11892,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://github.com/anthropics/claude-cookbooks/tree/main/skills",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11923,11 +11923,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://skywork.ai/blog/ai-agent/how-to-create-claude-skill-step-by-step-guide/",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11954,11 +11954,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://skywork.ai/blog/how-to-use-skills-in-claude-code-install-path-project-scoping-testing/",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -11985,11 +11985,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://claude.com/blog/skills-explained",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -12016,11 +12016,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://github.com/anthropics/claude-agent-sdk-python/issues/268",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -12047,11 +12047,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://github.com/anthropics/skills/issues",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",
@@ -12078,11 +12078,11 @@
     "repo": "travisvn/awesome-claude-skills",
     "sourceUrl": "https://github.com/anthropics/skills/discussions",
     "target": "multi",
-    "stars": 16217,
+    "stars": 16226,
     "repoMeta": {
       "slug": "travisvn/awesome-claude-skills",
-      "stars": 16217,
-      "forks": 2370,
+      "stars": 16226,
+      "forks": 2368,
       "archived": false,
       "isFork": false,
       "createdAt": "2025-10-16T20:42:39Z",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T16:03:56.611Z",
+  "generatedAt": "2026-12-29T14:53:07.476Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -23,16 +23,7 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [
-        {
-          "slug": "ink-cairn-memory",
-          "name": "Cairn.ink Memory",
-          "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
-          "category": "AI & Memory",
-          "delta": 21,
-          "stars": 166
-        }
-      ],
+      "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,
@@ -54,8 +45,8 @@
           "name": "Decepticon",
           "description": "Autonomous Hacking Agent for Red Team",
           "category": "AI Agents",
-          "delta": 1954,
-          "stars": 27237
+          "delta": 2335,
+          "stars": 29572
         }
       ],
       "counts": {
