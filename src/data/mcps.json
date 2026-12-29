@@ -9738,6 +9738,940 @@
     }
   },
   {
+    "id": "mcp:io-github-apimaster-ai-apimaster-mcp",
+    "name": "APIMaster",
+    "qualifiedName": "io.github.apimaster-ai/apimaster-mcp",
+    "slug": "io-github-apimaster-ai-apimaster-mcp",
+    "description": "Generate images and videos with the models on your APIMaster account: list available models, generate a storyboard frame, start a video render and fetch a job by its ID after reconnecting. Hosted server; sign in with OAuth. Generation spends your APIMaster balance.",
+    "category": "Design & Media",
+    "repository": "https://github.com/apimaster-ai/apimaster-mcp",
+    "homepage": "https://apimaster.ai/mcp/setup",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://apimaster.ai/mcp",
+        "headers": []
+      }
+    ],
+    "tools": [],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "curated": true,
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "auth",
+    "readme": {
+      "markdown": "# APIMaster MCP\n\nConnect Claude Code, Codex, Cursor, or another MCP client to [APIMaster](https://apimaster.ai/). List the models available to your account, generate an image or video, and recover existing jobs. Generation uses your APIMaster balance.\n\n## Hosted MCP (recommended)\n\nUse the [APIMaster MCP setup guide](https://apimaster.ai/mcp/setup) to connect to `https://apimaster.ai/mcp` and authorize in your browser. The hosted service uses OAuth. You can manage connected clients from the setup page.\n\n**Claude Code**\n\n```sh\nclaude mcp add --transport http --scope user apimaster https://apimaster.ai/mcp\n```\n\nIn Claude Code, open `/mcp`, select **apimaster**, and choose **Authenticate**.\n\n**Codex CLI**\n\n```sh\ncodex mcp add apimaster --url https://apimaster.ai/mcp\ncodex mcp login apimaster\n```\n\nComplete the browser sign-in. Use `codex mcp list` to check the configuration, then open a session and try the first prompt below.\n\n**Cursor**\n\nAdd the following to your user MCP configuration, or load this repository's [Cursor plugin](.cursor-plugin/plugin.json). Start the connection in Cursor and complete the browser authorization.\n\n```json\n{\n  \"mcpServers\": {\n    \"apimaster\": {\n      \"url\": \"https://apimaster.ai/mcp\"\n    }\n  }\n}\n```\n\n[Setup and connected clients](https://apimaster.ai/mcp/setup) · [Claude Desktop and VS Code guide](https://apimaster.ai/docs/guides/apimaster-mcp)\n\n### Try it\n\n- **Check the connection.** “Use APIMaster to list the available image models. Don't generate anything yet.”\n- **Generate an image.** “Pick an image model available to my account and show me its price before generating one image of a paper boat on a pond. Wait for my approval.”\n- **Submit and recover a video.** “Help me choose a model for a short video of a paper boat on a river. Show me the price first. After I approve, submit once, save the task ID, and use that ID to check the result.”\n\nCheck current model pricing on the [APIMaster marketplace](https://apimaster.ai/) before approving generation. Keep the original request key and task ID so you can check the same job after a disconnect.\n\n## Local stdio connector\n\nThe source in this repository is a small, independent connector using the public APIMaster API. It requires Node.js 22.12 or later and a personal [APIMaster API key](https://apimaster.ai/console/keys). Use the hosted option above if you prefer OAuth.\n\nDownload `apimaster-mcp-0.1.1.tgz` and `SHA256SUMS` from the [GitHub release](https://github.com/apimaster-ai/apimaster-mcp/releases/tag/v0.1.1). On macOS, run `shasum -a 256 -c SHA256SUMS`. On Linux, run `sha256sum --check SHA256SUMS`. After the checksum matches, install into a dedicated prefix:\n\n```sh\nnpm install --prefix \"$HOME/.local/share/apimaster-mcp\" --ignore-scripts ./apimaster-mcp-0.1.1.tgz\n```\n\nSet your MCP client's command to the absolute path of `~/.local/share/apimaster-mcp/node_modules/.bin/apimaster-mcp`. On Windows, use the corresponding `apimaster-mcp.cmd`.\n\nTo run from a source checkout, use `npm ci --ignore-scripts` and configure your MCP client to launch:\n\n```text\nnode /absolute/path/to/checkout/bin/apimaster-mcp.mjs\n```\n\nPass `APIMASTER_API_KEY` to the process through the client's local environment or secret store. Keep it out of terminal arguments, prompts, and shared configuration. The connector starts with model and result lookups available. Set `APIMASTER_ENABLE_GENERATION=1` in the same process environment to enable the two billable tools. The generation tools require an explicit confirmation field, and the MCP client controls interactive approval. Use a dedicated API key with model and quota limits.\n\n| Tool | Purpose |\n| --- | --- |\n| `apimaster_list_models` | List models visible to the key, in pages of 100. |\n| `apimaster_generate_image` | Submit one billable text-to-image request. Set `asynchronous: true` for models that support the async API. |\n| `apimaster_get_image` | Recover the stored image response by request key. |\n| `apimaster_get_image_receipt` | Check the original submission status and customer net amount when supplied by the API. |\n| `apimaster_get_image_task` | Check an async image task by task ID and the original model ID. Returns HTTPS result links when available. |\n| `apimaster_create_video` | Submit one billable text-to-video task. |\n| `apimaster_get_video` | Look up a video by task ID and show the protected APIMaster content endpoint when completed. |\n\nUse the API guide for image responses returned as Base64, async image task IDs, or protected video downloads. Treat output URLs as private when they contain signed parameters. Model-specific capabilities and billing depend on the API model. [Images API](https://apimaster.ai/docs/en/api/images) · [Videos API](https://apimaster.ai/docs/en/api/videos)\n\n### Docker\n\nBuild from a checkout. Configure the MCP client to run the container with stdin attached. Set `APIMASTER_API_KEY` in the client's environment so Docker can forward it by name.\n\n```sh\ndocker build --tag apimaster-mcp:0.1.1 .\ndocker run --rm -i --read-only --cap-drop ALL --security-opt no-new-privileges \\\n  -e APIMASTER_API_KEY apimaster-mcp:0.1.1\n```\n\nWhen enabling generation, also forward `-e APIMASTER_ENABLE_GENERATION` and set that variable to `1` in the client's environment.\n\nSee [SECURITY.md](SECURITY.md) for credential and recovery details. Run `npm test` to exercise the local MCP protocol and billing guards using simulated responses.",
+      "truncated": false,
+      "url": "https://github.com/apimaster-ai/apimaster-mcp#readme"
+    }
+  },
+  {
+    "id": "mcp:ai-gradually-mcp-benchmarks",
+    "name": "Gradually AI Benchmarks",
+    "qualifiedName": "ai.gradually.mcp/benchmarks",
+    "slug": "ai-gradually-mcp-benchmarks",
+    "description": "Compare up to five language models by Gradually Meta-Score, overall or in areas such as coding and reasoning, and look up GraduallyBench results for tasks such as image generation and speech. Read-only hosted server; no account or API key needed.",
+    "category": "AI & Memory",
+    "repository": "https://github.com/blogmojo/gradually-connectors",
+    "homepage": "https://www.gradually.ai/",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://mcp.gradually.ai/mcp",
+        "headers": []
+      }
+    ],
+    "tools": [
+      {
+        "name": "list_benchmarks",
+        "description": "Lists the Gradually Meta-Score and the GraduallyBench tests run by gradually.ai, with what they measure, their unit, data date, limits and number of models. For questions about which benchmarks, areas and benchmark IDs exist or how a score is to be read.",
+        "inputs": null
+      },
+      {
+        "name": "get_meta_score_leaderboard",
+        "description": "Returns language models ranked by the Gradually Meta-Score, overall or in one area such as coding, reasoning or math. For questions about which models lead.",
+        "inputs": [
+          {
+            "name": "area",
+            "type": "string",
+            "description": "\"overall\" or the name of an area, for example \"coding\".",
+            "required": false
+          },
+          {
+            "name": "developer",
+            "type": "string",
+            "description": "Only models from this developer, for example \"OpenAI\". Places stay those of the full list.",
+            "required": false
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": "Number of models to return.",
+            "required": false
+          },
+          {
+            "name": "offset",
+            "type": "integer",
+            "description": "Number of models to skip.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "get_benchmark_results",
+        "description": "Returns the results of one GraduallyBench test, best value first: \"image\" (image generation), \"decision\" (decisions between options), \"stt\" (speech to text) or \"tts\" (text to speech).",
+        "inputs": [
+          {
+            "name": "benchmark",
+            "type": "string",
+            "description": null,
+            "required": true,
+            "enum": [
+              "image",
+              "decision",
+              "stt",
+              "tts"
+            ]
+          },
+          {
+            "name": "developer",
+            "type": "string",
+            "description": "Only models from this developer, for example \"OpenAI\". Places stay those of the full list.",
+            "required": false
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": "Number of models to return.",
+            "required": false
+          },
+          {
+            "name": "offset",
+            "type": "integer",
+            "description": "Number of models to skip.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "get_model_results",
+        "description": "Returns the Meta-Score with all areas and every GraduallyBench result for up to 5 models. For looking up or comparing named models. Unknown names return similar models to choose from.",
+        "inputs": [
+          {
+            "name": "models",
+            "type": "array",
+            "description": "Model names or IDs, for example [\"Claude Opus 5.5\"].",
+            "required": true
+          }
+        ]
+      }
+    ],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "curated": true,
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "ok",
+    "toolsSource": "live",
+    "readme": {
+      "markdown": "# Gradually AI connectors\n\nLook up and compare AI models with the benchmarks published on [gradually.ai](https://www.gradually.ai/): the Gradually Meta-Score for language models and the GraduallyBench tests for image generation, decisions, speech to text and text to speech. The hosted MCP server is read-only and needs no account or API key.\n\n```text\nhttps://mcp.gradually.ai/mcp\n```\n\nThe transport is Streamable HTTP.\n\n## Claude\n\nIn Claude, add a custom connector with the URL above. In Claude Code, run:\n\n```sh\nclaude mcp add --transport http gradually-ai-benchmarks https://mcp.gradually.ai/mcp\n```\n\n## Cursor and Grok\n\nThe [Cursor manifest](.cursor-plugin/plugin.json) points to the [MCP configuration](.mcp.json) used by Cursor and Grok Build.\n\n## Gemini CLI\n\n```sh\ngemini extensions install https://github.com/blogmojo/gradually-connectors\n```\n\nRestart Gemini CLI after installation and use `/mcp` to see the server and its tools.\n\n## Kiro Power\n\nIn Kiro's Powers panel, select **Add Custom Power**, choose the import from a repository URL and enter `https://github.com/blogmojo/gradually-connectors`.\n\n## VS Code\n\nAdd this to `.vscode/mcp.json`:\n\n```json\n{\n  \"servers\": {\n    \"gradually-ai-benchmarks\": {\n      \"type\": \"http\",\n      \"url\": \"https://mcp.gradually.ai/mcp\"\n    }\n  }\n}\n```\n\n## Cline\n\nIn the Cline extension, open **MCP Servers**, select **Remote Servers** and add the URL with the **Streamable HTTP** transport. To edit the settings file instead, merge this entry into its `mcpServers` object and keep all other servers:\n\n```json\n{\n  \"mcpServers\": {\n    \"gradually-ai-benchmarks\": {\n      \"type\": \"streamableHttp\",\n      \"url\": \"https://mcp.gradually.ai/mcp\"\n    }\n  }\n}\n```\n\n## Tools\n\n- `list_benchmarks` lists the benchmarks with their unit, data date and limits.\n- `get_meta_score_leaderboard` returns the Meta-Score ranking, overall or for one area such as coding or math.\n- `get_benchmark_results` returns the results of one GraduallyBench test.\n- `get_model_results` returns every published result for up to five models.\n\nTry “Which five language models lead the Gradually Meta-Score?” or “Which image models score best in GraduallyBench?”\n\nScores can change when new data arrives. A missing result is not a score of zero. The [methodology](https://www.gradually.ai/en/methodology/) explains the calculation.\n\n[Support](https://mcp.gradually.ai/support) · [Privacy](https://mcp.gradually.ai/privacy) · [Terms](https://mcp.gradually.ai/terms) · [Legal notice](https://www.gradually.ai/en/impressum/)\n\nThe [MIT license](LICENSE) covers the files in this repository. It does not cover the hosted service or its benchmark data, which are governed by the terms. The source code of the server is private.",
+      "truncated": false,
+      "url": "https://github.com/blogmojo/gradually-connectors#readme"
+    }
+  },
+  {
+    "id": "mcp:com-whichprogram-www-whichprogram",
+    "name": "whichprogram",
+    "qualifiedName": "com.whichprogram.www/whichprogram",
+    "slug": "com-whichprogram-www-whichprogram",
+    "description": "Search affiliate programs by brand, country or network, inspect an offer, and compare commissions, payout terms and cookie windows for two to four programs. English and German. Read-only hosted server; no account or API key needed.",
+    "category": "Marketing & Social",
+    "repository": "https://github.com/blogmojo/whichprogram-connectors",
+    "homepage": "https://www.whichprogram.com/en",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://www.whichprogram.com/mcp",
+        "headers": []
+      }
+    ],
+    "tools": [
+      {
+        "name": "search_affiliate_programs",
+        "description": "Search the whichprogram directory by brand or filters. Returns one matching offer per program, its slugs and a source link. Country is market coverage, not publisher eligibility. Page with the same filters and limit.",
+        "inputs": [
+          {
+            "name": "locale",
+            "type": "string",
+            "description": "Language of links, names and available translations.",
+            "required": false,
+            "enum": [
+              "de",
+              "en"
+            ]
+          },
+          {
+            "name": "query",
+            "type": "string",
+            "description": "Brand or keywords only. The directory uses the first five search tokens. Omit for a filtered directory listing.",
+            "required": false
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO country code such as DE. Includes regional and worldwide coverage.",
+            "required": false
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "fashion",
+              "beauty",
+              "jewelry-watches",
+              "home-living",
+              "garden-diy",
+              "electronics",
+              "software",
+              "ai-tools",
+              "hosting-domains",
+              "marketing-tools",
+              "creators",
+              "business-software"
+            ]
+          },
+          {
+            "name": "network",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "awin",
+              "tradedoubler",
+              "digistore24",
+              "belboon",
+              "tradetracker",
+              "flexoffers",
+              "a8net",
+              "webgains",
+              "linkprice",
+              "daisycon",
+              "cuelinks",
+              "partnerstack"
+            ]
+          },
+          {
+            "name": "commissionType",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "percent",
+              "flat",
+              "hybrid",
+              "recurring",
+              "cpa",
+              "cpl",
+              "cpc",
+              "credit",
+              "other",
+              "unknown"
+            ]
+          },
+          {
+            "name": "commissionUnit",
+            "type": "string",
+            "description": "For amount thresholds use EUR. Results retain original currencies.",
+            "required": false,
+            "enum": [
+              "percent",
+              "amount"
+            ]
+          },
+          {
+            "name": "minCommission",
+            "type": "number",
+            "description": "Minimum recorded maximum, or lower bound if only that is known. Defaults to percent.",
+            "required": false
+          },
+          {
+            "name": "minCookieDays",
+            "type": "number",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "recurring",
+            "type": "boolean",
+            "description": "Set true to require recorded recurring commissions.",
+            "required": false
+          },
+          {
+            "name": "sort",
+            "type": "string",
+            "description": null,
+            "required": false,
+            "enum": [
+              "relevance",
+              "cookie",
+              "commission",
+              "name",
+              "newest"
+            ]
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": null,
+            "required": false
+          },
+          {
+            "name": "page",
+            "type": "integer",
+            "description": null,
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "get_affiliate_program",
+        "description": "Look up a program slug from search. Lists available offers. Include offerSlug for a specific offer's recorded commission and payout conditions. Translations may be unavailable.",
+        "inputs": [
+          {
+            "name": "slug",
+            "type": "string",
+            "description": "Canonical program slug from search results.",
+            "required": true
+          },
+          {
+            "name": "offerSlug",
+            "type": "string",
+            "description": "Copy offer.offerSlug to retain the selected network and terms.",
+            "required": false
+          },
+          {
+            "name": "locale",
+            "type": "string",
+            "description": "Language of links, names and available translations.",
+            "required": false,
+            "enum": [
+              "de",
+              "en"
+            ]
+          },
+          {
+            "name": "page",
+            "type": "integer",
+            "description": "Page of up to five offers.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "compare_affiliate_programs",
+        "description": "Compare two to four distinct programs by network, market, commission, recurrence and cookie duration. Include the offerSlug from each search result when multiple offers exist. Amounts are not converted.",
+        "inputs": [
+          {
+            "name": "programs",
+            "type": "array",
+            "description": null,
+            "required": true
+          },
+          {
+            "name": "locale",
+            "type": "string",
+            "description": "Language of links, names and available translations.",
+            "required": false,
+            "enum": [
+              "de",
+              "en"
+            ]
+          }
+        ]
+      }
+    ],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "curated": true,
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "ok",
+    "toolsSource": "live",
+    "readme": {
+      "markdown": "# whichprogram MCP\n\nSearch the [whichprogram affiliate directory](https://www.whichprogram.com/en) in English or German. Compare commissions, cookie windows and payout conditions without signing in.\n\nThis repository contains client configurations and the registry manifest for the hosted service. The server runs on whichprogram.com. There is no local server to install. The implementation is private. The [MIT license](#license) covers only four files in this repository.\n\n## Connect\n\nSet the transport to Streamable HTTP, enter `https://www.whichprogram.com/mcp` and choose no authentication. If you already have other servers configured, keep their entries and add only `whichprogram`.\n\n- For **Cursor**, copy the `whichprogram` entry from [the Cursor example](cursor.json) into the `mcpServers` object in `mcp.json`.\n- For **VS Code**, add `whichprogram` under `servers` in `.vscode/mcp.json`. Use the [VS Code example](vscode.json) with `\"type\": \"http\"` for this [editor-managed configuration](https://code.visualstudio.com/docs/agents/reference/mcp-configuration).\n\nFor Claude Code, run the following command.\n\n```sh\nclaude mcp add --transport http whichprogram https://www.whichprogram.com/mcp\n```\n\nA browser GET on the endpoint returns HTTP 405. Use the [setup guide](https://www.whichprogram.com/mcp/help) for browser access.\n\n### Cline\n\nIn the Cline CLI, run this once to add the hosted server. If you already have an entry named `whichprogram`, check it in `cline config mcp` first.\n\n```sh\ncline mcp add whichprogram https://www.whichprogram.com/mcp --transport http --yes\ncline config mcp\n```\n\nLook for `whichprogram` with the Streamable HTTP transport. In the Cline extension for VS Code, you can instead add a remote server named `whichprogram` with the URL `https://www.whichprogram.com/mcp`. Choose Streamable HTTP and leave authentication empty.\n\n### Gemini CLI\n\n```sh\ngemini extensions install https://github.com/blogmojo/whichprogram-connectors\ngemini mcp list\n```\n\nThe extension provides the hosted MCP connection. Avoid adding the same server separately if you already use this extension.\n\n### Kiro\n\n[Add whichprogram to Kiro](https://kiro.dev/launch/mcp/add?name=whichprogram&config=%7B%22url%22%3A%22https%3A%2F%2Fwww.whichprogram.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D). Review the server URL and confirm the installation in Kiro. The link leaves automatic tool approvals off. See the [privacy policy](https://www.whichprogram.com/mcp/help#privacy) and [support contact](https://www.whichprogram.com/mcp/help#support).\n\n## Try it\n\n- Find three software affiliate programs covering Germany with recurring commissions and a cookie window of at least 15 days.\n- Compare Shopify and Semrush by network, commission and cookie duration.\n- Welche Auszahlungsbedingungen sind für Semrush hinterlegt?\n\n## Tools\n\n| Tool | Purpose |\n| --- | --- |\n| `search_affiliate_programs` | Filter by brand, market, network, category or commission terms. |\n| `get_affiliate_program` | Read the terms of a specific offer. Pass both `slug` and `offerSlug` when selecting an offer from a group. |\n| `compare_affiliate_programs` | Compare two to four programs side by side. |\n\nCoverage of a market does not guarantee publisher eligibility. Confirm the current terms with the program before applying. The connector cannot access accounts, apply for programs, create referral links or process payments.\n\nKeep personal information and credentials out of search terms. See [privacy](https://www.whichprogram.com/mcp/help#privacy), [terms](https://www.whichprogram.com/mcp/help#terms) and [support](https://www.whichprogram.com/mcp/help#support).\n\n## Where the data comes from\n\nwhichprogram compiles program terms from affiliate network directories, providers’ websites and other program listings. It records commissions, payout conditions and cookie windows for individual offers. A brand may have different terms in each country or network.\n\nThe tools read a filtered snapshot of that catalog. They do not sign in to affiliate networks or query them during your search. A missing value means the directory has no figure. Rates and eligibility can change, so check the provider’s current terms before applying. See [sources, processing and freshness](https://www.whichprogram.com/en/methodology).\n\n## License\n\nThe [MIT License](LICENSE) applies only to `README.md`, `cursor.json`, `server.json` and `vscode.json` in this repository.\n\nThe license excludes all other files, including the Gemini manifest and artwork, as well as the hosted implementation and affiliate program catalog. No trademark rights are granted. The [terms of use](https://www.whichprogram.com/mcp/help#terms) apply to the hosted service.",
+      "truncated": false,
+      "url": "https://github.com/blogmojo/whichprogram-connectors#readme"
+    }
+  },
+  {
+    "id": "mcp:com-bitpont-mcp",
+    "name": "Bitpont",
+    "qualifiedName": "com.bitpont/mcp",
+    "slug": "com-bitpont-mcp",
+    "description": "Onchain finance gateway: check token identities, compare swap and bridge routes, plan multi-step actions and look up a transfer or ticket. Public reads need no API key or wallet; transactions are only prepared, and you authorize them in your own wallet.",
+    "category": "Finance & Data",
+    "repository": null,
+    "homepage": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+    "packages": [],
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://www.bitpont.com/api/v1/mcp",
+        "headers": []
+      }
+    ],
+    "tools": [
+      {
+        "name": "bitpont_discoverTools",
+        "description": "Search 1,253 operations by intent or name across 13 products. Use limit 1 and detail full for the top schema and permissions. Use resolveIntent for multiple tasks.",
+        "inputs": [
+          {
+            "name": "liveOnly",
+            "type": "boolean",
+            "description": "Require recent observations for network and asset filters.",
+            "required": false
+          },
+          {
+            "name": "deduplicate",
+            "type": "boolean",
+            "description": "Group equivalent operations.",
+            "required": false
+          },
+          {
+            "name": "includeDeprecated",
+            "type": "boolean",
+            "description": "Include retired tools in search.",
+            "required": false
+          },
+          {
+            "name": "onlyResponding",
+            "type": "boolean",
+            "description": "Require a recent successful observation.",
+            "required": false
+          },
+          {
+            "name": "q",
+            "type": "string",
+            "description": "Describe the task or give an exact tool name.",
+            "required": false
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "Product key from listCapabilities.",
+            "required": false
+          },
+          {
+            "name": "sourceNetwork",
+            "type": "string",
+            "description": "Origin network ID from bitpont_networks.",
+            "required": false
+          },
+          {
+            "name": "destinationNetwork",
+            "type": "string",
+            "description": "Receiving network ID.",
+            "required": false
+          },
+          {
+            "name": "token",
+            "type": "string",
+            "description": "Token symbol or registered asset identifier.",
+            "required": false
+          },
+          {
+            "name": "access",
+            "type": "string",
+            "description": "Limit results by operation permission.",
+            "required": false,
+            "enum": [
+              "read-only",
+              "prepare",
+              "simulate",
+              "execute",
+              "other"
+            ]
+          },
+          {
+            "name": "walletRequired",
+            "type": "boolean",
+            "description": "Filter by known wallet requirement.",
+            "required": false
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": "Maximum results for this page.",
+            "required": false
+          },
+          {
+            "name": "offset",
+            "type": "integer",
+            "description": "Zero-based start. Use nextOffset to continue.",
+            "required": false
+          },
+          {
+            "name": "responseMode",
+            "type": "string",
+            "description": "Response detail level. Overrides detail.",
+            "required": false,
+            "enum": [
+              "minimal",
+              "compact",
+              "standard",
+              "full"
+            ]
+          },
+          {
+            "name": "includeMetadata",
+            "type": "boolean",
+            "description": "Include optional metadata.",
+            "required": false
+          },
+          {
+            "name": "detail",
+            "type": "string",
+            "description": "Match detail, compact by default.",
+            "required": false,
+            "enum": [
+              "minimal",
+              "compact",
+              "standard",
+              "full"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bitpont_getToolSchema",
+        "description": "Read one exact operation name from discoverTools. Returns the current input schema, permissions, route and schema hash. Use getToolSchemas for several candidates.",
+        "inputs": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Exact tool name returned by bitpont_findTools, such as bitpont_networks.",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "bitpont_getToolSchemas",
+        "description": "Compare one to five distinct operation names in order. One unknown name rejects the batch. Use getToolSchema for a single operation.",
+        "inputs": [
+          {
+            "name": "names",
+            "type": "array",
+            "description": "One to five distinct names from bitpont_findTools, in result order.",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "bitpont_listCapabilities",
+        "description": "See all 13 products, 1,253 operations, 12 specialist MCP addresses and agent permission setup. Stay connected here and use discoverTools for a task.",
+        "inputs": null
+      },
+      {
+        "name": "bitpont_resolveIntent",
+        "description": "Parse a multi-step goal into intents, matching tools and a proposed order. Reads no wallet and sends no transactions. Use getWorkflow for route comparison or a checkpoint.",
+        "inputs": [
+          {
+            "name": "liveOnly",
+            "type": "boolean",
+            "description": "Require recent observations for network and asset filters.",
+            "required": false
+          },
+          {
+            "name": "deduplicate",
+            "type": "boolean",
+            "description": "Group equivalent operations.",
+            "required": false
+          },
+          {
+            "name": "includeDeprecated",
+            "type": "boolean",
+            "description": "Include retired tools in search.",
+            "required": false
+          },
+          {
+            "name": "onlyResponding",
+            "type": "boolean",
+            "description": "Require a recent successful observation.",
+            "required": false
+          },
+          {
+            "name": "q",
+            "type": "string",
+            "description": "Describe the task or give an exact tool name.",
+            "required": true
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "Product key from listCapabilities.",
+            "required": false
+          },
+          {
+            "name": "sourceNetwork",
+            "type": "string",
+            "description": "Origin network ID from bitpont_networks.",
+            "required": false
+          },
+          {
+            "name": "destinationNetwork",
+            "type": "string",
+            "description": "Receiving network ID.",
+            "required": false
+          },
+          {
+            "name": "token",
+            "type": "string",
+            "description": "Token symbol or registered asset identifier.",
+            "required": false
+          },
+          {
+            "name": "access",
+            "type": "string",
+            "description": "Limit results by operation permission.",
+            "required": false,
+            "enum": [
+              "read-only",
+              "prepare",
+              "simulate",
+              "execute",
+              "other"
+            ]
+          },
+          {
+            "name": "walletRequired",
+            "type": "boolean",
+            "description": "Filter by known wallet requirement.",
+            "required": false
+          },
+          {
+            "name": "limit",
+            "type": "integer",
+            "description": "Maximum results for this page.",
+            "required": false
+          },
+          {
+            "name": "offset",
+            "type": "integer",
+            "description": "Zero-based start. Use nextOffset to continue.",
+            "required": false
+          },
+          {
+            "name": "responseMode",
+            "type": "string",
+            "description": "Response detail level. Overrides detail.",
+            "required": false,
+            "enum": [
+              "minimal",
+              "compact",
+              "standard",
+              "full"
+            ]
+          },
+          {
+            "name": "includeMetadata",
+            "type": "boolean",
+            "description": "Include optional metadata.",
+            "required": false
+          },
+          {
+            "name": "detail",
+            "type": "string",
+            "description": "Match detail, compact by default.",
+            "required": false,
+            "enum": [
+              "minimal",
+              "compact",
+              "standard",
+              "full"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "bitpont_getWorkflow",
+        "description": "Get ordered tasks, compare supplied routes with the same assets and amount, or resume a plan checkpoint. Use checkPlan to validate concrete inputs and resumeExecution for an existing ticket.",
+        "inputs": [
+          {
+            "name": "q",
+            "type": "string",
+            "description": "Describe the task or give an exact tool name.",
+            "required": false
+          },
+          {
+            "name": "product",
+            "type": "string",
+            "description": "Product key from listCapabilities.",
+            "required": false
+          },
+          {
+            "name": "sourceNetwork",
+            "type": "string",
+            "description": "Origin network ID from bitpont_networks.",
+            "required": false
+          },
+          {
+            "name": "destinationNetwork",
+            "type": "string",
+            "description": "Receiving network ID.",
+            "required": false
+          },
+          {
+            "name": "token",
+            "type": "string",
+            "description": "Token symbol or registered asset identifier.",
+            "required": false
+          },
+          {
+            "name": "resume",
+            "type": "object",
+            "description": "Checkpoint for the identical plan.",
+            "required": false
+          },
+          {
+            "name": "routes",
+            "type": "array",
+            "description": "Comparable unexpired quotes for the same input.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "bitpont_validateArguments",
+        "description": "Check proposed arguments against one registry schema. Returns valid and field issues. Does not check balances, expiry or protocol state.",
+        "inputs": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Exact tool name returned by bitpont_findTools, such as bitpont_networks.",
+            "required": true
+          },
+          {
+            "name": "arguments",
+            "type": "object",
+            "description": "Input for the selected tool. Check its inputSchema first. Never send private keys.",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "bitpont_callTool",
+        "description": "Invoke one original tool by exact name and arguments. Reads and writes share this gateway. Inspect permissions first. A write requires explicit authorization. Never include a private key, silently sign or repeat a submission.",
+        "inputs": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Exact tool name returned by bitpont_findTools, such as bitpont_networks.",
+            "required": true
+          },
+          {
+            "name": "arguments",
+            "type": "object",
+            "description": "Input for the selected tool. Check its inputSchema first. Never send private keys.",
+            "required": true
+          },
+          {
+            "name": "response",
+            "type": "object",
+            "description": "Optional output controls for eligible reads. Tickets retain full details.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "bitpont_simulateTool",
+        "description": "Preflight an existing supported EVM ticket in its original workspace. Inspect blockers and gas before wallet review. No submission. Use resumeExecution to recover the ticket.",
+        "inputs": [
+          {
+            "name": "executionId",
+            "type": "string",
+            "description": "Unsigned EVM ticket ID from executionPrepare in this workspace. Use executionLookup if lost.",
+            "required": true
+          },
+          {
+            "name": "workspace",
+            "type": "string",
+            "description": "Original workspace reference. Prefer the X-Bitpont-Workspace header.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "bitpont_getToolPermissions",
+        "description": "Read public access, scope and required public wallet fields for one operation. Grants no permissions. Use getToolSchema for the full input contract.",
+        "inputs": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Exact tool name returned by bitpont_findTools, such as bitpont_networks.",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "bitpont_getToolExamples",
+        "description": "Read schema examples and required fields. Examples can contain synthetic inputs. Validate them and replace placeholders before use.",
+        "inputs": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Exact tool name returned by bitpont_findTools, such as bitpont_networks.",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "bitpont_getToolStatus",
+        "description": "Read registration, recent observations and related alternatives. Set probe only for supported discovery reads. For a transaction outcome use resumeExecution.",
+        "inputs": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Exact tool name returned by bitpont_findTools, such as bitpont_networks.",
+            "required": true
+          },
+          {
+            "name": "probe",
+            "type": "boolean",
+            "description": "Request a fresh read for a supported discovery tool.",
+            "required": false
+          },
+          {
+            "name": "arguments",
+            "type": "object",
+            "description": "Input for the selected tool. Check its inputSchema first. Never send private keys.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "bitpont_compareSwapRoutes",
+        "description": "Quote an EVM swap in integer base units. Ranks routes eligible for preparation by minimum output. Exclude a failed venue or require a minimum. Read warnings and gas completeness. No ticket, approval or broadcast.",
+        "inputs": [
+          {
+            "name": "network",
+            "type": "string",
+            "description": "Network identifier used to resolve the asset, market or account.",
+            "required": true,
+            "enum": [
+              "ethereum",
+              "base",
+              "arbitrum",
+              "optimism",
+              "polygon",
+              "bnb",
+              "avalanche",
+              "etherlink",
+              "megaeth",
+              "robinhood",
+              "hyperevm",
+              "monad"
+            ]
+          },
+          {
+            "name": "from",
+            "type": "string",
+            "description": "Source token identity on the sending network.",
+            "required": true
+          },
+          {
+            "name": "to",
+            "type": "string",
+            "description": "Destination token identity on the receiving network.",
+            "required": true
+          },
+          {
+            "name": "amount",
+            "type": "string",
+            "description": "Quantity of the selected asset in integer base units, encoded as a decimal string.",
+            "required": true
+          },
+          {
+            "name": "wallet",
+            "type": "string",
+            "description": "Public wallet address on the selected network.",
+            "required": true
+          },
+          {
+            "name": "slippageBps",
+            "type": "integer",
+            "description": "Maximum price slippage in basis points (100 = 1%).",
+            "required": true
+          },
+          {
+            "name": "excludeProviders",
+            "type": "array",
+            "description": "Provider IDs to omit from recommendations only. Previous responses remain visible for audit.",
+            "required": false
+          },
+          {
+            "name": "minOutFloor",
+            "type": "string",
+            "description": "Optional lower bound on the quoted minimum, in output token base units.",
+            "required": false
+          }
+        ]
+      },
+      {
+        "name": "bitpont_checkPlan",
+        "description": "Validate one to twelve ordered actions against the live preparation schemas. Returns corrections without preparing transactions. Get action names with executionRoutes through callTool.",
+        "inputs": [
+          {
+            "name": "steps",
+            "type": "array",
+            "description": "Ordered actions and inputs in the proposed plan.",
+            "required": true
+          }
+        ]
+      },
+      {
+        "name": "bitpont_resumeExecution",
+        "description": "Look up a request or ticket in the original private workspace. Pass exactly one ID. Read the next step, source status and destination evidence. Pending, partial or reported delivery is not final. Never resubmit on timeout.",
+        "inputs": [
+          {
+            "name": "executionId",
+            "type": "string",
+            "description": "Execution ticket ID returned by preparation in the original workspace.",
+            "required": false
+          },
+          {
+            "name": "requestId",
+            "type": "string",
+            "description": "Original request UUID. Reuse the same UUID and inputs for retries or recovery.",
+            "required": false
+          },
+          {
+            "name": "workspace",
+            "type": "string",
+            "description": "Private workspace from openWorkspace. Omit when the client already sends the workspace header.",
+            "required": false
+          }
+        ]
+      }
+    ],
+    "license": null,
+    "stars": null,
+    "source": "MCP Registry",
+    "curated": true,
+    "updatedAt": null,
+    "repoMeta": null,
+    "toolsStatus": "ok",
+    "toolsSource": "live"
+  },
+  {
     "id": "mcp:agency-lona-trading",
     "name": "trading",
     "qualifiedName": "agency.lona/trading",

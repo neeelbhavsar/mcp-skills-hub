@@ -414,6 +414,65 @@ const CURATED = [
     packages: [],
     source: "Publisher submission",
   },
+  {
+    // Registry: io.github.apimaster-ai/apimaster-mcp — published 2026-12-27,
+    // after the last import. The repo's MIT source is a separate local stdio
+    // connector that is not on npm; the publisher asked for the hosted server,
+    // so the listing is remote-only and the licence stays null.
+    qualifiedName: "io.github.apimaster-ai/apimaster-mcp",
+    name: "APIMaster",
+    category: "Design & Media",
+    description:
+      "Generate images and videos with the models on your APIMaster account: list available models, generate a storyboard frame, start a video render and fetch a job by its ID after reconnecting. Hosted server; sign in with OAuth. Generation spends your APIMaster balance.",
+    repository: "https://github.com/apimaster-ai/apimaster-mcp",
+    homepage: "https://apimaster.ai/mcp/setup",
+    license: null,
+    remotes: [{ type: "streamable-http", url: "https://apimaster.ai/mcp", headers: [] }],
+    packages: [],
+  },
+  {
+    // Registry: ai.gradually.mcp/benchmarks — 1.0.1 published 2026-12-21,
+    // after the last import. The repo's MIT licence covers the listing
+    // metadata only; the server and benchmark data are private.
+    qualifiedName: "ai.gradually.mcp/benchmarks",
+    name: "Gradually AI Benchmarks",
+    category: "AI & Memory",
+    description:
+      "Compare up to five language models by Gradually Meta-Score, overall or in areas such as coding and reasoning, and look up GraduallyBench results for tasks such as image generation and speech. Read-only hosted server; no account or API key needed.",
+    repository: "https://github.com/blogmojo/gradually-connectors",
+    homepage: "https://www.gradually.ai/",
+    license: null,
+    remotes: [{ type: "streamable-http", url: "https://mcp.gradually.ai/mcp", headers: [] }],
+    packages: [],
+  },
+  {
+    // Registry: com.whichprogram.www/whichprogram — published 2026-12-22,
+    // after the last import. The repo holds client configs only.
+    qualifiedName: "com.whichprogram.www/whichprogram",
+    name: "whichprogram",
+    category: "Marketing & Social",
+    description:
+      "Search affiliate programs by brand, country or network, inspect an offer, and compare commissions, payout terms and cookie windows for two to four programs. English and German. Read-only hosted server; no account or API key needed.",
+    repository: "https://github.com/blogmojo/whichprogram-connectors",
+    homepage: "https://www.whichprogram.com/en",
+    license: null,
+    remotes: [{ type: "streamable-http", url: "https://www.whichprogram.com/mcp", headers: [] }],
+    packages: [],
+  },
+  {
+    // Registry: com.bitpont/mcp — past the registry page cap. No public repo;
+    // the homepage is the setup guide, as the publisher asked.
+    qualifiedName: "com.bitpont/mcp",
+    name: "Bitpont",
+    category: "Finance & Data",
+    description:
+      "Onchain finance gateway: check token identities, compare swap and bridge routes, plan multi-step actions and look up a transfer or ticket. Public reads need no API key or wallet; transactions are only prepared, and you authorize them in your own wallet.",
+    repository: null,
+    homepage: "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+    license: null,
+    remotes: [{ type: "streamable-http", url: "https://www.bitpont.com/api/v1/mcp", headers: [] }],
+    packages: [],
+  },
 ];
 
 export async function fetchCuratedMCPs() {
