@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:53:07.476Z",
+  "generatedAt": "2026-12-30T14:00:25.056Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -19,42 +19,17 @@
     },
     "mcps": {
       "baseline": true,
-      "added": [
-        {
-          "slug": "io-github-apimaster-ai-apimaster-mcp",
-          "name": "APIMaster",
-          "description": "Generate images and videos with the models on your APIMaster account: list available models, generate a storyboard frame, start a video render and fetch a job by its ID after reconnecting. Hosted server; sign in with OAuth. Generation spends your APIMaster balance.",
-          "category": "Design & Media"
-        },
-        {
-          "slug": "ai-gradually-mcp-benchmarks",
-          "name": "Gradually AI Benchmarks",
-          "description": "Compare up to five language models by Gradually Meta-Score, overall or in areas such as coding and reasoning, and look up GraduallyBench results for tasks such as image generation and speech. Read-only hosted server; no account or API key needed.",
-          "category": "AI & Memory"
-        },
-        {
-          "slug": "com-whichprogram-www-whichprogram",
-          "name": "whichprogram",
-          "description": "Search affiliate programs by brand, country or network, inspect an offer, and compare commissions, payout terms and cookie windows for two to four programs. English and German. Read-only hosted server; no account or API key needed.",
-          "category": "Marketing & Social"
-        },
-        {
-          "slug": "com-bitpont-mcp",
-          "name": "Bitpont",
-          "description": "Onchain finance gateway: check token identities, compare swap and bridge routes, plan multi-step actions and look up a transfer or ticket. Public reads need no API key or wallet; transactions are only prepared, and you authorize them in your own wallet.",
-          "category": "Finance & Data"
-        }
-      ],
+      "added": [],
       "removed": [],
       "deprecated": [],
       "revived": [],
       "movers": [],
       "counts": {
-        "added": 4,
+        "added": 0,
         "removed": 0,
         "deprecated": 0,
         "revived": 0,
-        "previousTotal": 722,
+        "previousTotal": 726,
         "currentTotal": 726
       }
     },
@@ -70,8 +45,8 @@
           "name": "Decepticon",
           "description": "Autonomous Hacking Agent for Red Team",
           "category": "AI Agents",
-          "delta": 2335,
-          "stars": 29572
+          "delta": 1835,
+          "stars": 31407
         }
       ],
       "counts": {
