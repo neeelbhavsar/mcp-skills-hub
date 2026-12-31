@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:00:25.056Z",
+  "generatedAt": "2026-12-31T14:13:08.202Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -23,7 +23,16 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "io-github-artjack-verdict",
+          "name": "Verdict QA",
+          "description": "Read-only MCP server over Verdict QA state: verdicts, findings, flaky quarantine, history.",
+          "category": "Dev Tools & Git",
+          "delta": -34,
+          "stars": 85
+        }
+      ],
       "counts": {
         "added": 0,
         "removed": 0,
@@ -39,16 +48,7 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [
-        {
-          "slug": "bittersecurity-decepticon",
-          "name": "Decepticon",
-          "description": "Autonomous Hacking Agent for Red Team",
-          "category": "AI Agents",
-          "delta": 1835,
-          "stars": 31407
-        }
-      ],
+      "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,
