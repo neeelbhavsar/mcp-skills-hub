@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:13:08.202Z",
+  "generatedAt": "2027-01-01T14:50:30.336Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -25,12 +25,12 @@
       "revived": [],
       "movers": [
         {
-          "slug": "io-github-artjack-verdict",
-          "name": "Verdict QA",
-          "description": "Read-only MCP server over Verdict QA state: verdicts, findings, flaky quarantine, history.",
-          "category": "Dev Tools & Git",
-          "delta": -34,
-          "stars": 85
+          "slug": "ink-cairn-memory",
+          "name": "Cairn.ink Memory",
+          "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
+          "category": "AI & Memory",
+          "delta": 10,
+          "stars": 190
         }
       ],
       "counts": {
