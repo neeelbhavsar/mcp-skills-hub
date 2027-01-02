@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:50:30.336Z",
+  "generatedAt": "2027-01-02T13:23:55.776Z",
   "kinds": {
     "skills": {
       "baseline": true,
@@ -7,7 +7,16 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [],
+      "movers": [
+        {
+          "slug": "superdesign",
+          "name": "superdesign",
+          "description": "Design or redesign frontend UI and marketing graphics on the Superdesign infinite canvas. Reads your codebase for context, sets up a design system, and generates branchable design drafts you refine.",
+          "category": "Design & Creative",
+          "delta": 87,
+          "stars": 1325
+        }
+      ],
       "counts": {
         "added": 0,
         "removed": 0,
@@ -23,16 +32,7 @@
       "removed": [],
       "deprecated": [],
       "revived": [],
-      "movers": [
-        {
-          "slug": "ink-cairn-memory",
-          "name": "Cairn.ink Memory",
-          "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
-          "category": "AI & Memory",
-          "delta": 10,
-          "stars": 190
-        }
-      ],
+      "movers": [],
       "counts": {
         "added": 0,
         "removed": 0,
